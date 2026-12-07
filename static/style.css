@@ -221,15 +221,19 @@ main { padding-block: 2rem 4rem; }
   font-weight: 700;
 }
 .ruling-info { min-width: 0; }
-.chips { grid-column: 2 / -1; }
+.lines { grid-column: 3; display: grid; gap: 0.3rem; justify-items: end; }
+.line { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.25rem 0.5rem; }
+.line.overridden { opacity: 0.45; }
+.chips { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; }
 .chips:empty { display: none; }
+.ruling-info .chip { margin-left: 0.5rem; vertical-align: middle; }
 .ruling-note, .overridden-label { grid-column: 2 / -1; font-size: 0.85rem; color: var(--muted); }
 .overridden-label { font-style: italic; }
-.ruling.overridden .badge, .ruling.overridden .ruling-info, .ruling.overridden .strip { opacity: 0.45; }
+.ruling.overridden .badge, .ruling.overridden .ruling-info, .ruling.overridden .line { opacity: 0.45; }
 .ruling.overridden .ruling-info { text-decoration: line-through; }
 
 /* period strip: one cell per period, filled where the ruling applies */
-.strip { display: inline-flex; gap: 2px; grid-column: 3; grid-row: 1; }
+.strip { display: inline-flex; gap: 2px; }
 .cell {
   display: inline-grid;
   place-items: center;
@@ -249,5 +253,7 @@ main { padding-block: 2rem 4rem; }
 
 @media (max-width: 40rem) {
   .ruling { grid-template-columns: 1fr; }
-  .strip, .chips, .ruling-note, .overridden-label { grid-column: 1; grid-row: auto; }
+  .lines, .ruling-note, .overridden-label { grid-column: 1; }
+  .lines { justify-items: start; }
+  .line { justify-content: flex-start; }
 }

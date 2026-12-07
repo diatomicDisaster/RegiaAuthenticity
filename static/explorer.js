@@ -26,7 +26,9 @@
   // searches ignore case and diacritics, so "nalebound" finds "Nålebound"
   const fold = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
   for (const tab of tabs) {
-    tab.options = Object.fromEntries(tab.facets.map((f) => [f.key, new Map(f.options.map((o) => [o.value, o]))]));
+    tab.options = Object.fromEntries(
+      tab.facets.map((f) => [f.key, new Map(f.options.map((o, index) => [o.value, { ...o, index }]))]),
+    );
     tab.ratingOrder = tab.facets.find((f) => f.key === "rating").options.map((o) => o.value);
     tab.itemCount = tab.items.length;
     for (const item of tab.items) {
@@ -244,7 +246,7 @@
   }
 
   // a facet that lists every value is unrestricted, so only narrower scopes get a chip
-  function chipsFor(ruling) {
+  function scopeChips(ruling) {
     const chips = [];
     for (const facet of active.facets) {
       if (!["gender", "culture", "rank"].includes(facet.key)) continue;
@@ -256,32 +258,56 @@
         );
       }
     }
-    if (ruling.f.restriction?.[0] === "restricted") {
-      chips.push(el("span", { className: "chip chip-restricted", textContent: "Restricted", title: "Extra prerequisites apply; see the definitions" }));
-    }
     return chips;
   }
 
-  function renderRuling(ruling) {
-    const [rating] = ruling.f.rating;
+  // one line per ruling: who it applies to, then the periods it covers
+  function renderLine(ruling) {
+    const line = el("div", { className: `line${ruling.overridden ? " overridden" : ""}` }, el("span", { className: "chips" }, ...scopeChips(ruling)), periodStrip(ruling));
+    if (ruling.overridden) line.title = "Overridden here by a more specific ruling";
+    return line;
+  }
+
+  // Rulings with the same rating, variant, note and restriction share one row; their lines are
+  // stacked, so differences in who they apply to and when are read down the strips.
+  function groupRulings(rulings) {
+    const groups = new Map();
+    for (const ruling of rulings) {
+      const key = JSON.stringify([ruling.f.rating[0], ruling.info ?? "", ruling.note ?? "", ruling.f.restriction?.[0]]);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(ruling);
+    }
+    return [...groups.values()];
+  }
+
+  function renderRow(rulings) {
+    const [first] = rulings;
+    const [rating] = first.f.rating;
+    const allOverridden = rulings.every((ruling) => ruling.overridden);
+    const restricted = first.f.restriction?.[0] === "restricted";
     return el(
       "li",
-      { className: `ruling rating-${rating}${ruling.overridden ? " overridden" : ""}` },
+      { className: `ruling rating-${rating}${allOverridden ? " overridden" : ""}` },
       el("span", { className: "badge", textContent: label("rating", rating), title: active.hints[rating] }),
-      el("span", { className: "ruling-info", textContent: ruling.info ?? "" }),
-      periodStrip(ruling),
-      el("span", { className: "chips" }, ...chipsFor(ruling)),
-      ruling.note && el("span", { className: "ruling-note", textContent: ruling.note }),
-      ruling.overridden && el("span", { className: "overridden-label", textContent: "Overridden here by a more specific ruling" }),
+      el(
+        "span",
+        { className: "ruling-info", textContent: first.info ?? "" },
+        restricted && el("span", { className: "chip chip-restricted", textContent: "Restricted", title: "Extra prerequisites apply; see the definitions" }),
+      ),
+      el("div", { className: "lines" }, ...rulings.map(renderLine)),
+      first.note && el("span", { className: "ruling-note", textContent: first.note }),
+      allOverridden && el("span", { className: "overridden-label", textContent: "Overridden here by a more specific ruling" }),
     );
   }
 
   const ratingIndex = (ruling) => active.ratingOrder.indexOf(ruling.f.rating[0]);
+  const firstPeriod = (ruling) => Math.min(...ruling.f.period?.map((p) => active.options.period.get(p).index ?? 0) ?? [0]);
 
   function renderCard({ item, rulings }) {
-    const sorted = [...rulings].sort(
-      (a, b) => ratingIndex(a) - ratingIndex(b) || (a.info ?? "").localeCompare(b.info ?? ""),
+    const rows = groupRulings(rulings).sort(
+      (a, b) => ratingIndex(a[0]) - ratingIndex(b[0]) || (a[0].info ?? "").localeCompare(b[0].info ?? ""),
     );
+    for (const row of rows) row.sort((a, b) => firstPeriod(a) - firstPeriod(b));
     return el(
       "article",
       { className: "card" },
@@ -291,7 +317,7 @@
         item.group && el("span", { className: "item-group", textContent: `${item.group}:` }),
         el("h4", { className: "card-name", textContent: item.name }),
       ),
-      el("ul", { className: "rulings" }, ...sorted.map(renderRuling)),
+      el("ul", { className: "rulings" }, ...rows.map(renderRow)),
     );
   }
 
