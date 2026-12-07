@@ -1,0 +1,559 @@
+- name: Tent
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Saxon; end opening, periods: all}
+    - {rating: optional, info: Viking; end opening, periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: Side opening, periods: all}
+    - {rating: allowable, info: Viking; end opening, periods: [mid, late, very-late, angevin], cultures: [viking]}
+    - {rating: unacceptable, info: Medieval, periods: all}
+    - {rating: unacceptable, info: Roman, periods: all}
+- name: Canvas
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Linen, periods: all}
+    - {rating: encouraged, info: Wool, periods: all}
+    - {rating: optional, info: Painted in two coloured stripes, periods: all, note: approval required}
+    - {rating: allowable, info: Cotton, periods: all}
+    - {rating: allowable, info: Hemp, periods: all}
+    - {rating: allowable, info: Leather, periods: all}
+- name: Woodwork
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Made from painted (single colour) or unpainted native woods, periods: all}
+    - {rating: allowable, info: Pine; painted; single colour, periods: all}
+    - {rating: unacceptable, info: Pine; unpainted, periods: all}
+- name: Tent peg
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: allowable, info: Antler; handmade, periods: all}
+    - {rating: allowable, info: Iron; handmade, periods: all}
+    - {rating: unacceptable, info: Modern; metal, periods: all}
+- name: Rope
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Bast and withy, periods: all}
+    - {rating: optional, info: Hemp, periods: all}
+    - {rating: unacceptable, info: Manmade fibre, periods: all}
+- name: Fencing
+  category: structures
+  rulings:
+    - {rating: encouraged, info: Wattle, periods: all}
+- name: Fire-pit cover
+  category: structures
+  rulings:
+    - {rating: optional, info: Simple, periods: all}
+    - {rating: allowable, info: Complex, periods: all}
+- name: Ecclesiastical bell tent
+  category: structures
+  rulings:
+    - {rating: optional, periods: all}
+- name: Sash cord
+  category: structures
+  rulings:
+    - {rating: allowable, info: As rope, periods: all}
+- name: Eyelet
+  category: structures
+  rulings:
+    - {rating: unacceptable, info: Metal, periods: all}
+- name: Cord
+  category: structures
+  rulings:
+    - {rating: unacceptable, info: Manmade fibre, periods: all}
+- name: Collar
+  category: structures
+  rulings:
+    - {rating: unacceptable, info: Obvious metal, periods: all}
+- name: Ground sheet
+  category: structures
+  rulings:
+    - {rating: unacceptable, info: Visible, periods: all}
+- name: Bedding
+  category: structures
+  rulings:
+    - {rating: unacceptable, info: Modern, periods: all}
+- name: Bench
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: Low, periods: all}
+    - {rating: optional, info: Tall; at modern sitting height, periods: all}
+- name: Stool
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: Low, periods: all}
+- name: Table
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: Low, periods: all}
+    - {rating: optional, info: Waist height; 4 legs, periods: all}
+    - {rating: allowable, info: Trestle, periods: all}
+- name: Made from ash, oak, beech, birch or native other woods
+  category: furniture
+  rulings:
+    - {rating: encouraged, periods: all}
+- name: Nail
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: Clench, periods: all}
+    - {rating: unacceptable, info: Modern; round headed, periods: all}
+- name: Fur
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: As floor covering, periods: all}
+- name: Rogg
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: As floor covering, periods: all}
+- name: Rug
+  category: furniture
+  rulings:
+    - {rating: encouraged, info: Simple; as floor covering, periods: all}
+- name: Bed
+  category: furniture
+  rulings:
+    - {rating: optional, info: Wooden framed, periods: all}
+- name: Woodwork
+  category: furniture
+  rulings:
+    - {rating: optional, info: Painted, periods: all}
+- name: Table cloth
+  category: furniture
+  rulings:
+    - {rating: optional, periods: all, ranks: [rich]}
+- name: Curtain
+  category: furniture
+  rulings:
+    - {rating: optional, periods: all}
+- name: Chair
+  category: furniture
+  rulings:
+    - {rating: allowable, info: Folding, periods: all}
+    - {rating: allowable, info: With back, periods: all}
+    - {rating: unacceptable, info: Modern; covered, periods: all}
+- name: Furniture
+  category: furniture
+  rulings:
+    - {rating: allowable, info: Pine, periods: all}
+- name: Perimeter post
+  category: furniture
+  rulings:
+    - {rating: allowable, info: Wood or metal, periods: all}
+- name: Rope
+  category: furniture
+  rulings:
+    - {rating: allowable, periods: all}
+- name: Tongue and groove board
+  category: furniture
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Plywood
+  category: furniture
+  rulings:
+    - {rating: unacceptable, info: Visible, periods: all}
+- name: Chipboard
+  category: furniture
+  rulings:
+    - {rating: unacceptable, info: Visible, periods: all}
+- name: MDF
+  category: furniture
+  rulings:
+    - {rating: unacceptable, info: Visible, periods: all}
+- name: Dovetail joint
+  category: furniture
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Jug
+  category: storage
+  rulings:
+    - {rating: encouraged, info: Pottery, periods: all}
+- name: Chest
+  category: storage
+  rulings:
+    - {rating: encouraged, periods: all}
+    - {rating: unacceptable, info: Modern; pine, periods: all}
+- name: Bucket
+  category: storage
+  rulings:
+    - {rating: encouraged, info: Wooden bands, periods: all}
+    - {rating: optional, info: Metal bands, periods: all, cultures: [viking]}
+- name: Box
+  category: storage
+  rulings:
+    - {rating: encouraged, info: Wood; small; with metal hinges, periods: all}
+    - {rating: optional, info: Wood, periods: all}
+    - {rating: unacceptable, info: Modern; pine, periods: all}
+- name: Barrel
+  category: storage
+  rulings:
+    - {rating: encouraged, info: With withy bands, periods: all}
+- name: Cask
+  category: storage
+  rulings:
+    - {rating: encouraged, info: With withy bands, periods: all}
+- name: Basket
+  category: storage
+  rulings:
+    - {rating: encouraged, info: Hazel; round or oval; with bark, periods: all}
+    - {rating: encouraged, info: Wooden bottomed, periods: all}
+    - {rating: optional, info: Birch; with bark, periods: all}
+    - {rating: optional, info: Bramble; with bark, periods: all}
+    - {rating: optional, info: Reed, periods: all}
+    - {rating: optional, info: Willow; with bark, periods: all}
+    - {rating: allowable, info: Square, periods: all}
+    - {rating: allowable, info: With simple lid, periods: all}
+    - {rating: unacceptable, info: Bamboo, periods: all}
+    - {rating: unacceptable, info: 'Bleached, stripped bark or dyed wicker', periods: all}
+    - {rating: unacceptable, info: Sea-grass, periods: all}
+- name: Band box
+  category: storage
+  rulings:
+    - {rating: optional, info: Bark, periods: all}
+- name: Sack
+  category: storage
+  rulings:
+    - {rating: optional, info: Linen, periods: all}
+    - {rating: optional, info: Wool, periods: all}
+- name: Bag
+  category: storage
+  rulings:
+    - {rating: optional, info: Linen, periods: all}
+    - {rating: optional, info: Wool, periods: all}
+    - {rating: allowable, info: Leather, periods: all}
+    - {rating: allowable, info: Linen, periods: all}
+    - {rating: allowable, info: Net; string, periods: all}
+    - {rating: allowable, info: Wool, periods: all}
+- name: S hook
+  category: storage
+  rulings:
+    - {rating: allowable, info: Iron, periods: all}
+- name: Inauthentic item
+  category: storage
+  rulings:
+    - {rating: allowable, info: Fully concealed with linen or wool, periods: all}
+- name: Pottery
+  category: storage
+  rulings:
+    - {rating: unacceptable, info: Terracotta, periods: all}
+- name: Pot
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Earthenware, periods: all}
+- name: Cooking vessel
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Leather, periods: all}
+- name: Ladle
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: optional, info: Iron, periods: all}
+- name: Spatula
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+- name: Bowl
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Soapstone; for cooking, periods: all, cultures: [viking]}
+- name: Fire extinguisher
+  category: cooking
+  rulings:
+    - {rating: encouraged, info: Hidden in red bag, periods: all}
+- name: Fire-pit box
+  category: cooking
+  rulings:
+    - {rating: optional, info: Simple; iron or wood, periods: all}
+    - {rating: allowable, info: Complex; iron or wood, periods: all}
+- name: Cauldron
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all, ranks: [rich]}
+    - {rating: allowable, info: Brass, periods: all, ranks: [rich]}
+    - {rating: allowable, info: Copper, periods: all, ranks: [rich]}
+- name: Trivet
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all, ranks: [rich]}
+- name: Skillet
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all, ranks: [rich]}
+- name: Tripod
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all, ranks: [rich]}
+- name: Spit
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all}
+- name: Fork
+  category: cooking
+  rulings:
+    - {rating: optional, info: Iron, periods: all}
+- name: Bellows
+  category: cooking
+  rulings:
+    - {rating: optional, periods: all}
+- name: Chain
+  category: cooking
+  rulings:
+    - {rating: optional, info: S link; iron, periods: all}
+    - {rating: allowable, info: O link; iron, periods: all}
+- name: Griddle
+  category: cooking
+  rulings:
+    - {rating: allowable, info: Hanging, periods: all}
+- name: Pan
+  category: cooking
+  rulings:
+    - {rating: allowable, info: Ring handled, periods: all}
+- name: Frying pan
+  category: cooking
+  rulings:
+    - {rating: unacceptable, info: Modern, periods: all}
+- name: Saucepan
+  category: cooking
+  rulings:
+    - {rating: unacceptable, info: Modern, periods: all}
+- name: Kettle
+  category: cooking
+  rulings:
+    - {rating: unacceptable, info: Modern, periods: all}
+- name: Roman cooker
+  category: cooking
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Firelighter
+  category: cooking
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Pottery
+  category: cooking
+  rulings:
+    - {rating: unacceptable, info: Terracotta, periods: all}
+- name: Bag
+  category: cooking
+  rulings:
+    - {rating: encouraged, periods: all}
+- name: Bowl
+  category: eating
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: encouraged, info: Wood; drinking, periods: all}
+    - {rating: optional, info: Pottery, periods: all}
+- name: Drinking horn
+  category: eating
+  rulings:
+    - {rating: encouraged, periods: all}
+- name: Knife
+  category: eating
+  rulings:
+    - {rating: encouraged, info: Small, periods: all}
+- name: Spoon
+  category: eating
+  rulings:
+    - {rating: encouraged, info: Bone, periods: all}
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: allowable, info: Horn, periods: all}
+- name: Cup
+  category: eating
+  rulings:
+    - {rating: optional, info: Pottery, periods: all}
+    - {rating: optional, info: Wood, periods: all}
+    - {rating: allowable, info: Persian, periods: all, cultures: [viking], restricted: true}
+- name: Beaker
+  category: eating
+  rulings:
+    - {rating: optional, info: Glass, periods: all, ranks: [rich]}
+    - {rating: allowable, info: Horn, periods: all}
+    - {rating: unacceptable, info: Glass; claw, periods: all}
+- name: Dough trough
+  category: eating
+  rulings:
+    - {rating: optional, periods: all}
+- name: Fork
+  category: eating
+  rulings:
+    - {rating: allowable, info: 2 pronged, periods: all}
+    - {rating: unacceptable, info: 3 or 4 pronged, periods: all}
+- name: Plate
+  category: eating
+  rulings:
+    - {rating: allowable, info: Wood, periods: all}
+    - {rating: unacceptable, info: Pottery, periods: all}
+- name: Platter
+  category: eating
+  rulings:
+    - {rating: allowable, info: Wood, periods: all}
+- name: Costrel
+  category: eating
+  rulings:
+    - {rating: allowable, info: Pottery or leather, periods: all}
+- name: Bottle
+  category: eating
+  rulings:
+    - {rating: unacceptable, info: Ceramic or glass, periods: all}
+- name: Jar
+  category: eating
+  rulings:
+    - {rating: unacceptable, info: Ceramic or glass, periods: all}
+- name: Lamp
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: Oil or wax filled, periods: all}
+    - {rating: allowable, info: Metal bowl oil, periods: all}
+- name: Tallow
+  category: other-items
+  rulings:
+    - {rating: encouraged, periods: all}
+- name: Tafl board
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: optional, info: Leather, periods: all}
+- name: Gaming board
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: optional, info: Leather, periods: all}
+- name: Gaming piece
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: Clay, periods: all}
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: optional, info: Amber, periods: all, ranks: [rich]}
+    - {rating: optional, info: Glass, periods: all, ranks: [rich]}
+- name: First aid kit
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: In green bag, periods: all}
+- name: Comb
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: Antler or bone, periods: all}
+- name: Child
+  category: other-items
+  rulings:
+    - {rating: encouraged, info: 'Quiet, well behaved; listens to their parents; worth a try', periods: all}
+- name: Candle
+  category: other-items
+  rulings:
+    - {rating: optional, info: Beeswax; dipped, periods: all, ranks: [rich]}
+    - {rating: unacceptable, info: Modern; wax, periods: all}
+- name: Rope
+  category: other-items
+  rulings:
+    - {rating: optional, info: Hide, periods: all}
+    - {rating: optional, info: Leather, periods: all}
+- name: Cord
+  category: other-items
+  rulings:
+    - {rating: optional, info: Hide, periods: all}
+    - {rating: optional, info: Leather, periods: all}
+- name: Book
+  category: other-items
+  rulings:
+    - {rating: optional, info: Leather bound, periods: all, ranks: [rich]}
+- name: Scales
+  category: other-items
+  rulings:
+    - {rating: optional, info: Traders, periods: all}
+- name: Ball
+  category: other-items
+  rulings:
+    - {rating: optional, info: Leather, periods: all}
+- name: Toy animal
+  category: other-items
+  rulings:
+    - {rating: optional, info: Wooden, periods: all}
+- name: Flute
+  category: other-items
+  rulings:
+    - {rating: optional, info: Wooden or bone, periods: all}
+- name: Lyre
+  category: other-items
+  rulings:
+    - {rating: optional, periods: all}
+- name: Harp
+  category: other-items
+  rulings:
+    - {rating: optional, info: D-shaped, periods: all, cultures: [english, norman]}
+- name: Pipe
+  category: other-items
+  rulings:
+    - {rating: optional, info: Box cut, periods: all, cultures: [viking]}
+- name: Eel trap
+  category: other-items
+  rulings:
+    - {rating: optional, info: Hazel woven, periods: all}
+- name: Stand
+  category: other-items
+  rulings:
+    - {rating: allowable, periods: all}
+- name: Vellum
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Goat or cow, periods: all, ranks: [rich]}
+- name: Parchment
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Sheepskin, periods: all, ranks: [rich]}
+    - {rating: unacceptable, info: Paper; obvious, periods: all}
+- name: Runic carving
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Younger or Anglo-Frisian futharks, periods: all, note: rare}
+    - {rating: unacceptable, info: 'Elder, ''Armanen'' or Tolkienesque futharks', periods: all}
+- name: Doll
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Simple; children's, periods: all}
+- name: Toy wargear
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Wooden and leather, periods: all}
+- name: Blowing horn
+  category: other-items
+  rulings:
+    - {rating: allowable, periods: all}
+- name: Altar
+  category: other-items
+  rulings:
+    - {rating: allowable, info: Portable, periods: all, ranks: [rich], note: rare}
+- name: Chess set
+  category: other-items
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Lantern
+  category: other-items
+  rulings:
+    - {rating: unacceptable, info: Shuttered, periods: all}
+    - {rating: unacceptable, info: Vellum screened, periods: all}
+- name: Number zero
+  category: other-items
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Arabian numeral
+  category: other-items
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Regia member
+  category: other-items
+  rulings:
+    - {rating: unacceptable, info: Not in kit behind ropeline, periods: all}
+- name: Mobile phone
+  category: other-items
+  rulings:
+    - {rating: unacceptable, info: Left switched on, periods: all}
+- name: Radio
+  category: other-items
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: iPlayer
+  category: other-items
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Tardis
+  category: other-items
+  rulings:
+    - {rating: unacceptable, info: Or similar chrononautical devices, periods: all}

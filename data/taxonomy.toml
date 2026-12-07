@@ -1,0 +1,154 @@
+# Controlled vocabularies for the data/<section>.yaml files and the kit explorer.
+# Maintainer-only: editors never change this file.
+# YAML values may use a key, a label or a code (case-insensitive); order here is display order.
+# Each section is edited in data/<section>.yaml and shown as one tab. Its `facets` list sets which
+# filters the tab offers, and whether its rulings may use `genders` and `periods`.
+
+[site]
+title = "Authenticity Guide"
+organisation = "Regia Anglorum"
+
+[ratings.encouraged]
+label = "Encouraged"
+hint = "Very common"
+
+[ratings.optional]
+label = "Optional"
+hint = "Less common"
+
+[ratings.allowable]
+label = "Allowable"
+hint = "Interpreted or rare"
+
+[ratings.unacceptable]
+label = "Unacceptable"
+hint = "Not to be displayed at events"
+
+[periods.very-early]
+label = "Very early"
+start = 793
+end = 899
+
+[periods.early]
+label = "Early"
+start = 900
+end = 979
+
+[periods.mid]
+label = "Mid"
+start = 980
+end = 1041
+
+[periods.late]
+label = "Late"
+start = 1042
+end = 1079
+
+[periods.very-late]
+label = "Very late"
+start = 1080
+end = 1179
+
+[periods.angevin]
+label = "Angevin"
+start = 1180
+end = 1215
+
+[genders]
+women = "Women"
+men = "Men"
+
+[cultures.english]
+label = "English"
+code = "E"
+
+[cultures.viking]
+label = "Viking"
+code = "V"
+
+[cultures.norman]
+label = "Norman"
+code = "N"
+
+[ranks.rich]
+label = "Rich"
+code = "RICH"
+hint = "Thegn / Odalsbondi / Hauldr or above"
+
+[ranks.average]
+label = "Average"
+code = "AVERAGE"
+hint = "Free people"
+
+[ranks.poor]
+label = "Poor"
+code = "POOR"
+hint = "Bonded / Serf / Slave"
+
+[sections.clothing]
+label = "Clothing"
+facets = ["period", "gender", "category", "rating", "culture", "rank", "restriction"]
+
+[sections.clothing.categories]
+head = "Head"
+under-shirt = "Under shirt / shift"
+dress-tunic = "Dress / tunic"
+belt-bags = "Belt & bags"
+cloak = "Cloak"
+fasteners = "Fasteners"
+legs = "Legs"
+shoes = "Shoes"
+
+[sections.wargear]
+label = "Wargear"
+facets = ["period", "category", "rating", "culture", "rank", "restriction"]
+
+[sections.wargear.categories]
+helm = "Helm"
+armour = "Armour"
+shield = "Shield"
+spear = "Spear"
+knife = "Knife"
+sword = "Sword"
+other = "Other"
+missile = "Missile"
+
+[sections.food]
+label = "Food"
+facets = ["category", "rating", "culture", "rank"]
+note = "A helpful and informative guide only, not an authenticity enforced diet."
+
+[sections.food.rating_hints]
+encouraged = "All social classes"
+optional = "Free people & Rich"
+allowable = "Modern or uncertain items"
+unacceptable = "When on show"
+
+[sections.food.categories]
+drinks = "Drinks"
+cooking = "Cooking"
+oils-salt = "Oils / salt"
+sweet = "Sweet"
+preserving = "Preserving"
+bread = "Bread"
+grains = "Grains"
+vegetables = "Vegetables"
+herbs = "Herbs"
+spices = "Spices"
+meat = "Meat"
+fish = "Fish"
+dairy = "Dairy"
+fruits = "Fruits"
+nuts-seeds = "Nuts / seeds"
+
+[sections.wic]
+label = "Wic equipment"
+facets = ["period", "category", "rating", "culture", "rank", "restriction"]
+
+[sections.wic.categories]
+structures = "Structures"
+furniture = "Furniture"
+storage = "Storage"
+cooking = "Cooking"
+eating = "Eating"
+other-items = "Other items"

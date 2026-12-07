@@ -1,0 +1,1132 @@
+﻿gender,period,category,rating,cultures,ranks,restricted,group,note,text
+women,all,head,encouraged,,,,,,"Wimple or veil over a cap, headscarf or wide headband and that shows the throat"
+women,all,head,optional,,,,,,Headscarf
+women,all,head,optional,,,,,,Cap
+women,all,head,optional,,,,,,Hood
+women,all,under-shirt,encouraged,,,,,,Shift made from linen with a bias edged keyhole or oval neck hole
+women,all,under-shirt,encouraged,,,,,,Natural linen
+women,all,under-shirt,optional,,,,,,Tight sleeves with rucking
+women,all,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,all,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole
+women,all,dress-tunic,encouraged,,,,,,Tight or loose sleeves
+women,all,dress-tunic,optional,,,,,,Dress sleeves to mid forearm
+women,all,belt-bags,encouraged,,,,,,No belts or girdles
+women,all,belt-bags,optional,,,,,,Braided textile belt
+women,all,belt-bags,optional,,,,,,Cloth sash in same material as the dress
+women,all,belt-bags,optional,,,,,,Split end leather belt
+women,all,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,all,belt-bags,optional,,,,,,Small drawstring pouch
+women,all,cloak,encouraged,,,,,,Rectangular cloaks fastened with ties
+women,all,cloak,encouraged,,,,,,Hanging length from knee to mid shin
+women,all,cloak,optional,,,,,,Clasped at the chest with disc brooch
+women,all,cloak,optional,,,,,,"Pinned with ringed pin, penannular"
+women,all,cloak,optional,,,,,,Edged with different coloured facing
+women,all,legs,encouraged,,,,,,Bare legs
+women,all,legs,optional,,,,,,Trousers or hose if hidden
+women,all,legs,optional,,,,,,Leg bindings
+women,all,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,all,shoes,encouraged,,,,,,Bare feet
+women,all,shoes,optional,,,,,,Nålebound socks
+men,all,head,optional,,,,,,Hood
+men,all,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,all,under-shirt,encouraged,,,,,,Side split
+men,all,under-shirt,optional,,,,,,Shirt made from wool
+men,all,under-shirt,optional,,,,,,Dyed a light colour
+men,all,under-shirt,optional,,,,,,Shirts with skirt gores
+men,all,under-shirt,optional,,,,,,Square neck holes
+men,all,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,all,dress-tunic,encouraged,,,,,,Rucked up to knee length with tight rucked sleeves
+men,all,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,all,dress-tunic,optional,,,,,,Tunics made of linen
+men,all,dress-tunic,optional,,,,,,Neck hole closed with ties
+men,all,dress-tunic,optional,,,,,,"Tunics with hems that end up to 2"" above the knee"
+men,all,belt-bags,encouraged,,,,,,Buckled leather belt or cloth tie hidden by tunic
+men,all,belt-bags,encouraged,,,,,,Small knife in sheath
+men,all,belt-bags,optional,,,,,,Split end leather belt
+men,all,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,all,belt-bags,optional,,,,,,Small drawstring pouch
+men,all,cloak,encouraged,,,,,,"Rectangular cloaks pinned at shoulder with disc brooch, ringed pin or pennanular"
+men,all,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,all,cloak,optional,,,,,,Edged with different coloured facing
+men,all,legs,encouraged,,,,,,Wool trousers or hose tight to legs
+men,all,legs,encouraged,,,,,,Bare legs
+men,all,legs,optional,,,,,,Leg bindings worn spirally around the lower leg
+men,all,legs,optional,,,,,,Trousers or hose with integral feet
+men,all,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,all,shoes,encouraged,,,,,,Bare feet
+men,all,shoes,optional,,,,,,Nålebound socks
+women,very-early,head,encouraged,E,,,,,Palla
+women,very-early,head,encouraged,E,,,,,"Veil over a cap, headscarf or wide headband and that shows the throat"
+women,very-early,head,encouraged,V,,,,,Dublin scarf with hair showing in an authentic style
+women,very-early,head,encouraged,V,,,,,Cap with hair showing
+women,very-early,head,optional,V,,,,,Bareheaded long hair (past shoulder)
+women,very-early,head,optional,V,,,,,Bead necklace
+women,very-early,head,allowable,,POOR,,,,Headscarves
+women,very-early,head,allowable,,POOR,,,,Hoods
+women,very-early,head,allowable,E,,,,,"Wimple over a cap, headscarf or wide headband"
+women,very-early,head,allowable,V,,,,,Sprang hair net
+women,very-early,head,unacceptable,E,,,,,Bareheaded women / teenage girls
+women,very-early,head,unacceptable,,,,,,Obviously dyed hair
+women,very-early,head,unacceptable,,,,,,Makeup
+women,very-early,head,unacceptable,,,,,,Any tie or fillet worn over the head covering
+women,very-early,head,unacceptable,,,,,,Veils with long tails
+women,very-early,under-shirt,encouraged,,,,,,Shift made from linen with a bias edged keyhole or oval neck hole
+women,very-early,under-shirt,encouraged,,,,,,Natural linen
+women,very-early,under-shirt,optional,E,,,,,Tight sleeves with rucking
+women,very-early,under-shirt,optional,V,,,,,Pleated shift
+women,very-early,under-shirt,optional,V,,,,,Small brooch at throat
+women,very-early,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,very-early,under-shirt,allowable,,,,,,Different colour square or round facing
+women,very-early,under-shirt,allowable,,,,,,Dyed a strong colour
+women,very-early,under-shirt,allowable,,RICH,,,,Embroidery
+women,very-early,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,very-early,under-shirt,unacceptable,,,,,,Other decoration
+women,very-early,under-shirt,unacceptable,,,,,,Visible Shift above mid-calf
+women,very-early,under-shirt,unacceptable,E,,,,,Brooch at throat
+women,very-early,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole
+women,very-early,dress-tunic,encouraged,,,,,,Tight or loose sleeves
+women,very-early,dress-tunic,encouraged,E,RICH,,,,Embroidery
+women,very-early,dress-tunic,encouraged,V,,,,,Wool or linen hangerock to mid shin (must be worn with oval brooches)
+women,very-early,dress-tunic,optional,E,,,,,Dress sleeves to mid forearm
+women,very-early,dress-tunic,optional,V,,,,,Beads between oval brooches
+women,very-early,dress-tunic,optional,,,,Decorated with,,Decorative seams
+women,very-early,dress-tunic,optional,,,,Decorated with,,Braid
+women,very-early,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,very-early,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,very-early,dress-tunic,optional,E,RICH,,Decorated with,,Embroidery
+women,very-early,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,very-early,dress-tunic,allowable,,,,,,Dress made from linen
+women,very-early,dress-tunic,allowable,,RICH,,,,Decorated hem with an embroidered facing or braid
+women,very-early,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,very-early,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,very-early,dress-tunic,unacceptable,,,,,,Dress to mid shin (must be worn with ankle length shift)
+women,very-early,dress-tunic,unacceptable,,,,,,Norman style dress
+women,very-early,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,very-early,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,very-early,dress-tunic,unacceptable,,,,,,Other decoration including chunky wool
+women,very-early,belt-bags,encouraged,,,,,,No belts or girdles
+women,very-early,belt-bags,optional,,,,,,Braided textile belt
+women,very-early,belt-bags,optional,E,,,,,Cloth sash in same material as garment worn with - dress or mantle
+women,very-early,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,very-early,belt-bags,optional,,,,,,Drawstring pouch
+women,very-early,belt-bags,optional,V,,,,,Small knife in sheath
+women,very-early,belt-bags,allowable,,,,,,Woven textile girdle
+women,very-early,belt-bags,allowable,,,,,,Hidden leather tie belt
+women,very-early,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,very-early,belt-bags,allowable,,,,,,Forged snips in sheath
+women,very-early,belt-bags,allowable,E,,,,,Small knife in sheath
+women,very-early,belt-bags,unacceptable,,,,,,Chunky wool girdle
+women,very-early,belt-bags,unacceptable,,,,,,Leather belts with buckles
+women,very-early,belt-bags,unacceptable,,,,,,Box pouch
+women,very-early,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,very-early,cloak,encouraged,,,,,,Cloaks clasped at the chest with disc brooch
+women,very-early,cloak,encouraged,V,,,,,"Pinned with ringed pin, penannular"
+women,very-early,cloak,optional,,,,,,Edged with different coloured facing
+women,very-early,cloak,optional,V,,,,,Backtrain suspended from oval brooches
+women,very-early,cloak,optional,V,,,,>850AD,Pinned with trefoil
+women,very-early,cloak,allowable,E,,,,,Mantles
+women,very-early,cloak,allowable,,,,,,Hooded cloaks
+women,very-early,cloak,allowable,V,,,,,Long jackets (With brooch)
+women,very-early,cloak,allowable,,,,,,Cloak pinned with pin or penannular
+women,very-early,cloak,unacceptable,,,,,,Cloaks pinned at hip
+women,very-early,cloak,unacceptable,,,,,,Different coloured lining
+women,very-early,legs,encouraged,,,,,,Bare legs
+women,very-early,legs,allowable,,,,,,Trousers or hose if hidden
+women,very-early,legs,allowable,,,,,,Leg bindings
+women,very-early,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,very-early,shoes,encouraged,,,,,,Bare feet
+women,very-early,shoes,optional,V,,,,,Nålebound socks
+women,very-early,shoes,allowable,V,,,,,Ankle boots (up to top of ankle bone)
+women,very-early,shoes,allowable,E,,,,,Nålebound socks
+women,very-early,shoes,allowable,,,,,,Foot wraps or sock bags
+women,very-early,shoes,allowable,,,,,,Footed hose or half hose
+women,very-early,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,very-early,shoes,unacceptable,,,,,,12th C. or later patterns
+women,very-early,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,very-early,head,encouraged,,,,,,Bare headedness
+men,very-early,head,optional,,,,,,Wool hoods
+men,very-early,head,allowable,,,,,,Linen or leather hoods
+men,very-early,head,allowable,,,,,,Skull caps
+men,very-early,head,allowable,,,,,,Necklace with 2 beads
+men,very-early,head,allowable,,POOR,R,,,Straw hats
+men,very-early,head,allowable,,,R,,,Frisian caps
+men,very-early,head,allowable,V,,R,,,Birka style hats with fittings
+men,very-early,head,unacceptable,,,,,,Cloth “Phrygian caps”
+men,very-early,head,unacceptable,,,,,,Obviously dyed hair
+men,very-early,head,unacceptable,,,,,,Bead necklaces
+men,very-early,head,unacceptable,,,R,,,Nålebound caps
+men,very-early,head,unacceptable,,,,,,Fur caps
+men,very-early,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,very-early,under-shirt,encouraged,,,,,,Side split
+men,very-early,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,very-early,under-shirt,optional,,,,,,Shirt made from wool
+men,very-early,under-shirt,optional,,,,,,Dyed a light colour
+men,very-early,under-shirt,optional,,,,,,Shirts with skirt gores
+men,very-early,under-shirt,optional,,,,,,Square neck holes
+men,very-early,under-shirt,allowable,V,,,,,Shirt as outer garment tucked into trousers
+men,very-early,under-shirt,allowable,V,,,,,Short shirt as outer garment
+men,very-early,under-shirt,allowable,,,,,,Different colour round or square facing
+men,very-early,under-shirt,allowable,,,,,,Dyed a strong colour
+men,very-early,under-shirt,allowable,,RICH,,,,Embroidery
+men,very-early,under-shirt,unacceptable,,,,,,Shirts visible below tunic
+men,very-early,under-shirt,unacceptable,,,,,,Front split
+men,very-early,under-shirt,unacceptable,,,,,,Other decoration
+men,very-early,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,very-early,dress-tunic,encouraged,E,,,,,Rucked up to knee length with tight rucked sleeves
+men,very-early,dress-tunic,encouraged,V,,,,,Shorter tunics un-rucked to knee length with tight sleeves and no rucking
+men,very-early,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,very-early,dress-tunic,optional,,,,,,Tunics made of linen
+men,very-early,dress-tunic,optional,,,,,,Neck hole closed with ties
+men,very-early,dress-tunic,optional,,,,Decorated with,,Decorative seams
+men,very-early,dress-tunic,optional,,,,Decorated with,,Braid
+men,very-early,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,very-early,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,very-early,dress-tunic,optional,E,RICH,,Decorated with,,Embroidery
+men,very-early,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,very-early,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,very-early,dress-tunic,allowable,V,,,,,Shorter tunics un-rucked to mid-thigh
+men,very-early,dress-tunic,allowable,,,,,,Tunics with faced round or square keyhole style neck holes
+men,very-early,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye fastener
+men,very-early,dress-tunic,allowable,,,R,,,Side split
+men,very-early,dress-tunic,unacceptable,,,,,,Front split
+men,very-early,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,very-early,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,very-early,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,very-early,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,very-early,dress-tunic,unacceptable,,,,Decorated with,,Chunky wool
+men,very-early,dress-tunic,unacceptable,,,,Decorated with,,braid/facing around hem
+men,very-early,belt-bags,encouraged,E,,,,,Buckled leather belt or cloth tie hidden by tunic
+men,very-early,belt-bags,encouraged,,,,,,Small knife in sheath
+men,very-early,belt-bags,optional,V,,,,,Visible buckled leather belts or cloth tie
+men,very-early,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,very-early,belt-bags,optional,,,,,,Drawstring pouch
+men,very-early,belt-bags,allowable,E,,,,,Visible buckled leather belts or cloth ties
+men,very-early,belt-bags,allowable,,,,,,Split end leather belts
+men,very-early,belt-bags,allowable,V,,,,,Belts with metal plates
+men,very-early,belt-bags,allowable,V,,R,,,Birka style pouches
+men,very-early,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,very-early,belt-bags,unacceptable,,,,,,Belts knotted around the buckle
+men,very-early,belt-bags,unacceptable,,,,,,Long hanging belt end
+men,very-early,belt-bags,unacceptable,,,,,,Chunky wool belt
+men,very-early,belt-bags,unacceptable,,,,,,Box pouches
+men,very-early,cloak,encouraged,E,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,very-early,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,very-early,cloak,optional,V,,,,,Pinned with metal or bone pin or metal penannular
+men,very-early,cloak,optional,,,,,,Edged with different coloured facing
+men,very-early,cloak,optional,V,,R,,,Wrap around jackets
+men,very-early,cloak,optional,,,,,,Cloaks with tassels
+men,very-early,cloak,allowable,,,,,,Cloaks pinned at chest
+men,very-early,cloak,allowable,,,,,,Fur or piled wool lining
+men,very-early,cloak,allowable,V,,R,,,Long buttoned jacket
+men,very-early,cloak,allowable,,,,,,Pinned with penannular
+men,very-early,cloak,allowable,V,RICH,,,,Cloak ribbons
+men,very-early,cloak,allowable,,RICH,R,,,Different coloured linings
+men,very-early,cloak,allowable,,POOR,R,,,Hooded mantle
+men,very-early,cloak,unacceptable,,,,,,Mantles
+men,very-early,cloak,unacceptable,,,,,,Different coloured lining
+men,very-early,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,very-early,legs,encouraged,,,,,,Wool trousers or hose tight to legs with leg bindings
+men,very-early,legs,encouraged,,,,,,Trousers or hose with integral feet
+men,very-early,legs,encouraged,,POOR,,,,Bare legs
+men,very-early,legs,optional,,,,,,Wool trousers or hose tight to legs with no leg bindings
+men,very-early,legs,optional,V,,,,,Loose legged trousers or baggy trousers to knee
+men,very-early,legs,allowable,,,,,,Linen trousers or hose
+men,very-early,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,very-early,legs,allowable,,RICH,,,,Elaborate ties or leather garter below knee
+men,very-early,legs,allowable,,,,,,Braies worn on their own
+men,very-early,legs,unacceptable,E,,,,,Loose legged trousers
+men,very-early,legs,unacceptable,,,,,,Cross gartering
+men,very-early,legs,unacceptable,,,,,,Baggy trousers tied at the ankle
+men,very-early,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,very-early,shoes,encouraged,,,,,,Bare feet
+men,very-early,shoes,optional,V,,,,,Nålebound socks
+men,very-early,shoes,allowable,E,,,,,Nålebound socks
+men,very-early,shoes,allowable,V,,,,,Carolingian 3 toggled tall boot
+men,very-early,shoes,allowable,,,,,,Foot wraps or sock bags
+men,very-early,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+men,very-early,shoes,unacceptable,,,,,,12th C. or later patterns
+men,very-early,shoes,unacceptable,,,,,,8th C. or earlier patterns
+women,early,head,encouraged,E,,,,,"Veils over a cap, headscarf or wide headband and that shows the throat"
+women,early,head,encouraged,V,,,,,Dublin scarf with hair showing in an authentic style
+women,early,head,encouraged,V,,,,,Cap with hair showing
+women,early,head,optional,E,,,,,"Wimple over a cap, headscarf or wide headband"
+women,early,head,optional,V,,,,,Bareheaded long hair (past shoulder)
+women,early,head,optional,V,,,,,Bead necklace
+women,early,head,allowable,,POOR,,,,Headscarves
+women,early,head,allowable,,POOR,,,,Hoods
+women,early,head,allowable,E,,,,,Palla
+women,early,head,allowable,E,RICH,,,,Veils with long tails
+women,early,head,allowable,V,,,,,Sprang hair net
+women,early,head,unacceptable,E,,,,,Bareheaded women / teenage girls
+women,early,head,unacceptable,,,,,,Obviously dyed hair
+women,early,head,unacceptable,,,,,,Makeup
+women,early,head,unacceptable,,,,,,Any tie or fillet worn over the head covering
+women,early,under-shirt,encouraged,,,,,,Shift made from linen with a bias edged keyhole or oval neck hole
+women,early,under-shirt,encouraged,,,,,,Natural linen
+women,early,under-shirt,optional,E,,,,,Tight sleeves with rucking
+women,early,under-shirt,optional,V,,,,,Pleated shift
+women,early,under-shirt,optional,V,,,,,Small brooch at throat
+women,early,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,early,under-shirt,allowable,,,,,,Different colour square or round facing
+women,early,under-shirt,allowable,,,,,,Dyed a strong colour
+women,early,under-shirt,allowable,,RICH,,,,Embroidery
+women,early,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,early,under-shirt,unacceptable,,,,,,Other decoration
+women,early,under-shirt,unacceptable,,,,,,Visible shift above mid-calf
+women,early,under-shirt,unacceptable,E,,,,,Brooch at the throat
+women,early,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole
+women,early,dress-tunic,encouraged,,,,,,Tight or loose sleeves
+women,early,dress-tunic,encouraged,E,RICH,,,,Embroidery
+women,early,dress-tunic,encouraged,V,,,,,Wool or linen hangerock to mid shin (must be worn with oval brooches)
+women,early,dress-tunic,optional,E,,,,,Dress sleeves to mid forearm
+women,early,dress-tunic,optional,E,,,,,Dress to mid shin (must be worn with ankle length shift)
+women,early,dress-tunic,optional,V,,,,,Beads between oval brooches
+women,early,dress-tunic,optional,,,,Decorated with,,Decorative seams
+women,early,dress-tunic,optional,,,,Decorated with,,Braid
+women,early,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,early,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,early,dress-tunic,optional,E,RICH,,Decorated with,,Embroidery
+women,early,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,early,dress-tunic,allowable,,,,,,Dress made from linen
+women,early,dress-tunic,allowable,,RICH,,,,Decorated hem with an embroidered facing or braid
+women,early,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,early,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,early,dress-tunic,unacceptable,,,,,,Norman style dress
+women,early,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,early,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,early,dress-tunic,unacceptable,,,,,,Other decoration including chunky wool
+women,early,belt-bags,encouraged,,,,,,No belts or girdles
+women,early,belt-bags,optional,,,,,,Braided textile belt
+women,early,belt-bags,optional,E,,,,,Cloth sash in same material as garment worn with - dress or mantle
+women,early,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,early,belt-bags,optional,,,,,,Drawstring pouch
+women,early,belt-bags,optional,V,,,,,Small knife in sheath
+women,early,belt-bags,allowable,,,,,,Woven textile girdle
+women,early,belt-bags,allowable,,,,,,Hidden leather tie belt
+women,early,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,early,belt-bags,allowable,,,,,,Forged snips in sheath
+women,early,belt-bags,allowable,E,,,,,Small knife in sheath
+women,early,belt-bags,unacceptable,,,,,,Chunky wool girdle
+women,early,belt-bags,unacceptable,,,,,,Leather belts with buckles
+women,early,belt-bags,unacceptable,,,,,,Box pouch
+women,early,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,early,cloak,encouraged,,,,,,Cloaks clasped at the chest with disc brooch
+women,early,cloak,encouraged,V,,,,,"Pinned with ringed pin, penannular or trefoil"
+women,early,cloak,optional,E,,,,,Mantles
+women,early,cloak,optional,,,,,,Edged with different coloured facing
+women,early,cloak,optional,V,,,,,Backtrain suspended from oval brooches
+women,early,cloak,allowable,,,,,,Hooded cloaks
+women,early,cloak,allowable,V,,,,,Long jackets (With brooch)
+women,early,cloak,allowable,,,,,,Cloak pinned with pin or penannular
+women,early,cloak,unacceptable,,,,,,Cloaks pinned at hip
+women,early,cloak,unacceptable,,,,,,Different coloured lining
+women,early,legs,encouraged,,,,,,Bare legs
+women,early,legs,allowable,,,,,,Trousers or hose if hidden
+women,early,legs,allowable,,,,,,Leg bindings
+women,early,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,early,shoes,encouraged,,,,,,Bare feet
+women,early,shoes,optional,V,,,,,Nålebound socks
+women,early,shoes,allowable,V,,,,,Ankle boots (up to top of ankle bone)
+women,early,shoes,allowable,E,,,,,Nålebound socks
+women,early,shoes,allowable,,,,,,Foot wraps or sock bags
+women,early,shoes,allowable,,,,,,Footed hose or half hose
+women,early,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,early,shoes,unacceptable,,,,,,12th C. or later patterns
+women,early,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,early,head,encouraged,,,,,,Bare headedness
+men,early,head,optional,,,,,,Wool hoods
+men,early,head,allowable,,,,,,Linen or leather hoods
+men,early,head,allowable,,,,,,Skull caps
+men,early,head,allowable,,POOR,R,,,Straw hats
+men,early,head,allowable,,,,,,Necklace with 2 beads
+men,early,head,allowable,,,R,,,Frisian caps
+men,early,head,allowable,V,,R,,,Birka style hats with fittings
+men,early,head,unacceptable,,,,,,"Cloth ""Phrygian caps"""
+men,early,head,unacceptable,,,,,,Obviously dyed hair
+men,early,head,unacceptable,,,,,,Bead necklaces
+men,early,head,unacceptable,,,R,,,Nålebound caps
+men,early,head,unacceptable,,,,,,Fur caps
+men,early,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,early,under-shirt,encouraged,,,,,,Side split
+men,early,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,early,under-shirt,optional,,,,,,Shirt made from wool
+men,early,under-shirt,optional,,,,,,Dyed a light colour
+men,early,under-shirt,optional,,,,,,Shirts with skirt gores
+men,early,under-shirt,optional,,,,,,Square neck holes
+men,early,under-shirt,allowable,V,,,,,Shirt as outer garment tucked into trousers
+men,early,under-shirt,allowable,V,,,,,Short shirt as outer garment
+men,early,under-shirt,allowable,,,,,,Different colour round or square facing
+men,early,under-shirt,allowable,,,,,,Dyed a strong colour
+men,early,under-shirt,allowable,,RICH,,,,Embroidery
+men,early,under-shirt,unacceptable,,,,,,Shirts visible below tunic
+men,early,under-shirt,unacceptable,,,,,,Front split
+men,early,under-shirt,unacceptable,,,,,,Other decoration
+men,early,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,early,dress-tunic,encouraged,E,,,,,Rucked up to knee length with tight rucked sleeves
+men,early,dress-tunic,encouraged,V,,,,,Shorter tunics un-rucked to knee length with tight sleeves and no rucking
+men,early,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,early,dress-tunic,optional,,,,,,Tunics made of linen
+men,early,dress-tunic,optional,,,,,,Neck hole closed with ties
+men,early,dress-tunic,optional,,,,Decorated with,,Decorative seams
+men,early,dress-tunic,optional,,,,Decorated with,,Braid
+men,early,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,early,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,early,dress-tunic,optional,E,RICH,,Decorated with,,Embroidery
+men,early,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,early,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,early,dress-tunic,allowable,V,,,,,Shorter tunics un-rucked to mid-thigh
+men,early,dress-tunic,allowable,,,,,,Tunics with faced round or square keyhole style neck hole
+men,early,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye
+men,early,dress-tunic,allowable,,,R,,,Side split
+men,early,dress-tunic,unacceptable,,,,,,Front split
+men,early,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,early,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,early,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,early,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,early,dress-tunic,unacceptable,,,,Decorated with,,Chunky wool
+men,early,dress-tunic,unacceptable,,,,Decorated with,,braid/facing around hem
+men,early,belt-bags,encouraged,E,,,,,Buckled leather belt or cloth tie hidden by tunic
+men,early,belt-bags,encouraged,,,,,,Small knife in sheath
+men,early,belt-bags,optional,V,,,,,Visible buckled leather belts or cloth tie
+men,early,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,early,belt-bags,optional,,,,,,Drawstring pouch
+men,early,belt-bags,allowable,E,,,,,Visible buckled leather belts or cloth ties
+men,early,belt-bags,allowable,,,,,,Split end leather belts
+men,early,belt-bags,allowable,V,,,,,Belts with metal plates
+men,early,belt-bags,allowable,V,,R,,,Birka style pouches
+men,early,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,early,belt-bags,unacceptable,,,,,,Belts knotted around the buckle
+men,early,belt-bags,unacceptable,,,,,,Long hanging belt end
+men,early,belt-bags,unacceptable,,,,,,Chunky wool belt
+men,early,belt-bags,unacceptable,,,,,,Box pouches
+men,early,cloak,encouraged,E,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,early,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,early,cloak,optional,V,,,,,Pinned with metal or bone pin or metal penannular
+men,early,cloak,optional,,,,,,Edged with different coloured facing
+men,early,cloak,optional,V,,R,,,Wrap around jackets
+men,early,cloak,optional,,,,,,Cloaks with tassels
+men,early,cloak,allowable,,,,,,Cloaks pinned at front
+men,early,cloak,allowable,,,,,,Fur or piled wool lining
+men,early,cloak,allowable,V,,R,,,Long buttoned jacket
+men,early,cloak,allowable,,,,,,Pinned with penannular
+men,early,cloak,allowable,V,RICH,,,,Cloak ribbons
+men,early,cloak,allowable,,RICH,R,,,Different coloured linings
+men,early,cloak,allowable,,POOR,R,,,Hooded mantle
+men,early,cloak,unacceptable,,,,,,Mantles
+men,early,cloak,unacceptable,,,,,,Different coloured lining
+men,early,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,early,legs,encouraged,,,,,,Wool trousers or hose tight to legs with leg bindings
+men,early,legs,encouraged,,,,,,Trousers or hose with integral feet
+men,early,legs,encouraged,,POOR,,,,Bare legs
+men,early,legs,optional,,,,,,Wool trousers or hose tight to legs with no leg bindings
+men,early,legs,optional,V,,,,,Loose legged trousers or baggy trousers to knee
+men,early,legs,allowable,,,,,,Linen trousers or hose
+men,early,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,early,legs,allowable,,RICH,,,,Elaborate ties or leather garter below knee
+men,early,legs,allowable,,,,,,Non-visible Braies worn on their own
+men,early,legs,unacceptable,E,,,,,Loose legged trousers
+men,early,legs,unacceptable,,,,,,Cross gartering
+men,early,legs,unacceptable,,,,,,Baggy trousers tied at the ankle
+men,early,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,early,shoes,encouraged,,,,,,Bare feet
+men,early,shoes,optional,V,,,,,Nålebound socks
+men,early,shoes,allowable,E,,,,,Nålebound socks
+men,early,shoes,allowable,V,,,,,Carolingian 3 toggled tall boot
+men,early,shoes,allowable,,,,,,Foot wraps or sock bags
+men,early,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+men,early,shoes,unacceptable,,,,,,12th C. or later patterns
+men,early,shoes,unacceptable,,,,,,8th C. or earlier patterns
+women,mid,head,encouraged,,,,,,"Veil or wimple over a cap, headscarf or wide headband and that shows the throat"
+women,mid,head,optional,,RICH,,,,Veils worn over decorative headbands
+women,mid,head,allowable,,POOR,,,,Headscarves
+women,mid,head,allowable,,POOR,,,,Hoods
+women,mid,head,allowable,,RICH,,,,Veils with long tails
+women,mid,head,unacceptable,,,,,,Bareheaded women / teenage girls
+women,mid,head,unacceptable,,,,,,Obviously dyed hair
+women,mid,head,unacceptable,,,,,,Makeup
+women,mid,head,unacceptable,,,,,,Any tie or fillet worn over the head covering
+women,mid,head,unacceptable,,,,,,Bead necklace
+women,mid,head,unacceptable,,,,,,Palla
+women,mid,under-shirt,encouraged,,,,,,"Shift made from linen, ankle length with a bias edged keyhole or oval neck hole"
+women,mid,under-shirt,encouraged,,,,,,Natural linen
+women,mid,under-shirt,encouraged,,,,,,Tight sleeves with rucking
+women,mid,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,mid,under-shirt,optional,,RICH,,,,Embroidery
+women,mid,under-shirt,allowable,,,,,,Different colour square or round facing
+women,mid,under-shirt,allowable,,,,,,Dyed a strong colour
+women,mid,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,mid,under-shirt,unacceptable,,,,,,Other decoration
+women,mid,under-shirt,unacceptable,,,,,,Visible shift above mid-calf
+women,mid,under-shirt,unacceptable,,,,,,Pleated underdress
+women,mid,under-shirt,unacceptable,,,,,,Brooch worn at throat
+women,mid,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole and loose sleeves to mid forearm
+women,mid,dress-tunic,encouraged,,RICH,,,,Embroidery
+women,mid,dress-tunic,optional,,,,,,Dress to mid shin (must be worn with ankle length shift)
+women,mid,dress-tunic,optional,,,,Decorated with,,Decorative seams
+women,mid,dress-tunic,optional,,,,Decorated with,,Braid
+women,mid,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,mid,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,mid,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+women,mid,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,mid,dress-tunic,allowable,,,,,,Tight sleeves
+women,mid,dress-tunic,allowable,,,,,,Dress made from linen
+women,mid,dress-tunic,allowable,,RICH,,,,Decorated hem with an embroidered facing or braid
+women,mid,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,mid,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,mid,dress-tunic,unacceptable,,,,,,Norman style dress
+women,mid,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,mid,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,mid,dress-tunic,unacceptable,,,,,,Other decoration including chunky wool
+women,mid,dress-tunic,unacceptable,,,,,,Hangerock or oval brooches
+women,mid,belt-bags,encouraged,,,,,,No belts or girdles
+women,mid,belt-bags,optional,,,,,,Cloth sash in same material as garment worn with - dress or mantle
+women,mid,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,mid,belt-bags,optional,,,,,,Drawstring pouch
+women,mid,belt-bags,allowable,,,,,,Braided or woven textile girdle (no dangling ends)
+women,mid,belt-bags,allowable,,,,,,Hidden leather tie belt
+women,mid,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,mid,belt-bags,allowable,,,,,,Forged snips in sheath
+women,mid,belt-bags,allowable,,,,,,Small knife in sheath
+women,mid,belt-bags,unacceptable,,,,,,Chunky wool girdle
+women,mid,belt-bags,unacceptable,,,,,,Leather belts with buckles
+women,mid,belt-bags,unacceptable,,,,,,Box pouch
+women,mid,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,mid,cloak,encouraged,,,,,,Mantles
+women,mid,cloak,optional,,,,,,Cloaks clasped at the chest with disc brooch
+women,mid,cloak,allowable,,,,,,Cloak pinned with a pin or penannular
+women,mid,cloak,unacceptable,,,,,,Trefoil brooches
+women,mid,cloak,unacceptable,,,,,,Equal armed brooches
+women,mid,cloak,unacceptable,,,,,,Backtrains
+women,mid,cloak,unacceptable,,,,,,Different coloured lining
+women,mid,legs,encouraged,,,,,,Bare legs
+women,mid,legs,allowable,,,,,,Trousers or hose if hidden
+women,mid,legs,allowable,,,,,,Leg bindings
+women,mid,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,mid,shoes,encouraged,,,,,,Bare feet
+women,mid,shoes,allowable,,,,,,Nålebound socks
+women,mid,shoes,allowable,,,,,,Ankle boots (up to top of ankle bone)
+women,mid,shoes,allowable,,,,,,Foot wraps or sock bags
+women,mid,shoes,allowable,,,,,,Footed hose or half hose
+women,mid,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,mid,shoes,unacceptable,,,,,,12th C. or later patterns
+women,mid,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,mid,head,encouraged,,,,,,Bare headedness
+men,mid,head,optional,,,,,,Wool hoods
+men,mid,head,allowable,,,,,,Linen or leather hoods
+men,mid,head,allowable,,,,,,Skull caps
+men,mid,head,allowable,,POOR,R,,,Straw hats
+men,mid,head,allowable,,,,,,Necklace with 2 beads
+men,mid,head,allowable,E,RICH,,,,Pointed hats
+men,mid,head,unacceptable,,,,,,Cloth “Phrygian caps”
+men,mid,head,unacceptable,,,,,,Obviously dyed hair
+men,mid,head,unacceptable,,,,,,Bead necklaces
+men,mid,head,unacceptable,,,,,,Frisian caps
+men,mid,head,unacceptable,,,R,,,Nålebound caps
+men,mid,head,unacceptable,,,,,,Fur caps
+men,mid,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,mid,under-shirt,encouraged,,,,,,Side split
+men,mid,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,mid,under-shirt,optional,,,,,,Shirt made from wool
+men,mid,under-shirt,optional,,,,,,Dyed a light colour
+men,mid,under-shirt,optional,,,,,,Shirts with skirt gores
+men,mid,under-shirt,allowable,,,,,,Different colour round or square facing
+men,mid,under-shirt,allowable,,,,,,Dyed a strong colour
+men,mid,under-shirt,allowable,,RICH,,,,Embroidery
+men,mid,under-shirt,unacceptable,,,,,,Shirts visible below tunic
+men,mid,under-shirt,unacceptable,,,,,,Front split
+men,mid,under-shirt,unacceptable,,,,,,Other decoration
+men,mid,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,mid,dress-tunic,encouraged,,,,,,Rucked up to knee length with tight rucked sleeves
+men,mid,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,mid,dress-tunic,encouraged,,,,,,Tunics with faced square keyhole style neck hole
+men,mid,dress-tunic,optional,,,,,,Tunics made of linen
+men,mid,dress-tunic,optional,,,,,,Tunics with faced round keyhole style neck hole
+men,mid,dress-tunic,optional,,,,,,Neck hole closed with ties
+men,mid,dress-tunic,optional,,,,Decorated with,,Decorative seams
+men,mid,dress-tunic,optional,,,,Decorated with,,Braid
+men,mid,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,mid,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,mid,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+men,mid,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,mid,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,mid,dress-tunic,optional,,,,,,Simple embroidery around the skirt (but not around the hem)
+men,mid,dress-tunic,allowable,,,,,,Tight sleeves with no rucking
+men,mid,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye
+men,mid,dress-tunic,allowable,,,R,,,Side split
+men,mid,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,mid,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,mid,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,mid,dress-tunic,unacceptable,,,,,,Front splits
+men,mid,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,mid,dress-tunic,unacceptable,,,,Decorated with,,Chunky wool
+men,mid,dress-tunic,unacceptable,,,,Decorated with,,"facing, braid or embroidery around the hem"
+men,mid,belt-bags,encouraged,,,,,,Buckled leather belt or cloth tie hidden by tunic
+men,mid,belt-bags,encouraged,,,,,,Small knife in sheath
+men,mid,belt-bags,optional,V,,,,,Visible buckled leather belts or cloth tie
+men,mid,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,mid,belt-bags,optional,,,,,,Drawstring pouch
+men,mid,belt-bags,allowable,E,,,,,Visible leather belt or cloth tie
+men,mid,belt-bags,allowable,,,,,,Split end leather belts
+men,mid,belt-bags,allowable,V,,,,,Belts with metal plates
+men,mid,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,mid,belt-bags,unacceptable,,,,,,Belts knotted around the buckle
+men,mid,belt-bags,unacceptable,,,,,,Long hanging belt end
+men,mid,belt-bags,unacceptable,,,,,,Chunky wool belt
+men,mid,belt-bags,unacceptable,,,,,,Box pouch
+men,mid,cloak,encouraged,E,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,mid,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,mid,cloak,optional,,,,,,Pinned with metal or bone pin
+men,mid,cloak,optional,,RICH,,,,Cloak ribbons
+men,mid,cloak,optional,,,,,,Edged with different coloured facing
+men,mid,cloak,optional,,,,,,Cloaks with tassels
+men,mid,cloak,allowable,,,,,,Cloaks pinned at chest
+men,mid,cloak,allowable,,,,,,Fur or piled wool lining
+men,mid,cloak,allowable,,,,,,Pinned with penannular
+men,mid,cloak,allowable,,RICH,R,,,Different coloured linings
+men,mid,cloak,allowable,,POOR,R,,,Hooded mantle
+men,mid,cloak,unacceptable,,,,,,Viking jackets
+men,mid,cloak,unacceptable,,,,,,Mantles
+men,mid,cloak,unacceptable,,,,,,Cloaks pinned at hip
+men,mid,cloak,unacceptable,,,,,,Different coloured lining
+men,mid,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,mid,legs,encouraged,,,,,,Wool trousers or hose tight to legs with leg bindings
+men,mid,legs,encouraged,,,,,,Trousers or hose with integral feet
+men,mid,legs,encouraged,,POOR,,,,Bare legs
+men,mid,legs,optional,,,,,,Wool trousers or hose tight to legs with no leg bindings
+men,mid,legs,allowable,,,,,,Linen trousers or hose
+men,mid,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,mid,legs,allowable,,RICH,,,,Elaborate ties or leather garter below knee
+men,mid,legs,allowable,,,,,,Non-visible Braies worn on their own
+men,mid,legs,unacceptable,,,,,,Viking baggy trousers
+men,mid,legs,unacceptable,,,,,,Loose legged trousers
+men,mid,legs,unacceptable,,,,,,Cross gartering
+men,mid,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,mid,shoes,encouraged,,,,,,Bare feet
+men,mid,shoes,allowable,,,,,,Ankle boots (up to top of ankle bone)
+men,mid,shoes,allowable,,,,,,Nålebound socks
+men,mid,shoes,allowable,,,,,,Foot wraps or sock bags
+men,mid,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+men,mid,shoes,unacceptable,,,,,,12th C. or later patterns
+men,mid,shoes,unacceptable,,,,,,8th C. or earlier patterns
+women,late,head,encouraged,,,,,,"Veil or wimple over a cap, headscarf or wide headband and that shows the throat"
+women,late,head,optional,,RICH,,,,Decorated headband worn under veil or wimple
+women,late,head,allowable,,POOR,,,,Headscarves
+women,late,head,allowable,,POOR,,,,Hoods
+women,late,head,allowable,,RICH,,,,Veils with long tails
+women,late,head,unacceptable,,,,,,Bareheaded women / teenage girls
+women,late,head,unacceptable,,,,,,Obviously dyed hair
+women,late,head,unacceptable,,,,,,Makeup
+women,late,head,unacceptable,,,,,,Any tie or fillet worn over the head covering
+women,late,head,unacceptable,,,,,,Bead necklace
+women,late,head,unacceptable,,,,,,Palla
+women,late,under-shirt,encouraged,,,,,,"Shift made from linen, ankle length with a bias edged keyhole or oval neck hole"
+women,late,under-shirt,encouraged,,,,,,Natural linen
+women,late,under-shirt,encouraged,,,,,,Tight sleeves with rucking
+women,late,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,late,under-shirt,optional,,RICH,,,,Embroidery
+women,late,under-shirt,allowable,,,,,,Different colour square or round facing
+women,late,under-shirt,allowable,,,,,,Dyed a strong colour
+women,late,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,late,under-shirt,unacceptable,,,,,,Other decoration
+women,late,under-shirt,unacceptable,,,,,,Visible shift above mid-calf
+women,late,under-shirt,unacceptable,,,,,,Pleated underdress
+women,late,under-shirt,unacceptable,,,,,,Broach worn at throat
+women,late,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole and loose sleeves to mid forearm
+women,late,dress-tunic,encouraged,,RICH,,,,Embroidery
+women,late,dress-tunic,optional,N,RICH,,,,Norman style dress with droopy sleeves to mid forearm
+women,late,dress-tunic,optional,,,,Decorated with,,Braid
+women,late,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,late,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,late,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+women,late,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,late,dress-tunic,allowable,N,,,,,Cinching at sides
+women,late,dress-tunic,allowable,,,,,,Overdress to mid shin (must be worn with ankle length shift)
+women,late,dress-tunic,allowable,,,,,,Tight sleeves
+women,late,dress-tunic,allowable,,,,,,Dress made from linen
+women,late,dress-tunic,allowable,,,,,,"Decorated hem with a facing, embroidered facing or braid"
+women,late,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,late,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,late,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,late,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,late,dress-tunic,unacceptable,,,,,,Other decoration including chunky wool
+women,late,dress-tunic,unacceptable,,,,,,Hangerocks or oval brooches
+women,late,belt-bags,encouraged,,,,,,No belts or girdles
+women,late,belt-bags,optional,,,,,,Cloth sash in same material as garment worn with - dress or mantle
+women,late,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,late,belt-bags,optional,,,,,,Drawstring pouch
+women,late,belt-bags,allowable,,,,,,Braided or woven textile girdle (no dangling ends)
+women,late,belt-bags,allowable,,,,,,Hidden leather tie belt
+women,late,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,late,belt-bags,allowable,,,,,,Forged snips in sheath
+women,late,belt-bags,allowable,,,,,,Small knife in sheath
+women,late,belt-bags,unacceptable,,,,,,Chunky wool girdle
+women,late,belt-bags,unacceptable,,,,,,Leather belts with buckles
+women,late,belt-bags,unacceptable,,,,,,Box pouch
+women,late,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,late,cloak,encouraged,,,,,,Mantles worn with a matching cloth sash
+women,late,cloak,optional,,,,,,Cloaks clasped at the chest with disc brooch
+women,late,cloak,allowable,,,,,,Cloak pinned with pin or penannular
+women,late,cloak,unacceptable,,,,,,Trefoil brooches
+women,late,cloak,unacceptable,,,,,,Equal armed brooches
+women,late,cloak,unacceptable,,,,,,Backtrains
+women,late,cloak,unacceptable,,,,,,Different coloured lining
+women,late,legs,encouraged,,,,,,Bare legs
+women,late,legs,allowable,,,,,,Trousers or hose if hidden
+women,late,legs,allowable,,,,,,Leg bindings
+women,late,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,late,shoes,encouraged,,,,,,Bare feet
+women,late,shoes,allowable,,,,,,Nålebound socks
+women,late,shoes,allowable,,,,,,Ankle boots (up to top of ankle bone)
+women,late,shoes,allowable,,,,,,Foot wraps or sock bags
+women,late,shoes,allowable,,,,,,Footed hose or half hose
+women,late,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,late,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,late,head,encouraged,,,,,,Bare headedness
+men,late,head,optional,,,,,,Woollen hoods
+men,late,head,allowable,,,,,,Linen or leather hoods
+men,late,head,allowable,,,,,,Skull caps
+men,late,head,allowable,,POOR,R,,,Straw hats
+men,late,head,allowable,,RICH,,,,Pointed hats
+men,late,head,unacceptable,,,,,,Cloth “Phrygian caps”
+men,late,head,unacceptable,,,,,,Obviously dyed hair
+men,late,head,unacceptable,,,,,,Bead necklaces
+men,late,head,unacceptable,,,,,,Frisian caps
+men,late,head,unacceptable,,,R,,,Nålebound caps
+men,late,head,unacceptable,,,,,,Fur caps
+men,late,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,late,under-shirt,encouraged,,,,,,Side split
+men,late,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,late,under-shirt,optional,,,,,,Shirt made from wool
+men,late,under-shirt,optional,,,,,,Dyed a light colour
+men,late,under-shirt,optional,,,,,,Shirts with skirt gores
+men,late,under-shirt,optional,N,,,,,Front split
+men,late,under-shirt,allowable,,,,,,Different colour round or square facing
+men,late,under-shirt,allowable,,,,,,Dyed a strong colour
+men,late,under-shirt,allowable,,RICH,,,,Embroidery
+men,late,under-shirt,unacceptable,,,,,,Shirts visible below tunic
+men,late,under-shirt,unacceptable,,,,,,Other decoration
+men,late,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,late,dress-tunic,encouraged,,,,,,Rucked up to knee length with tight rucked sleeves
+men,late,dress-tunic,encouraged,,,,,,Tunics with faced oval keyhole style neck hole
+men,late,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,late,dress-tunic,encouraged,,,,,,Neck hole closed with ties
+men,late,dress-tunic,optional,,,,,,Tunics made of linen
+men,late,dress-tunic,optional,,,,,,Tunics with faced square keyhole style neck hole
+men,late,dress-tunic,optional,,,,Decorated with,,Braid
+men,late,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,late,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,late,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+men,late,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,late,dress-tunic,optional,,,,,,Facing and decoration around the hem
+men,late,dress-tunic,optional,,,,,,Simple embroidery around the skirt
+men,late,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,late,dress-tunic,allowable,N,,,,,Shorter tunics un-rucked to knee length
+men,late,dress-tunic,allowable,,,,,,Tight sleeves with no rucking
+men,late,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye
+men,late,dress-tunic,allowable,,,R,,,Front split
+men,late,dress-tunic,allowable,,,,,,Side split
+men,late,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,late,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,late,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,late,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,late,dress-tunic,unacceptable,,,,,,Decorated with chunky wool
+men,late,belt-bags,encouraged,,,,,,Buckled leather belts or cloth ties hidden by tunic
+men,late,belt-bags,encouraged,,,,,,Small knife in sheath
+men,late,belt-bags,optional,,,,,,Split end belts
+men,late,belt-bags,optional,,,,,,Visible leather belt or cloth tie
+men,late,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,late,belt-bags,optional,,,,,,Drawstring pouch
+men,late,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,late,belt-bags,unacceptable,,,,,,Belts knotted around the buckle
+men,late,belt-bags,unacceptable,,,,,,Long hanging belt end
+men,late,belt-bags,unacceptable,,,,,,Belts with metal plates
+men,late,belt-bags,unacceptable,,,,,,Chunky wool belt
+men,late,belt-bags,unacceptable,,,,,,Box pouch
+men,late,cloak,encouraged,,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,late,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,late,cloak,optional,,,,,,Pinned with metal or bone pin
+men,late,cloak,optional,,RICH,,,,Cloak ribbons
+men,late,cloak,optional,,,,,,Edged with different coloured facing
+men,late,cloak,allowable,,,,,,Cloaks pinned at chest
+men,late,cloak,allowable,,,,,,Fur or piled wool lining
+men,late,cloak,allowable,,,,,,Cloaks with tassels
+men,late,cloak,allowable,,,,,,Pinned with penannular
+men,late,cloak,allowable,,RICH,R,,,Different coloured linings
+men,late,cloak,allowable,,,,,,Circular style cloaks
+men,late,cloak,allowable,,POOR,R,,,Hooded mantle
+men,late,cloak,unacceptable,,,,,,Viking jackets
+men,late,cloak,unacceptable,,,,,,Mantles
+men,late,cloak,unacceptable,,,,,,Cloaks pinned at hip
+men,late,cloak,unacceptable,,,,,,Different coloured lining
+men,late,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,late,legs,encouraged,,,,,,Wool trousers or hose tight to legs with leg bindings
+men,late,legs,encouraged,,,,,,Trousers or hose with integral feet
+men,late,legs,encouraged,,POOR,,,,Bare legs
+men,late,legs,optional,,,,,,Wool trousers or hose tight to legs with no leg bindings
+men,late,legs,allowable,,,,,,Linen trousers or hose
+men,late,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,late,legs,allowable,N,,,,,Cross gartering
+men,late,legs,allowable,,RICH,,,,Elaborate ties below knee
+men,late,legs,allowable,,,,,,Non-visible Braies worn on their own
+men,late,legs,unacceptable,,,,,,Viking baggy trousers
+men,late,legs,unacceptable,,,,,,Loose legged trousers
+men,late,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,late,shoes,encouraged,,,,,,Bare feet
+men,late,shoes,optional,,,,,,Ankle boots (up to top of ankle bone)
+men,late,shoes,allowable,N,,,,,Norman style laced tall boots
+men,late,shoes,allowable,,,,,,Nålebound socks
+men,late,shoes,allowable,,,,,,Foot wraps or sock bags
+men,late,shoes,unacceptable,,,,,,Other boot styles
+men,late,shoes,unacceptable,,,,,,8th C. or earlier patterns
+women,very-late,head,encouraged,,,,,,"Veil or wimple over a cap, headscarf or wide headband and that shows the throat"
+women,very-late,head,optional,,RICH,,,,Decorated headband worn under veil or wimple
+women,very-late,head,optional,,,,,>1150AD,Open faced veil
+women,very-late,head,allowable,,POOR,,,,Headscarves
+women,very-late,head,allowable,,POOR,,,,Hoods
+women,very-late,head,allowable,,RICH,,,,Veils with long tails
+women,very-late,head,unacceptable,,,,,,Bareheaded women / teenage girls
+women,very-late,head,unacceptable,,,,,,Obviously dyed hair
+women,very-late,head,unacceptable,,,,,,Makeup
+women,very-late,head,unacceptable,,,,,,Any tie or fillet worn over the head covering
+women,very-late,head,unacceptable,,,,,,Bead necklace
+women,very-late,head,unacceptable,,,,,,Palla
+women,very-late,under-shirt,encouraged,,,,,,"Shift made from linen, ankle length with a bias edged keyhole or oval neck hole"
+women,very-late,under-shirt,encouraged,,,,,,Natural
+women,very-late,under-shirt,encouraged,,,,,,Tight sleeves with rucking
+women,very-late,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,very-late,under-shirt,optional,,RICH,,,,Embroidery
+women,very-late,under-shirt,allowable,,,,,,Different colour square or round facing
+women,very-late,under-shirt,allowable,,,,,,Dyed a strong colour
+women,very-late,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,very-late,under-shirt,allowable,,,,,,Annular brooch at throat
+women,very-late,under-shirt,unacceptable,,,,,,Other decoration
+women,very-late,under-shirt,unacceptable,,,,,,Visible shift above mid-calf
+women,very-late,under-shirt,unacceptable,,,,,,Pleated underdress
+women,very-late,dress-tunic,encouraged,,,,,,Woollen ankle length dress with keyhole or oval neck hole and loose sleeves to mid forearm
+women,very-late,dress-tunic,encouraged,,RICH,,,,Embroidery
+women,very-late,dress-tunic,optional,,RICH,,,,Norman style dress with droopy sleeves to mid forearm
+women,very-late,dress-tunic,optional,,RICH,,,,Bliaut dress with pelican style sleeve near wrist
+women,very-late,dress-tunic,optional,,,,,>1150AD,Tight sleeves
+women,very-late,dress-tunic,optional,,,,Decorated with,,Braid
+women,very-late,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,very-late,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,very-late,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+women,very-late,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,very-late,dress-tunic,allowable,N,,,,,Lacing or cinching at sides
+women,very-late,dress-tunic,allowable,,,,,,Overdress to mid shin (must be worn with ankle length shift)
+women,very-late,dress-tunic,allowable,,,,,<1150AD,Tight sleeves
+women,very-late,dress-tunic,allowable,,,,,,Dress made from linen
+women,very-late,dress-tunic,allowable,,,,,,"Decorated hem with a facing, embroidered facing or braid"
+women,very-late,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,very-late,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,very-late,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,very-late,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,very-late,dress-tunic,unacceptable,,,,,,Other decoration including chunky wool
+women,very-late,dress-tunic,unacceptable,,,,,,Hangerocks or oval brooches
+women,very-late,belt-bags,encouraged,,,,,,No belts or girdles
+women,very-late,belt-bags,optional,,,,,,Cloth sash in same material as dress or mantle
+women,very-late,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,very-late,belt-bags,optional,,,,,,Drawstring pouch
+women,very-late,belt-bags,allowable,,,,,,Braided or woven textile girdle (no dangling ends)
+women,very-late,belt-bags,allowable,,,,,,Hidden leather tie belt
+women,very-late,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,very-late,belt-bags,allowable,,,,,,Forged snips in sheath
+women,very-late,belt-bags,allowable,,,,,,Small knife in sheath
+women,very-late,belt-bags,unacceptable,,,,,,Chunky wool girdle
+women,very-late,belt-bags,unacceptable,,,,,,Leather belts with buckles
+women,very-late,belt-bags,unacceptable,,,,,,Box pouch
+women,very-late,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,very-late,cloak,encouraged,,,,,,Mantles
+women,very-late,cloak,optional,,,,,,Cloaks clasped at the chest with disc brooch
+women,very-late,cloak,allowable,,,,,,Cloak pinned with pin or penannular
+women,very-late,cloak,unacceptable,,,,,,Trefoil brooches
+women,very-late,cloak,unacceptable,,,,,,Equal armed brooches
+women,very-late,cloak,unacceptable,,,,,,Backtrains
+women,very-late,cloak,unacceptable,,,,,,Different coloured lining
+women,very-late,legs,encouraged,,,,,,Bare legs
+women,very-late,legs,allowable,,,,,,Trousers or hose if hidden
+women,very-late,legs,allowable,,,,,,Leg bindings
+women,very-late,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,very-late,shoes,encouraged,,,,,,Bare feet
+women,very-late,shoes,allowable,,,,,,Nålebound socks
+women,very-late,shoes,allowable,,,,,,Ankle boots (up to top of ankle bone)
+women,very-late,shoes,allowable,,,,,,Foot wraps or sock bags
+women,very-late,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,very-late,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,very-late,head,encouraged,,,,,,Bare headedness
+men,very-late,head,optional,,,,,,Woollen hoods
+men,very-late,head,optional,,POOR,R,,,Straw hats
+men,very-late,head,allowable,,,,,,Linen or Leather hoods
+men,very-late,head,allowable,,,,,,Skull caps
+men,very-late,head,allowable,,RICH,,,,Pointed hats
+men,very-late,head,unacceptable,,,,,,Cloth “Phrygian caps”
+men,very-late,head,unacceptable,,,,,,Obviously dyed hair
+men,very-late,head,unacceptable,,,,,,Bead necklaces
+men,very-late,head,unacceptable,,,,,,Frisian caps
+men,very-late,head,unacceptable,,,R,,,Nålebound caps
+men,very-late,head,unacceptable,,,,,,Fur caps
+men,very-late,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,very-late,under-shirt,encouraged,,,,,,Side split
+men,very-late,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,very-late,under-shirt,optional,,,,,,Shirt made from wool
+men,very-late,under-shirt,optional,,,,,,Dyed a light colour
+men,very-late,under-shirt,optional,,,,,,Shirts with skirt gores
+men,very-late,under-shirt,optional,,,,,,Front split
+men,very-late,under-shirt,allowable,,,,,,Different colour round or square facing
+men,very-late,under-shirt,allowable,,,,,,Dyed a strong colour
+men,very-late,under-shirt,allowable,,RICH,,,,Embroidery
+men,very-late,under-shirt,allowable,,RICH,,,,Long under-robe
+men,very-late,under-shirt,unacceptable,,,,,,Shirts visible below tunic
+men,very-late,under-shirt,unacceptable,,,,,,Other decoration
+men,very-late,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,very-late,dress-tunic,encouraged,,,,,,Rucked up to knee length with tight rucked sleeves
+men,very-late,dress-tunic,encouraged,,,,,,Tunics to just below knee
+men,very-late,dress-tunic,encouraged,,,,,,Tunics with faced oval keyhole style neck hole
+men,very-late,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,very-late,dress-tunic,encouraged,,,,,,Neck hole closed with ties
+men,very-late,dress-tunic,optional,,,,,,Tunics made of linen
+men,very-late,dress-tunic,optional,,,,,,Tunics with faced square keyhole style neck hole
+men,very-late,dress-tunic,optional,,,,Decorated with,,Decorative seams
+men,very-late,dress-tunic,optional,,,,Decorated with,,Braid
+men,very-late,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,very-late,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,very-late,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+men,very-late,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,very-late,dress-tunic,optional,,,,,,Facing and decoration around the hem
+men,very-late,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,very-late,dress-tunic,allowable,,,,,,Shorter tunics un-rucked to knee length
+men,very-late,dress-tunic,allowable,,,,,,Tight sleeves with no rucking
+men,very-late,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye
+men,very-late,dress-tunic,allowable,,,,,,Front and back split
+men,very-late,dress-tunic,allowable,,RICH,,,,Long split tunic
+men,very-late,dress-tunic,allowable,,RICH,,,,Brooch worn at throat
+men,very-late,dress-tunic,allowable,,RICH,,,,Bliaut style tunic
+men,very-late,dress-tunic,allowable,,RICH,,,,Dalmatic style tunic over long robe
+men,very-late,dress-tunic,allowable,,RICH,,,,Wrist clasps
+men,very-late,dress-tunic,unacceptable,,,,,,Side split
+men,very-late,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,very-late,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,very-late,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,very-late,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,very-late,dress-tunic,unacceptable,,,,Decorated with,,Chunky wool
+men,very-late,belt-bags,encouraged,,,,,,Buckled leather belts or cloth ties hidden by tunic
+men,very-late,belt-bags,encouraged,,,,,,Small knife in sheath
+men,very-late,belt-bags,optional,,,,,,Split end belts
+men,very-late,belt-bags,optional,,,,,,Visible leather belt or cloth tie
+men,very-late,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,very-late,belt-bags,optional,,,,,,Drawstring pouch
+men,very-late,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,very-late,belt-bags,unacceptable,,,,,,Belts knotted around the buckle
+men,very-late,belt-bags,unacceptable,,,,,,Long hanging belt end
+men,very-late,belt-bags,unacceptable,,,,,,Belts with metal plates
+men,very-late,belt-bags,unacceptable,,,,,,Chunky wool belt
+men,very-late,belt-bags,unacceptable,,,,,,Box pouch
+men,very-late,cloak,encouraged,,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,very-late,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,very-late,cloak,optional,,,,,,Pinned with metal or bone pin
+men,very-late,cloak,optional,,RICH,,,,Cloak ribbons
+men,very-late,cloak,optional,,,,,,Edged with different coloured facing
+men,very-late,cloak,optional,,,,,,Circular style cloaks closed at throat
+men,very-late,cloak,allowable,,,,,,Cloaks pinned at chest
+men,very-late,cloak,allowable,,,,,,Fur or piled wool lining
+men,very-late,cloak,allowable,,,,,,Pinned with penannular
+men,very-late,cloak,allowable,,RICH,R,,,Different coloured linings
+men,very-late,cloak,allowable,,POOR,R,,,Hooded mantle
+men,very-late,cloak,unacceptable,,,,,,Viking jackets
+men,very-late,cloak,unacceptable,,,,,,Cloaks pinned at hip
+men,very-late,cloak,unacceptable,,,,,,Different coloured lining
+men,very-late,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,very-late,legs,encouraged,,,,,,Wool trousers or hose tight to legs with leg bindings
+men,very-late,legs,encouraged,,,,,,Trousers or hose with integral feet
+men,very-late,legs,encouraged,,POOR,,,,Bare legs
+men,very-late,legs,optional,,,,,,Wool trousers or hose tight to legs with no leg bindings
+men,very-late,legs,optional,,,,,,Braies (on their own)
+men,very-late,legs,allowable,,,,,,Linen trousers or hose
+men,very-late,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,very-late,legs,allowable,N,,,,,Cross gartering
+men,very-late,legs,allowable,,RICH,,,,Elaborate ties below knee
+men,very-late,legs,unacceptable,,,,,,Viking baggy trousers
+men,very-late,legs,unacceptable,,,,,,Loose legged trousers
+men,very-late,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,very-late,shoes,encouraged,,,,,,Bare feet
+men,very-late,shoes,optional,,,,,,Ankle boots (up to top of ankle bone)
+men,very-late,shoes,allowable,N,,,,,Norman style laced tall boots
+men,very-late,shoes,allowable,,,,,,Nålebound socks
+men,very-late,shoes,allowable,,,,,,Foot wraps or sock bags
+men,very-late,shoes,unacceptable,,,,,,Other boot styles
+men,very-late,shoes,unacceptable,,,,,,8th C. or earlier patterns
+women,angevin,head,encouraged,,,,,,"Veil or wimple over a cap, headscarf or wide headband and that shows the throat"
+women,angevin,head,encouraged,,,,,,Open faced veils
+women,angevin,head,optional,,,,,,Decorated headband worn under veil or wimple
+women,angevin,head,allowable,,POOR,,,,Headscarves
+women,angevin,head,allowable,,POOR,,,,Hoods
+women,angevin,head,allowable,,RICH,,,,Veils with long tails
+women,angevin,head,allowable,,POOR,,,,Straw hats over veil or wimple
+women,angevin,head,allowable,,RICH,R,,,Barbettes
+women,angevin,head,allowable,,RICH,,,,Metal filet over veil
+women,angevin,head,unacceptable,,,,,,Bareheaded women / teenage girls
+women,angevin,head,unacceptable,,,,,,Obviously dyed hair or makeup
+women,angevin,head,unacceptable,,,,,,Tablet or inkle braid headbands
+women,angevin,head,unacceptable,,,,,,Any tie or cloth fillet worn over the head covering
+women,angevin,head,unacceptable,,,,,,Bead necklace
+women,angevin,head,unacceptable,,,,,,Enclosed throat wimples
+women,angevin,under-shirt,encouraged,,,,,,"Shift made from linen, ankle length with a bias edged keyhole or oval neck hole"
+women,angevin,under-shirt,encouraged,,,,,,Natural
+women,angevin,under-shirt,encouraged,,,,,,Tight sleeves with rucking
+women,angevin,under-shirt,optional,,,,,,Dyed a light colour or bleached
+women,angevin,under-shirt,optional,,RICH,,,,Embroidery
+women,angevin,under-shirt,optional,,,,,,Annular brooch at throat
+women,angevin,under-shirt,allowable,,,,,,Different colour square or round facing
+women,angevin,under-shirt,allowable,,,,,,Dyed a strong colour
+women,angevin,under-shirt,allowable,,POOR,,,,"Short visible shift, just above the ankle"
+women,angevin,under-shirt,unacceptable,,,,,,Other decoration
+women,angevin,under-shirt,unacceptable,,,,,,Visible shift above mid-calf
+women,angevin,under-shirt,unacceptable,,,,,,Pleated underdress
+women,angevin,dress-tunic,encouraged,,,,,,"Woollen ankle length dress with oval or keyhole style neck hole, long sleeved tight to wrist"
+women,angevin,dress-tunic,encouraged,,RICH,,,,Embroidery
+women,angevin,dress-tunic,encouraged,,,,,,Magyar sleeves
+women,angevin,dress-tunic,encouraged,,,,,,"Full skirts to dresses, with some tailoring to body"
+women,angevin,dress-tunic,optional,,,,,,Looser fitting sleeves
+women,angevin,dress-tunic,optional,,,,Decorated with,,Braid
+women,angevin,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+women,angevin,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+women,angevin,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+women,angevin,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+women,angevin,dress-tunic,allowable,,POOR,,,,Overdress to mid shin (must be worn with ankle length shift)
+women,angevin,dress-tunic,allowable,,POOR,R,,,Dress to mid forearm and mid shin with no visible under shift
+women,angevin,dress-tunic,allowable,,,,,,Lacing or cinching at sides
+women,angevin,dress-tunic,allowable,,,,,,Rucked sleeves
+women,angevin,dress-tunic,allowable,,,,,,Dress made from linen
+women,angevin,dress-tunic,allowable,,RICH,,,,‘Decorative’ brooch
+women,angevin,dress-tunic,unacceptable,,,,,,Dress above mid-shin
+women,angevin,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+women,angevin,dress-tunic,unacceptable,,,,,,Other decoration including inkle braid
+women,angevin,dress-tunic,unacceptable,,,,,,Hangerocks or oval brooches
+women,angevin,belt-bags,encouraged,,,,,,No belts or girdles
+women,angevin,belt-bags,encouraged,,,,,,Short braided or woven textile girdle
+women,angevin,belt-bags,optional,,,,,,Cloth sash in same material as dress or mantle
+women,angevin,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+women,angevin,belt-bags,optional,,,,,,Long braided or woven textile girdle or leather belt with buckle with dangling end to mid shin
+women,angevin,belt-bags,optional,,,,,,Drawstring pouch
+women,angevin,belt-bags,allowable,,,,,,Small drawstring or tagged pouches
+women,angevin,belt-bags,allowable,,,,,,Forged snips in sheath
+women,angevin,belt-bags,allowable,,,,,,Small knife in sheath
+women,angevin,belt-bags,unacceptable,,,,,,Inkle braid girdle
+women,angevin,belt-bags,unacceptable,,,,,,Box pouch
+women,angevin,belt-bags,unacceptable,,,,,,Modern snips or scissors
+women,angevin,cloak,encouraged,,,,,,Cloaks clasped at the chest with disc brooch
+women,angevin,cloak,optional,,RICH,,,,Semi-circular cope style cloaks with a tie fastening across chest
+women,angevin,cloak,allowable,,,,,,Cloak pinned with pin or penannular
+women,angevin,cloak,allowable,,,,,,Mantles
+women,angevin,cloak,unacceptable,,,,,,Trefoil brooches
+women,angevin,cloak,unacceptable,,,,,,Equal armed brooches
+women,angevin,cloak,unacceptable,,,,,,Backtrains
+women,angevin,cloak,unacceptable,,,,,,Different coloured lining
+women,angevin,legs,encouraged,,,,,,Bare legs
+women,angevin,legs,allowable,,,,,,Trousers or hose if hidden
+women,angevin,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+women,angevin,shoes,encouraged,,,,,,Bare feet
+women,angevin,shoes,allowable,,,,,,Nålebound socks
+women,angevin,shoes,allowable,,,,,,Ankle boots (up to top of ankle bone)
+women,angevin,shoes,allowable,,,,,,Taller boots
+women,angevin,shoes,allowable,,,,,,Foot wraps or sock bags
+women,angevin,shoes,unacceptable,,,,,,Tall boots (higher than top of ankle bone)
+women,angevin,shoes,unacceptable,,,,,,8th C. or earlier patterns
+men,angevin,head,encouraged,,,,,,Plain linen coifs
+men,angevin,head,optional,,,,,,Bare headedness
+men,angevin,head,optional,,,,,,Woollen hoods
+men,angevin,head,optional,,,,,,Straw hats (often over a linen coif)
+men,angevin,head,allowable,,,,,,Skull caps
+men,angevin,head,allowable,,,,,,Linen or leather hoods
+men,angevin,head,unacceptable,,,,,,Cloth “Phrygian caps”
+men,angevin,head,unacceptable,,,,,,Obviously dyed hair
+men,angevin,head,unacceptable,,,,,,Bead necklaces
+men,angevin,head,unacceptable,,,,,,Frisian caps
+men,angevin,head,unacceptable,,,R,,,Nålebound caps
+men,angevin,head,unacceptable,,,,,,Fur caps
+men,angevin,under-shirt,encouraged,,,,,,Natural or bleached shirt made from linen with a bias edged keyhole or oval neck hole
+men,angevin,under-shirt,encouraged,,,,,,Side split
+men,angevin,under-shirt,optional,,,,,,"Shirt as outer garment with hem ending up to 2"" above the knee"
+men,angevin,under-shirt,optional,,,,,,Shirt made from wool
+men,angevin,under-shirt,optional,,,,,,Dyed a light colour
+men,angevin,under-shirt,optional,,,,,,Shirts with skirt gores
+men,angevin,under-shirt,optional,,,,,,Front split
+men,angevin,under-shirt,allowable,,,,,,Different colour round or square facing
+men,angevin,under-shirt,allowable,,,,,,Dyed a strong colour
+men,angevin,under-shirt,allowable,,RICH,,,,Embroidery
+men,angevin,under-shirt,allowable,,RICH,,,,Long robe
+men,angevin,under-shirt,unacceptable,,,,,,Shirts visible under tunic
+men,angevin,under-shirt,unacceptable,,,,,,Other decoration
+men,angevin,dress-tunic,encouraged,,,,,,Tunics made of wool
+men,angevin,dress-tunic,encouraged,,,,,,Rucked up to knee length with tight sleeves
+men,angevin,dress-tunic,encouraged,,,,,,Tunics with faced oval keyhole style neck hole
+men,angevin,dress-tunic,encouraged,,,,,,Keyhole or oval neck hole with bias edging
+men,angevin,dress-tunic,encouraged,,,,,,Neck holes closed with ties
+men,angevin,dress-tunic,encouraged,,,,,,Split front tunics
+men,angevin,dress-tunic,optional,,,,,,Tunics made of linen
+men,angevin,dress-tunic,optional,,,,,,Tunics with faced square keyhole style neck hole
+men,angevin,dress-tunic,optional,,,,Decorated with,,Decorative seams
+men,angevin,dress-tunic,optional,,,,Decorated with,,Braid
+men,angevin,dress-tunic,optional,,,,Decorated with,,Tablet weave (1 to 3 colours)
+men,angevin,dress-tunic,optional,,RICH,,Decorated with,,Brocaded tablet weave
+men,angevin,dress-tunic,optional,,RICH,,Decorated with,,Embroidery
+men,angevin,dress-tunic,optional,,RICH,,Decorated with,,Silk ribbons
+men,angevin,dress-tunic,optional,,,,,,Magyar sleeves
+men,angevin,dress-tunic,optional,,,,,,"Rucked tunics with hems that end up to 2"" above the knee"
+men,angevin,dress-tunic,allowable,,,,,,Shorter tunics un-rucked to knee length
+men,angevin,dress-tunic,allowable,,,,,,Tight sleeves with rucking
+men,angevin,dress-tunic,allowable,,,,,,Tunic closed with authentic hook & eye
+men,angevin,dress-tunic,allowable,,,,,,Loose sleeves
+men,angevin,dress-tunic,allowable,,RICH,,,,Long split front tunics (calf to ankle length)
+men,angevin,dress-tunic,allowable,,RICH,,,,Dalmatic tunic over long robe
+men,angevin,dress-tunic,unacceptable,,,,,,Side split
+men,angevin,dress-tunic,unacceptable,,,,,,Loose sleeves
+men,angevin,dress-tunic,unacceptable,,,,,,Different coloured gores or sleeves
+men,angevin,dress-tunic,unacceptable,,,,,,"Shorter than 2"" above knee level when unbelted"
+men,angevin,dress-tunic,unacceptable,,,,,,Brooch worn at throat
+men,angevin,dress-tunic,unacceptable,,,,Decorated with,,Inkle braid
+men,angevin,dress-tunic,unacceptable,,,,Decorated with,,"facing, braid or embroidery around the hem"
+men,angevin,belt-bags,encouraged,,,,,,Buckled leather belts or cloth ties hidden by tunic
+men,angevin,belt-bags,encouraged,,,,,,Small knife in sheath
+men,angevin,belt-bags,optional,,,,,,Split end belts
+men,angevin,belt-bags,optional,,,,,,Visible leather belt or cloth tie
+men,angevin,belt-bags,optional,,,,,,Leather or cloth satchels or sacks
+men,angevin,belt-bags,optional,,,,,,Drawstring pouch
+men,angevin,belt-bags,allowable,,,,,,Drawstring or tagged pouches worn on belt
+men,angevin,belt-bags,allowable,,RICH,,,,Long hanging belt (possibly with plates)
+men,angevin,belt-bags,unacceptable,,,,,,Inkle braid belt
+men,angevin,belt-bags,unacceptable,,,,,,Box pouch
+men,angevin,cloak,encouraged,,,,,,Rectangular cloaks pinned at shoulder with disc brooch
+men,angevin,cloak,encouraged,,,,,,Hanging length from waist to knee
+men,angevin,cloak,optional,,,,,,Pinned with metal or bone pin
+men,angevin,cloak,optional,,RICH,,,,Cloak ribbons
+men,angevin,cloak,optional,,,,,,Edged with different coloured facing
+men,angevin,cloak,optional,,,,,,Different coloured linings
+men,angevin,cloak,optional,,,,,,Circular style cloaks closed at throat
+men,angevin,cloak,allowable,,,,,,Cloaks pinned at chest
+men,angevin,cloak,allowable,,,,,,Fur lining
+men,angevin,cloak,allowable,,,,,,Pinned with penannular
+men,angevin,cloak,allowable,,POOR,R,,,Hooded mantle
+men,angevin,cloak,unacceptable,,,,,,Viking jackets
+men,angevin,cloak,unacceptable,,,,,,Mantles
+men,angevin,cloak,unacceptable,,,,,,Cloaks pinned at hip
+men,angevin,cloak,unacceptable,,,,,,Leather or fur cloaks
+men,angevin,legs,encouraged,,,,,,Wool hose tight to legs without leg bindings
+men,angevin,legs,encouraged,,,,,,Hose with integral feet
+men,angevin,legs,encouraged,,POOR,,,,Bare legs
+men,angevin,legs,optional,,,,,,Braies (on their own)
+men,angevin,legs,allowable,,,,,,Linen hose
+men,angevin,legs,allowable,,RICH,,,,Tight leather hose worn with spurs
+men,angevin,legs,allowable,,,,,,Wool trousers tight to legs with no leg bindings
+men,angevin,legs,unacceptable,,,,,,Leg bindings
+men,angevin,legs,unacceptable,,,,,,Viking baggy trousers
+men,angevin,legs,unacceptable,,,,,,Loose legged trousers
+men,angevin,shoes,encouraged,,,,,,Low shoes or ankle boots (to bottom of ankle bone)
+men,angevin,shoes,encouraged,,,,,,Bare feet
+men,angevin,shoes,optional,,,,,,Ankle boots (up to top of ankle bone)
+men,angevin,shoes,optional,,,,,,Mid-calf boots (pull on or spiral laced)
+men,angevin,shoes,allowable,,RICH,,,,Slipper style shoes
+men,angevin,shoes,allowable,,,,,,Nålebound socks
+men,angevin,shoes,allowable,,,,,,Foot wraps or sock bags
+men,angevin,shoes,unacceptable,,,,,,Other boot styles
+men,angevin,shoes,unacceptable,,,,,,10th C. or earlier patterns

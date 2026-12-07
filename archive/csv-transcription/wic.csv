@@ -1,0 +1,143 @@
+﻿period,category,rating,cultures,ranks,restricted,group,note,text
+all,structures,encouraged,,,,,,End opening Saxon style tents
+all,structures,encouraged,,,,,,Canvas made from linen or wool
+all,structures,encouraged,,,,,,Woodwork made from painted (single colour) or unpainted native woods
+all,structures,encouraged,,,,,,Wooden tent pegs
+all,structures,encouraged,,,,,,Bast and withies as rope
+all,structures,encouraged,,,,,,Wattle fencing
+very-early early,structures,optional,V,,,,,End opening Viking style tents
+all,structures,optional,,,,,,Simple fire-pit covers
+all,structures,optional,,,,,approval required,Canvas painted in two coloured stripes
+all,structures,optional,,,,,,Ecclesiastical Bell Tent
+all,structures,optional,,,,,,Hemp rope
+mid late very-late angevin,structures,allowable,V,,,,,End opening Viking style tents
+all,structures,allowable,,,,,,Complex fire-pit covers
+all,structures,allowable,,,,,,Side opening tents
+all,structures,allowable,,,,,,Sash cord as rope
+all,structures,allowable,,,,,,Handmade iron or antler tent pegs
+all,structures,allowable,,,,,,"Cotton, hemp or leather canvas"
+all,structures,allowable,,,,,,Painted (single colour) pine woodwork
+all,structures,unacceptable,,,,,,Roman / medieval style tents
+all,structures,unacceptable,,,,,,Modern metal tent pegs
+all,structures,unacceptable,,,,,,Metal eyelets
+all,structures,unacceptable,,,,,,Woodwork made from unpainted pine
+all,structures,unacceptable,,,,,,Manmade fibre rope/cord
+all,structures,unacceptable,,,,,,Obvious metal collars
+all,structures,unacceptable,,,,,,Visible ground sheets or modern bedding
+all,furniture,encouraged,,,,,,"Low benches, stools & tables"
+all,furniture,encouraged,,,,,,"Made from ash, oak, beech, birch or native other woods"
+all,furniture,encouraged,,,,,,Clench nails
+all,furniture,encouraged,,,,,,"Furs, roggs, simple rugs as floor covering"
+all,furniture,optional,,,,,,Wooden framed beds
+all,furniture,optional,,,,,,Painted woodwork
+all,furniture,optional,,,,,,Waist height tables with 4 legs
+all,furniture,optional,,,,,,Tall benches at modern sitting height
+all,furniture,optional,,RICH,,,,Table cloths
+all,furniture,optional,,,,,,Curtains
+all,furniture,allowable,,,,,,Folding chairs
+all,furniture,allowable,,,,,,Chairs with backs
+all,furniture,allowable,,,,,,Pine furniture
+all,furniture,allowable,,,,,,Trestle tables
+all,furniture,allowable,,,,,,Wood or metal perimeter posts and rope
+all,furniture,unacceptable,,,,,,Modern round headed nails
+all,furniture,unacceptable,,,,,,Tongue and groove boards
+all,furniture,unacceptable,,,,,,"Visible plywood, chipboard or MDF"
+all,furniture,unacceptable,,,,,,Covered modern chairs
+all,furniture,unacceptable,,,,,,Dovetail joints
+all,storage,encouraged,,,,,,Pottery jugs
+all,storage,encouraged,,,,,,Chests
+all,storage,encouraged,,,,,,Buckets with wooden bands
+all,storage,encouraged,,,,,,Small wooden boxes with metal hinges
+all,storage,encouraged,,,,,,Barrels / Casks with withy bands
+all,storage,encouraged,,,,,,Round or oval hazel baskets with bark
+all,storage,encouraged,,,,,,Wooden bottomed baskets
+all,storage,optional,,,,,,Band (bark) boxes
+all,storage,optional,V,,,,,Buckets with metal bands
+all,storage,optional,,,,,,"Willow, birch or bramble baskets with bark"
+all,storage,optional,,,,,,Reed baskets
+all,storage,optional,,,,,,Wooden boxes
+all,storage,optional,,,,,,Linen or wool sacks and bags
+all,storage,allowable,,,,,,Iron S hooks
+all,storage,allowable,,,,,,"Linen, wool or leather bags"
+all,storage,allowable,,,,,,Inauthentic items fully concealed with linen or wool
+all,storage,allowable,,,,,,String net bags
+all,storage,allowable,,,,,,Square baskets
+all,storage,allowable,,,,,,Baskets with simple lids
+all,storage,unacceptable,,,,,,"Bleached, stripped bark or dyed wicker baskets"
+all,storage,unacceptable,,,,,,Bamboo or sea-grass baskets
+all,storage,unacceptable,,,,,,Terracotta pottery
+all,storage,unacceptable,,,,,,Modern pine boxes or chests
+all,cooking,encouraged,,,,,,Earthenware pots and leather cooking vessels
+all,cooking,encouraged,,,,,,Wooden ladles and spatulas
+all,cooking,encouraged,V,,,,,Soapstone bowls for cooking
+all,cooking,encouraged,,,,,,Fire extinguisher hidden in red bag
+all,cooking,optional,,,,,,Simple iron or wood fire-pit boxes
+all,cooking,optional,,RICH,,,,"Iron cauldrons, trivets, skillets or tripods"
+all,cooking,optional,,,,,,"Iron ladles, spits, forks"
+all,cooking,optional,,,,,,Bellows
+all,cooking,optional,,,,,,Iron S link chain
+all,cooking,allowable,,,,,,Complex iron or wood fire-pit boxes
+all,cooking,allowable,,RICH,,,,Brass or copper cauldrons
+all,cooking,allowable,,,,,,Hanging griddle
+all,cooking,allowable,,,,,,Ring handled pans
+all,cooking,allowable,,,,,,Iron O link chain
+all,cooking,unacceptable,,,,,,"Modern style frying pans, saucepans or kettles"
+all,cooking,unacceptable,,,,,,Roman style cookers
+all,cooking,unacceptable,,,,,,Firelighters
+all,cooking,unacceptable,,,,,,Terracotta pottery
+all,eating,encouraged,,,,,,Wooden bowls and drinking bowls
+all,eating,encouraged,,,,,,Drinking horns
+all,eating,encouraged,,,,,,Small knives
+all,eating,encouraged,,,,,,Spoons of wood or bone
+all,eating,optional,,,,,,Wooden cups
+all,eating,optional,,,,,,Pottery cups and bowls
+all,eating,optional,,RICH,,,,Glass beakers
+all,eating,optional,,,,,,Dough troughs
+all,eating,allowable,,,,,,Horn spoons & beakers
+all,eating,allowable,,,,,,2 pronged forks
+all,eating,allowable,,,,,,Wooden plates or platters
+all,eating,allowable,V,,R,,,Persian style cup
+all,eating,allowable,,,,,,Pottery or leather costrels
+all,eating,unacceptable,,,,,,Glass claw beakers
+all,eating,unacceptable,,,,,,Pottery plates
+all,eating,unacceptable,,,,,,3 or 4 pronged forks
+all,eating,unacceptable,,,,,,Ceramic or glass bottles or jars
+all,other-items,encouraged,,,,,,Oil or wax filled lamps
+all,other-items,encouraged,,,,,,Tallows
+all,other-items,encouraged,,,,,,Wooden Tafl / gaming boards
+all,other-items,encouraged,,,,,,Clay or wooden gaming pieces
+all,other-items,encouraged,,,,,,First aid kit in green bag
+all,other-items,encouraged,,,,,,Antler or bone combs
+all,other-items,encouraged,,,,,,"Quiet, well behaved children who listen to their parents (worth a try…)"
+all,other-items,optional,,RICH,,,,Beeswax dipped candles
+all,other-items,optional,,,,,,Leather / hide rope or cord
+all,other-items,optional,,,,,,Leather Tafl / gaming boards
+all,other-items,optional,,RICH,,,,Glass or amber gaming pieces
+all,other-items,optional,,RICH,,,,Leather bound books
+all,other-items,optional,,,,,,Traders scales
+all,other-items,optional,,,,,,Leather balls
+all,other-items,optional,,,,,,Toy wooden animals
+all,other-items,optional,,,,,,Wooden or bone flutes
+all,other-items,optional,,,,,,Lyres
+all,other-items,optional,E N,,,,,D-shaped harps
+all,other-items,optional,V,,,,,Box cut pipes
+all,other-items,optional,,,,,,Hazel woven eel traps
+all,other-items,allowable,,,,,,Metal bowl oil lamps and stands
+all,other-items,allowable,,RICH,,,,Goat or cow vellum
+all,other-items,allowable,,RICH,,,,Sheepskin parchment
+all,other-items,allowable,,,,,rare,Runic carving – Younger or Anglo-Frisian futharks
+all,other-items,allowable,,,,,,Simple children’s dolls
+all,other-items,allowable,,,,,,Toy wooden & leather wargear
+all,other-items,allowable,,,,,,Blowing horns
+all,other-items,allowable,,RICH,,,rare,Portable altars
+all,other-items,unacceptable,,,,,,Modern wax candles
+all,other-items,unacceptable,,,,,,Chess sets
+all,other-items,unacceptable,,,,,,Shuttered lanterns
+all,other-items,unacceptable,,,,,,Vellum screened lanterns
+all,other-items,unacceptable,,,,,,Obvious paper ‘parchment’
+all,other-items,unacceptable,,,,,,"Runic carving – Elder, ‘Armanen’ or Tolkienesque futharks"
+all,other-items,unacceptable,,,,,,The number zero and Arabian numerals
+all,other-items,unacceptable,,,,,,Regia members not in kit behind ropeline
+all,other-items,unacceptable,,,,,,Mobile phones left switched on
+all,other-items,unacceptable,,,,,,Radios / iPlayers etc.
+all,other-items,unacceptable,,,,,,Tardis or similar Chrononautical devices

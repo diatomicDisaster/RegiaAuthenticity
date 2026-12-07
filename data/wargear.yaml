@@ -1,0 +1,577 @@
+- name: Coppergate helm
+  category: helm
+  rulings:
+    - {rating: optional, periods: [very-early, early], cultures: [english]}
+    - {rating: unacceptable, periods: [mid, late, very-late, angevin]}
+- name: Spectacle helm
+  category: helm
+  rulings:
+    - {rating: optional, periods: [very-early, early], cultures: [viking]}
+    - {rating: unacceptable, periods: [mid, late, very-late, angevin]}
+- name: Helm
+  category: helm
+  rulings:
+    - {rating: encouraged, info: 'Conical; riveted panels, welded panels or single piece', periods: [mid, late]}
+    - {rating: encouraged, info: Conical; single piece; with or without nasal, periods: [very-late, angevin]}
+    - {rating: encouraged, info: Domed; single piece; with or without nasal, periods: [very-late, angevin]}
+    - {rating: encouraged, info: With aventail, periods: [mid]}
+    - {rating: optional, info: Conical; riveted or welded panels, periods: [angevin]}
+    - {rating: optional, info: Conical; riveted panels or welded panels, periods: [very-late]}
+    - {rating: optional, info: Domed; riveted, periods: [very-early, early, mid]}
+    - {rating: optional, info: Domed; riveted or welded panels, periods: [angevin]}
+    - {rating: optional, info: With aventail, periods: [very-early, early, late]}
+    - {rating: optional, info: Without nasal, periods: [very-early, early, mid, late]}
+    - {rating: allowable, info: Conical; riveted panels, periods: [very-early, early]}
+    - {rating: allowable, info: Domed; riveted, periods: [late, very-late]}
+    - {rating: allowable, info: Domed; small rim, periods: [very-late]}
+    - {rating: allowable, info: With aventail, periods: [very-late, angevin]}
+    - {rating: allowable, info: Without nasal, periods: [angevin]}
+    - {rating: unacceptable, info: Conical; single piece, periods: [very-early, early]}
+- name: Vendel helm
+  category: helm
+  rulings:
+    - {rating: allowable, periods: [very-early]}
+    - {rating: unacceptable, periods: [early]}
+- name: Valsgarde helm
+  category: helm
+  rulings:
+    - {rating: allowable, periods: [very-early]}
+    - {rating: unacceptable, periods: [early]}
+- name: Boar crested helm
+  category: helm
+  rulings:
+    - {rating: allowable, periods: [very-early]}
+    - {rating: unacceptable, periods: [early, mid, late, very-late, angevin]}
+- name: Hardened leather cap
+  category: helm
+  rulings:
+    - {rating: allowable, periods: all}
+- name: Great Polish helm
+  category: helm
+  rulings:
+    - {rating: allowable, periods: [mid, late], cultures: [viking], restricted: true}
+    - {rating: unacceptable, periods: [very-early, early, very-late]}
+- name: Faceplated helm
+  category: helm
+  rulings:
+    - {rating: unacceptable, periods: [late]}
+- name: Kettle helm
+  category: helm
+  rulings:
+    - {rating: unacceptable, periods: [late, very-late]}
+- name: Full face helm
+  category: helm
+  rulings:
+    - {rating: optional, periods: [very-late], note: after 1150AD}
+- name: Bucket helm
+  category: helm
+  rulings:
+    - {rating: unacceptable, periods: [very-late]}
+- name: Flat top faceplate or enclosed helm
+  category: helm
+  rulings:
+    - {rating: encouraged, periods: [angevin], note: K}
+- name: Iron hat
+  category: helm
+  rulings:
+    - {rating: optional, info: Narrow brim; worn over mail hood or linen coif, periods: [angevin]}
+    - {rating: unacceptable, info: Broad brimmed, periods: [angevin]}
+- name: Secret cervelliere
+  category: helm
+  rulings:
+    - {rating: optional, periods: [angevin]}
+- name: Domed face plate helm
+  category: helm
+  rulings:
+    - {rating: allowable, periods: [angevin], ranks: [rich]}
+- name: Sugar loaf helm
+  category: helm
+  rulings:
+    - {rating: unacceptable, periods: [angevin]}
+- name: Mail shirt
+  category: armour
+  rulings:
+    - {rating: encouraged, info: Front split; long sleeves, periods: [very-late]}
+    - {rating: encouraged, info: Front/back split, periods: [late]}
+    - {rating: encouraged, info: Length from below groin to knee, periods: [mid, late]}
+    - {rating: encouraged, info: Long sleeve; front split or unsplit; to knees, periods: [angevin]}
+    - {rating: encouraged, info: With integral coif and chest square ventail, periods: [late]}
+    - {rating: encouraged, info: With integral coif; side closing ventail; long sleeves; no mittens, periods: [very-late]}
+    - {rating: encouraged, info: With integral coif; side closing ventail; long sleeves; with integral mitts, periods: [angevin], ranks: [rich], note: K}
+    - {rating: optional, info: Length from below groin to knee, periods: [early], ranks: [rich]}
+    - {rating: optional, info: Length from just below the waist to knee, periods: [very-early], ranks: [rich]}
+    - {rating: optional, info: Unsplit, periods: [late]}
+    - {rating: optional, info: Unsplit; long, periods: [very-late]}
+    - {rating: allowable, info: Side split, periods: [late, very-late, angevin]}
+    - {rating: allowable, info: Vandyked, periods: [very-early, early]}
+    - {rating: unacceptable, info: Front split, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Vandyked, periods: [mid, late, very-late, angevin]}
+    - {rating: unacceptable, info: With integral coif, periods: [very-early, early, mid]}
+- name: Unsplit or side split
+  category: armour
+  rulings:
+    - {rating: encouraged, periods: [mid]}
+    - {rating: optional, periods: [very-early, early]}
+- name: Alternating riveted & welded
+  category: armour
+  rulings:
+    - {rating: encouraged, info: 6-8mm, periods: [mid, late, very-late, angevin]}
+    - {rating: optional, info: 6-8mm, periods: [very-early, early]}
+- name: Riveted
+  category: armour
+  rulings:
+    - {rating: optional, info: 6-8mm, periods: all}
+- name: Jack
+  category: armour
+  rulings:
+    - {rating: encouraged, info: Leather; worn under mail, periods: [late, very-late, angevin]}
+    - {rating: optional, info: Leather; worn as armour, periods: [late, very-late, angevin]}
+    - {rating: optional, info: Leather; worn under mail, periods: [mid]}
+    - {rating: allowable, info: Leather; worn as armour, periods: [very-early, early, mid]}
+    - {rating: allowable, info: Leather; worn under mail, periods: [very-early, early]}
+- name: Gambeson
+  category: armour
+  rulings:
+    - {rating: encouraged, info: Cloth padded; worn under mail, periods: [late, very-late, angevin]}
+    - {rating: encouraged, info: Leather padded; worn under mail, periods: [late, very-late, angevin]}
+    - {rating: optional, info: Cloth padded; worn under mail, periods: [mid]}
+    - {rating: optional, info: Leather padded; worn as armour, periods: [late, very-late, angevin]}
+    - {rating: optional, info: Leather padded; worn under mail, periods: [mid]}
+    - {rating: allowable, info: Cloth padded; worn as armour, periods: all, restricted: true}
+    - {rating: allowable, info: Cloth padded; worn under mail, periods: [very-early, early]}
+    - {rating: allowable, info: Leather padded; worn as armour, periods: [very-early, early, mid]}
+    - {rating: allowable, info: Leather padded; worn under mail, periods: [very-early, early]}
+- name: Link
+  category: armour
+  rulings:
+    - {rating: allowable, info: Butted; up to 10mm, periods: all}
+    - {rating: allowable, info: Riveted; up to 10mm, periods: all}
+- name: Gloves
+  category: armour
+  rulings:
+    - {rating: allowable, info: Leather; simple, periods: all}
+    - {rating: unacceptable, info: Mail covered, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Mail covered; separate, periods: [late, very-late, angevin]}
+- name: Coif
+  category: armour
+  rulings:
+    - {rating: optional, info: Linen, periods: [angevin]}
+    - {rating: allowable, info: Separate; should be disguised, periods: [late, very-late, angevin]}
+    - {rating: unacceptable, info: Separate, periods: [very-early, early, mid]}
+- name: Splinted arms or legs
+  category: armour
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Armour
+  category: armour
+  rulings:
+    - {rating: unacceptable, info: Cuir bouilli, periods: all}
+    - {rating: unacceptable, info: Lamellar, periods: all}
+    - {rating: unacceptable, info: Plate, periods: all}
+    - {rating: unacceptable, info: Scale, periods: all}
+- name: Sleeves
+  category: armour
+  rulings:
+    - {rating: unacceptable, info: Mail; full length, periods: [mid]}
+- name: Mailed arm/leg protection or long sleeves & hood
+  category: armour
+  rulings:
+    - {rating: allowable, periods: [late], ranks: [rich], note: post 1066AD}
+- name: Mittens
+  category: armour
+  rulings:
+    - {rating: allowable, info: Mail; integral, periods: [very-late]}
+    - {rating: unacceptable, info: Mail covered; integral, periods: [late]}
+- name: Leg protection
+  category: armour
+  rulings:
+    - {rating: optional, info: Mail; footed, periods: [angevin], ranks: [rich], note: K}
+    - {rating: optional, info: Mail; tube or front face with or without feet, periods: [very-late]}
+    - {rating: optional, info: Mail; unfooted, periods: [angevin], note: K}
+- name: Short sleeve mail
+  category: armour
+  rulings:
+    - {rating: allowable, periods: [very-late, angevin]}
+- name: Unsplit short mail
+  category: armour
+  rulings:
+    - {rating: allowable, periods: [very-late]}
+- name: Ventail
+  category: armour
+  rulings:
+    - {rating: allowable, info: Chest square, periods: [very-late, angevin]}
+- name: Surcoat
+  category: armour
+  rulings:
+    - {rating: encouraged, info: Loose; over long sleeved & hooded mail; 1 colour, periods: [angevin], note: K}
+    - {rating: optional, info: 'Loose; over long sleeved mail with hood / coif; 1 or 2 colours; striped designs, possibly with emblem', periods: [angevin]}
+    - {rating: allowable, info: Halved or quartered designs, periods: [angevin]}
+    - {rating: allowable, info: Tighter; over long sleeved mail with hood / coif; 1 or 2 colours, periods: [angevin]}
+- name: Mail byrnie
+  category: armour
+  rulings:
+    - {rating: allowable, periods: [angevin]}
+- name: Hood
+  category: armour
+  rulings:
+    - {rating: optional, info: Mail, periods: [angevin]}
+- name: Shield
+  category: shield
+  rulings:
+    - {rating: encouraged, info: Flat round, periods: [very-early, early, mid], cultures: [viking]}
+    - {rating: encouraged, info: Large round; extends past the elbow by 2" or more, periods: [very-early, early, mid, late]}
+    - {rating: encouraged, info: Lenticular, periods: [very-early], cultures: [english]}
+    - {rating: encouraged, info: Lenticular round, periods: [early, mid, late], cultures: [english]}
+    - {rating: encouraged, info: Lenticular round, periods: [late], cultures: [viking, norman]}
+    - {rating: optional, info: Flat round, periods: [very-early, early, mid, late], cultures: [english]}
+    - {rating: optional, info: Flat round, periods: [late], cultures: [viking, norman]}
+    - {rating: optional, info: Smaller; does not cover the elbow, periods: [very-early, early, mid, late]}
+    - {rating: allowable, info: Flat round, periods: [very-late]}
+    - {rating: allowable, info: Lenticular round, periods: [very-late]}
+    - {rating: allowable, info: 'Lenticular; painted in Ringerike, Urnes', periods: [late], cultures: [english, viking], ranks: [rich]}
+    - {rating: allowable, info: Round, periods: [angevin], ranks: [poor]}
+    - {rating: allowable, info: 'Round; painted in Ringerike, Urnes', periods: [late], cultures: [english, viking], ranks: [rich]}
+    - {rating: unacceptable, info: Lenticular, periods: [angevin]}
+    - {rating: unacceptable, info: Oval, periods: all}
+    - {rating: unacceptable, info: Parallel sided, periods: [angevin]}
+    - {rating: unacceptable, info: Rectangular, periods: all}
+    - {rating: unacceptable, info: Unbossed, periods: [very-early, early, mid, late]}
+    - {rating: unacceptable, info: Unbossed round, periods: [very-late]}
+- name: Edge
+  category: shield
+  rulings:
+    - {rating: encouraged, info: Leather; sewn on, periods: all}
+    - {rating: encouraged, info: Rawhide; sewn on, periods: all}
+    - {rating: optional, info: Leather; nailed on, periods: all}
+    - {rating: optional, info: Rawhide; nailed on, periods: all}
+- name: Painted in a single colour
+  category: shield
+  rulings:
+    - {rating: encouraged, periods: all}
+- name: Painted in a cross or radiating curved lines
+  category: shield
+  rulings:
+    - {rating: optional, periods: [very-early, early, mid], cultures: [english, viking]}
+- name: Painted in up to 3 colours
+  category: shield
+  rulings:
+    - {rating: optional, periods: all}
+- name: Painted in Oseberg
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [very-early], cultures: [viking], ranks: [rich]}
+- name: Painted in Trewhiddle art style
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [very-early], cultures: [english], ranks: [rich]}
+- name: Painted in other simple geometric design
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [very-early, early, mid, late, very-late]}
+- name: Painted in 4 or more colours
+  category: shield
+  rulings:
+    - {rating: allowable, periods: all, restricted: true}
+- name: Kite shield
+  category: shield
+  rulings:
+    - {rating: encouraged, info: Flat top, periods: [angevin], ranks: [rich], note: K}
+    - {rating: encouraged, info: With boss, periods: [late, very-late]}
+    - {rating: encouraged, info: Without boss, periods: [angevin]}
+    - {rating: optional, info: Flat top, periods: [very-late], note: after 1150AD}
+    - {rating: optional, info: Flat top; with boss, periods: [angevin]}
+    - {rating: optional, info: Painted with zoomorphic design, periods: [late], cultures: [norman], ranks: [rich]}
+    - {rating: optional, info: With boss, periods: [angevin]}
+    - {rating: optional, info: Without boss, periods: [very-late]}
+    - {rating: allowable, info: Painted with zoomorphic design, periods: [angevin], ranks: [rich]}
+    - {rating: unacceptable, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Flat top, periods: [very-late]}
+    - {rating: unacceptable, info: Flat topped, periods: [late]}
+- name: Painted in Celtic knotwork
+  category: shield
+  rulings:
+    - {rating: unacceptable, periods: [very-early, early, mid]}
+- name: Painted in other art style or design
+  category: shield
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Painted in Oseberg, Borre, Jellinge
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [early], cultures: [viking], ranks: [rich]}
+- name: Painted in Trewhiddle or Winchester art style
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [early], cultures: [english], ranks: [rich]}
+- name: Painted in Ringerike, Mammen or Winchester art style
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [mid], ranks: [rich]}
+- name: Painted in a cross or simple design
+  category: shield
+  rulings:
+    - {rating: optional, periods: [late]}
+- name: Painted in a cross or simple stripes
+  category: shield
+  rulings:
+    - {rating: optional, periods: [very-late]}
+- name: Painted in other authentic design
+  category: shield
+  rulings:
+    - {rating: optional, periods: [very-late], ranks: [rich]}
+- name: Painted with a Bayeux animal
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [very-late]}
+- name: Heraldry
+  category: shield
+  rulings:
+    - {rating: encouraged, periods: [angevin], restricted: true, note: K}
+- name: Painted in stripes or other repeated geometric design
+  category: shield
+  rulings:
+    - {rating: optional, periods: [angevin]}
+- name: Heater shield
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [angevin], ranks: [rich], note: K}
+- name: Painted in quartering or other geometric divisions
+  category: shield
+  rulings:
+    - {rating: allowable, periods: [angevin]}
+- name: Tower shield
+  category: shield
+  rulings:
+    - {rating: unacceptable, periods: [angevin]}
+- name: Target shield
+  category: shield
+  rulings:
+    - {rating: unacceptable, periods: [angevin]}
+- name: Spear
+  category: spear
+  rulings:
+    - {rating: encouraged, info: 1-handed, periods: all}
+    - {rating: optional, info: 2-handed; winged; blade of 8" – 16", periods: [very-early, early, mid], note: after 1/1/2017}
+    - {rating: allowable, info: 2-handed; blade of 8" – 16", periods: all, note: after 1/1/2017}
+    - {rating: allowable, info: 2-handed; winged; blade of 8" – 16", periods: [late, very-late, angevin], note: after 1/1/2017}
+- name: Head
+  category: spear
+  rulings:
+    - {rating: encouraged, info: Angular shaped, periods: [early, mid, late, very-late, angevin]}
+    - {rating: encouraged, info: Leaf shaped, periods: [very-early]}
+    - {rating: optional, info: Angular shaped, periods: [very-early]}
+    - {rating: optional, info: Leaf shaped, periods: [early]}
+    - {rating: allowable, info: Leaf shaped, periods: [mid, late, very-late, angevin]}
+- name: Angon
+  category: spear
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Seax
+  category: knife
+  rulings:
+    - {rating: encouraged, info: Blade from 7" to 10", periods: [very-early, early, mid, late]}
+    - {rating: optional, info: Blade from 7" to 10", periods: [very-late]}
+    - {rating: optional, info: Blade up to 13", periods: [very-early]}
+    - {rating: allowable, info: Blade up to 12", periods: [early, mid, late], note: until 1/1/2017}
+    - {rating: allowable, info: In vertical sheath, periods: [angevin]}
+- name: Handle
+  category: knife
+  rulings:
+    - {rating: encouraged, info: Wood, periods: all}
+    - {rating: optional, info: Bone, periods: all}
+    - {rating: allowable, info: Composite; wood / bone / stone, periods: all, ranks: [rich]}
+    - {rating: allowable, info: Worked antler, periods: all}
+    - {rating: unacceptable, info: Unworked antler, periods: all}
+    - {rating: unacceptable, info: Wood; with bark, periods: all}
+- name: Sheath
+  category: knife
+  rulings:
+    - {rating: encouraged, info: Decorated; horizontally hung, periods: [very-early, early, mid]}
+    - {rating: optional, info: Decorated, periods: [very-late]}
+    - {rating: optional, info: Decorated; horizontally hung, periods: [late]}
+    - {rating: allowable, info: Horizontally hung, periods: [very-late]}
+    - {rating: allowable, info: Undecorated, periods: all}
+- name: Knife
+  category: knife
+  rulings:
+    - {rating: encouraged, info: Fighting; double or single edged; not seaxes; in vertical sheath, periods: [very-late, angevin]}
+    - {rating: unacceptable, info: Double edged, periods: [very-early, early, mid, late]}
+    - {rating: unacceptable, info: Un-sheathed, periods: all}
+- name: Blade
+  category: knife
+  rulings:
+    - {rating: allowable, info: Up to 12", periods: [very-late], note: until 1/1/2017}
+    - {rating: unacceptable, info: Norse, periods: [late]}
+- name: Rondel dagger
+  category: knife
+  rulings:
+    - {rating: unacceptable, periods: [very-late, angevin]}
+- name: Bollock dagger
+  category: knife
+  rulings:
+    - {rating: unacceptable, periods: [very-late, angevin]}
+- name: Sword
+  category: sword
+  rulings:
+    - {rating: encouraged, info: Early C11th, periods: [mid]}
+    - {rating: encouraged, info: Late C10th, periods: [mid]}
+    - {rating: encouraged, info: On baldric, periods: [mid]}
+    - {rating: encouraged, info: On sword belt, periods: [late, very-late, angevin]}
+    - {rating: optional, info: C8th-9th, periods: [very-early]}
+    - {rating: optional, info: C9th-10th, periods: [early]}
+    - {rating: optional, info: Early C10th, periods: [mid]}
+    - {rating: optional, info: On baldric, periods: [very-early, early, late]}
+    - {rating: optional, info: On sword belt, periods: [mid]}
+    - {rating: optional, info: Other C11th, periods: [late]}
+    - {rating: optional, info: Single edge, periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: C10th, periods: [late]}
+    - {rating: allowable, info: C11th, periods: [very-late]}
+    - {rating: allowable, info: On baldric, periods: [very-late, angevin]}
+    - {rating: allowable, info: On sword belt, periods: [very-early, early]}
+    - {rating: unacceptable, info: C10-11th, periods: [very-early]}
+    - {rating: unacceptable, info: C10th, periods: [very-late]}
+    - {rating: unacceptable, info: C11th, periods: [early]}
+    - {rating: unacceptable, info: C8th, periods: [late, angevin]}
+    - {rating: unacceptable, info: C9th, periods: [mid, late, angevin]}
+    - {rating: unacceptable, info: Single edge, periods: [mid, late, very-late, angevin]}
+    - {rating: unacceptable, info: Un-scabbarded, periods: [very-early, early, mid]}
+- name: Langseax
+  category: sword
+  rulings:
+    - {rating: optional, periods: [very-early, early], cultures: [english], ranks: [rich]}
+    - {rating: allowable, periods: [mid], cultures: [english], ranks: [rich]}
+    - {rating: unacceptable, periods: [late, very-late, angevin]}
+- name: Scabbard
+  category: sword
+  rulings:
+    - {rating: encouraged, info: Composite; wooden / leather; plain, periods: [mid, late, very-late, angevin]}
+    - {rating: optional, info: Composite; wooden / leather; plain, periods: [very-early, early]}
+    - {rating: allowable, info: Leather, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Decorated, periods: [late, very-late, angevin]}
+    - {rating: unacceptable, info: Elaborately decorated, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Painted, periods: [very-early, early, mid]}
+- name: Pommel
+  category: sword
+  rulings:
+    - {rating: encouraged, info: Brazil, periods: [late]}
+    - {rating: encouraged, info: Brazil nut, periods: [very-late]}
+    - {rating: encouraged, info: Disc, periods: [late, very-late, angevin]}
+    - {rating: encouraged, info: Tea cosy, periods: [late, very-late]}
+    - {rating: optional, info: Brazil nut, periods: [angevin]}
+    - {rating: optional, info: Tea cosy, periods: [angevin]}
+    - {rating: allowable, info: Boat, periods: [angevin]}
+    - {rating: unacceptable, info: Disc, periods: [very-early, early, mid]}
+- name: Weapon
+  category: sword
+  rulings:
+    - {rating: unacceptable, info: Unscabbarded, periods: [late, very-late, angevin]}
+- name: Crossguard
+  category: sword
+  rulings:
+    - {rating: encouraged, info: 'Long, straight', periods: [angevin]}
+    - {rating: optional, info: 'Long, curved', periods: [angevin]}
+- name: Baldric
+  category: sword
+  rulings:
+    - {rating: encouraged, periods: [mid]}
+    - {rating: optional, periods: [very-early, early, late]}
+    - {rating: allowable, periods: [very-late, angevin]}
+- name: Belt
+  category: sword
+  rulings:
+    - {rating: encouraged, info: Sword, periods: [late, very-late, angevin]}
+    - {rating: optional, info: Sword, periods: [mid]}
+    - {rating: allowable, info: Sword, periods: [very-early, early]}
+- name: Axe
+  category: other
+  rulings:
+    - {rating: encouraged, info: Crescent bladed, periods: [very-late]}
+    - {rating: encouraged, info: Hafted with wooden wedges, periods: all}
+    - {rating: encouraged, info: Hand; all types, periods: [very-early, early], cultures: [viking]}
+    - {rating: encouraged, info: Hand; without beard, periods: [angevin]}
+    - {rating: optional, info: Crescent bladed, periods: [angevin]}
+    - {rating: optional, info: Hand; all types, periods: [very-early, early], cultures: [english]}
+    - {rating: optional, info: Hand; without beard, periods: [mid, late, very-late]}
+    - {rating: allowable, info: Hand; with beard, periods: [mid, late, very-late]}
+    - {rating: allowable, info: With beard, periods: [angevin], ranks: [poor]}
+- name: Axe loop
+  category: other
+  rulings:
+    - {rating: allowable, info: Leather, periods: all}
+- name: Edge protector
+  category: other
+  rulings:
+    - {rating: allowable, info: For axe, periods: all}
+- name: Francisca
+  category: other
+  rulings:
+    - {rating: unacceptable, periods: all}
+- name: Broadaxe
+  category: other
+  rulings:
+    - {rating: encouraged, info: Dane axe, periods: [mid], cultures: [english, viking], note: post 1016AD}
+    - {rating: encouraged, info: Dane axe, periods: [late, very-late, angevin]}
+    - {rating: unacceptable, info: Dane axe, periods: [very-early, early]}
+- name: Axe ring
+  category: other
+  rulings:
+    - {rating: unacceptable, info: Metal, periods: all}
+- name: Mace
+  category: other
+  rulings:
+    - {rating: optional, info: As a weapon, periods: [very-late], ranks: [rich]}
+    - {rating: optional, info: As a weapon, periods: [angevin], ranks: [rich], note: K}
+    - {rating: allowable, periods: [late], ranks: [rich], restricted: true}
+    - {rating: allowable, info: Flanged, periods: [angevin]}
+    - {rating: unacceptable, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Flanged, periods: [late, very-late]}
+- name: Lochaber axe
+  category: other
+  rulings:
+    - {rating: encouraged, periods: [angevin]}
+- name: Glaive
+  category: other
+  rulings:
+    - {rating: optional, periods: [angevin]}
+- name: War pick
+  category: other
+  rulings:
+    - {rating: allowable, info: On long shaft, periods: [angevin]}
+- name: Self-bow
+  category: missile
+  rulings:
+    - {rating: encouraged, info: With arrows in quiver, periods: [late, very-late, angevin]}
+    - {rating: optional, info: With arrows in quiver, periods: [very-early, early, mid]}
+    - {rating: allowable, info: Re-curve, periods: all}
+- name: Javelin
+  category: missile
+  rulings:
+    - {rating: encouraged, periods: [late, very-late, angevin]}
+    - {rating: optional, periods: [very-early, early, mid]}
+- name: Sling
+  category: missile
+  rulings:
+    - {rating: allowable, periods: all}
+- name: Crossbow
+  category: missile
+  rulings:
+    - {rating: optional, info: Locking nut, periods: [very-late, angevin]}
+    - {rating: allowable, info: Locking nut, periods: [late], cultures: [norman]}
+    - {rating: allowable, info: Rising pin, periods: [angevin]}
+    - {rating: unacceptable, periods: [very-early, early, mid]}
+- name: Bodkin head
+  category: missile
+  rulings:
+    - {rating: encouraged, periods: [late, very-late, angevin]}
+    - {rating: optional, periods: [mid]}
+    - {rating: unacceptable, periods: [very-early, early]}
+- name: Arrow
+  category: missile
+  rulings:
+    - {rating: encouraged, periods: [late, very-late, angevin]}
+    - {rating: optional, periods: [very-early, early, mid]}
+- name: Quiver
+  category: missile
+  rulings:
+    - {rating: encouraged, periods: [late, very-late, angevin]}
+    - {rating: optional, periods: [very-early, early, mid]}

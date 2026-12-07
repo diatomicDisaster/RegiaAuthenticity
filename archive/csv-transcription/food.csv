@@ -1,0 +1,117 @@
+﻿category,rating,cultures,ranks,restricted,group,note,text
+drinks,encouraged,,,,,,Water
+drinks,encouraged,,,,,,"Small Beer (very low alcohol Beer), Cider (Not during public opening times)"
+drinks,encouraged,,,,,,"Whey, Buttermilk"
+drinks,encouraged,,,,,,"Herbal teas (rosehip, mint), Meat teas (Bovril)"
+drinks,optional,,,,,,Wine
+drinks,optional,,RICH,,,,Spiced wine
+drinks,optional,,RICH,,,,Mead
+drinks,optional,,RICH,,,,Milk
+drinks,allowable,,,,,,Inauthentic drinks hidden discreetly in authentic vessels
+drinks,unacceptable,,,,,,Visible cans / bottles and obvious modern beverages
+drinks,unacceptable,,,,,,Modern bottles in poorly made bags to ‘hide’ them
+drinks,unacceptable,,,,,,Camping Kettles
+cooking,encouraged,,,,,,Porridge
+cooking,encouraged,,,,,,Stew
+cooking,optional,,,,,,"Spit roast, Kebabs"
+cooking,optional,,,,,,Baking
+cooking,optional,,,,,,Frying
+oils-salt,encouraged,,,,,,"Rock salt, Sea salt"
+oils-salt,encouraged,,,,,,"Dripping, Lard, Suet"
+oils-salt,optional,,,,,,Nut oil
+oils-salt,optional,,RICH,,,Mediterranean,Olive oil
+oils-salt,allowable,,,,,modern,Sunflower oil
+oils-salt,allowable,,,,,,Vegetable oils
+sweet,optional,,,,,,Honey
+sweet,unacceptable,,,,,,"Sugar, Chocolate, Fudge, Golden syrup"
+preserving,encouraged,,,,,,Vinegar / Pickling
+preserving,encouraged,,,,,,"Salting, Brine"
+preserving,encouraged,,,,,,"Drying (meats, fish, fruit)"
+preserving,unacceptable,,,,,,Clingfilm
+preserving,unacceptable,,,,,,Aluminium Foil
+preserving,unacceptable,,,,,,Tupperware
+bread,encouraged,,,,,,"Flat unleavened bread, Mixed grain bread"
+bread,encouraged,,,,,,"Wheat, Rye wholemeal flours"
+bread,encouraged,,,,,,"Biscuits like rock cakes, birch sap, drop scones / scotch pancakes"
+bread,optional,,,,,,Small round granary loaves or rolls
+bread,optional,,,,,,"Oat, Barley, Spelt wholemeal flours"
+bread,optional,,RICH,,,,White bread (small amounts)
+bread,allowable,,,,,modern,Large loaves
+bread,allowable,,,,,modern,White flour
+bread,unacceptable,,,,,,Sliced bread
+bread,unacceptable,,,,,,Soft baps
+bread,unacceptable,,,,,,Tin shaped bread
+bread,unacceptable,,,,,,Tiger / giraffe loaves
+grains,encouraged,,,,,,"Wheat, Rye, Barley, Oat, Spelt"
+grains,encouraged,,,,,,"Peas, Broad beans, Kidney beans"
+grains,optional,,,,,Mediterranean,Lentils
+grains,optional,,RICH,,,France,Chick peas
+grains,allowable,,,,,,Buckwheat
+grains,unacceptable,,,,,,Rice
+grains,unacceptable,,,,,,Pasta
+vegetables,encouraged,,,,,,"Beet leaves, Beet root, Cabbage, Carrot (red, black or purple), Celery, Cress, Fennel, Kale, Leek, Lettuce, Marrow, Nettles, Onions, Parsnip, Radish, Rocket, Spinach, Seaweed, Turnip, Watercress"
+vegetables,encouraged,,,,,,Mushrooms
+vegetables,optional,,RICH,,,France,Cucumber
+vegetables,optional,,RICH,,,Naples,Artichoke
+vegetables,allowable,,,,,modern,Orange carrots
+vegetables,unacceptable,,,,,,Asparagus
+vegetables,unacceptable,,,,,,Swede
+vegetables,unacceptable,,,,,,Potatoes
+vegetables,unacceptable,,,,,,Crisps & Chips
+vegetables,unacceptable,,,,,,Tomatoes
+vegetables,unacceptable,,,,,,"Squashes, Courgettes"
+herbs,encouraged,,,,,,"Garlic, Mint, Dill, Parsley, Horseradish, Black mustard, Sage, Chamomile, Tansy, Sweet Cecily, Sorrel, Alexanders"
+herbs,optional,,,,,,"Chervil, Rosemary, Thyme, Jarrow, Mustard"
+herbs,optional,,RICH,,,Med.,"Basil, Lavender, Aniseed, Coriander, Cypress Root, Liquorice"
+herbs,unacceptable,,,,,,Visible stock cubes
+spices,optional,,,,,,Black Cumin
+spices,optional,,RICH,,,,"Cardamorn, caraway, cassia, cinnamon, Clove, Cumin, fenugreek, ginger, Pepper, saffron."
+meat,encouraged,,,,,,None
+meat,encouraged,,,,,,Beef bone marrow
+meat,encouraged,,,,,,"Offal, Tongue"
+meat,encouraged,,,,,,"Mutton, Beef (cheap cuts), Chicken, Duck, Goose, Pigeons, Pork, Goat, Hare"
+meat,encouraged,,,,,,Salted or cured meat
+meat,optional,,RICH,,,,"Beef (prime cuts), Lamb, Venison, Game, Wild Boar, Peacock"
+meat,optional,,,,,,"Sausages, Blood sausages"
+meat,optional,V,,,,heathen,Horse
+meat,allowable,,,,,,"Sliced meats (ham, chicken or beef)"
+meat,allowable,,,,,,Rabbit (as a baby hare)
+meat,allowable,,,,,,Burgers
+meat,unacceptable,,,,,,Processed meats in unnatural shapes (square).
+meat,unacceptable,,,,,,Turkey
+meat,unacceptable,,,,,,Scotch eggs
+meat,unacceptable,,,,,,Chocolate eggs (damn…)
+fish,encouraged,,,,,,Eel & Fresh water fish
+fish,encouraged,,,,,,Salted or cured fish
+fish,encouraged,,,,,,"Oysters, cockles, mussels"
+fish,optional,,,,,,Salt water fish
+fish,optional,,,,,,Whale (on your head be it)
+fish,optional,,,,,,Clams
+fish,allowable,,,,,,Lobsters / Crayfish
+fish,allowable,,,,,,Crabs
+fish,unacceptable,,,,,,Sea food sticks
+dairy,encouraged,,,,,,"Butter, Buttermilk, Whey"
+dairy,encouraged,,,,,,Soft or cottage cheese
+dairy,encouraged,,,,,,"Sheep or Goats Milk, Sheep or Goats cheese"
+dairy,encouraged,,,,,,"Chicken, Duck, Goose eggs"
+dairy,encouraged,,,,,,Wild bird eggs (now illegal)
+dairy,optional,,,,,,Cream
+dairy,optional,,RICH,,,,Hard cheese (please reshape so that it's not square)
+dairy,optional,,,,,,Salted cheese
+dairy,optional,,,,,,Cow's Milk
+dairy,optional,,RICH,,,,Blue cheese
+dairy,allowable,,,,,,Smoked cheese
+dairy,allowable,,,,,,Cheese with fruit and nuts in it
+dairy,unacceptable,,,,,,Ice cream
+dairy,unacceptable,,,,,,"Wax coated cheeses with a rind (Brie, Mozzarella, Parmesan)"
+dairy,unacceptable,,,,,,Coloured cheese (Red Leicester)
+fruits,encouraged,,,,,,"Apples, Pears, Blackberries, Strawberries, Mulberry, Plums, Peaches"
+fruits,optional,,,,,,"Grapes, Raspberries, Cherries, Sloes, Bilberries, Myrtle"
+fruits,optional,,RICH,,,,"Dried fruit (Dates, Figs, Raisins, prunes)"
+fruits,allowable,,RICH,,,,Quince
+fruits,unacceptable,,,,,,Citrus fruits
+fruits,unacceptable,,,,,,Exotic fruits
+nuts-seeds,encouraged,,,,,,"Hazelnuts, Sweet chestnut, Beech masts/nuts"
+nuts-seeds,optional,,RICH,,,,"Walnuts, Almonds"
+nuts-seeds,optional,,,,,,Poppy seeds
+nuts-seeds,unacceptable,,,,,,"Peanuts, Cashews, Pistachio, salted nuts"

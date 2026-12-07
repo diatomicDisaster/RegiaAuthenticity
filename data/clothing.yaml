@@ -1,0 +1,771 @@
+- name: Wimple
+  category: head
+  rulings:
+    - {rating: encouraged, info: 'Over a cap, headscarf or wide headband; shows the throat', genders: [women], periods: all}
+    - {rating: optional, info: 'Over a cap, headscarf or wide headband', genders: [women], periods: [early], cultures: [english]}
+    - {rating: allowable, info: 'Over a cap, headscarf or wide headband', genders: [women], periods: [very-early], cultures: [english]}
+    - {rating: unacceptable, info: Enclosed throat, genders: [women], periods: [angevin]}
+- name: Veil
+  category: head
+  rulings:
+    - {rating: encouraged, info: Open faced, genders: [women], periods: [angevin]}
+    - {rating: encouraged, info: 'Over a cap, headscarf or wide headband; shows the throat', genders: [women], periods: all}
+    - {rating: optional, info: Open faced, genders: [women], periods: [very-late], note: '>1150AD'}
+    - {rating: optional, info: Worn over decorative headband, genders: [women], periods: [mid], ranks: [rich]}
+    - {rating: allowable, info: With long tails, genders: [women], periods: [early, mid, late, very-late, angevin], cultures: [english], ranks: [rich]}
+    - {rating: allowable, info: With long tails, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman], ranks: [rich]}
+    - {rating: unacceptable, info: With long tails, genders: [women], periods: [very-early]}
+- name: Headscarf
+  category: head
+  rulings:
+    - {rating: optional, genders: [women], periods: all}
+    - {rating: allowable, genders: [women], periods: all, ranks: [poor]}
+- name: Cap
+  category: head
+  rulings:
+    - {rating: encouraged, info: Hair showing, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: optional, genders: [women], periods: all}
+    - {rating: unacceptable, info: Fur, genders: [men], periods: all}
+    - {rating: unacceptable, info: Nålebound, genders: [men], periods: all, restricted: true}
+- name: Hood
+  category: head
+  rulings:
+    - {rating: optional, genders: all, periods: all}
+    - {rating: optional, info: Wool, genders: [men], periods: all}
+    - {rating: allowable, genders: [women], periods: all, ranks: [poor]}
+    - {rating: allowable, info: Leather, genders: [men], periods: all}
+    - {rating: allowable, info: Linen, genders: [men], periods: all}
+- name: Palla
+  category: head
+  rulings:
+    - {rating: encouraged, genders: [women], periods: [very-early], cultures: [english]}
+    - {rating: allowable, genders: [women], periods: [early], cultures: [english]}
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late]}
+- name: Dublin scarf
+  category: head
+  rulings:
+    - {rating: encouraged, info: Hair showing in an authentic style, genders: [women], periods: [very-early, early], cultures: [viking]}
+- name: Bareheaded long hair
+  category: head
+  rulings:
+    - {rating: optional, info: Past shoulder, genders: [women], periods: [very-early, early], cultures: [viking]}
+- name: Necklace
+  category: head
+  rulings:
+    - {rating: optional, info: Bead, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: 2 beads, genders: [men], periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Bead, genders: [men], periods: all}
+    - {rating: unacceptable, info: Bead, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Hair net
+  category: head
+  rulings:
+    - {rating: allowable, info: Sprang, genders: [women], periods: [very-early, early], cultures: [viking]}
+- name: Bareheaded woman
+  category: head
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: all, cultures: [english]}
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman]}
+- name: Bareheaded teenage girl
+  category: head
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: all, cultures: [english]}
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman]}
+- name: Obviously dyed hair
+  category: head
+  rulings:
+    - {rating: unacceptable, genders: all, periods: all}
+- name: Makeup
+  category: head
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: all}
+- name: Tie
+  category: head
+  rulings:
+    - {rating: unacceptable, info: Worn over the head covering, genders: [women], periods: all}
+- name: Fillet
+  category: head
+  rulings:
+    - {rating: allowable, info: Metal; over veil, genders: [women], periods: [angevin], ranks: [rich]}
+    - {rating: unacceptable, info: Cloth; worn over the head covering, genders: [women], periods: [angevin]}
+    - {rating: unacceptable, info: Worn over the head covering, genders: [women], periods: [very-early, early, mid, late, very-late]}
+- name: Bare headedness
+  category: head
+  rulings:
+    - {rating: encouraged, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: optional, genders: [men], periods: [angevin]}
+- name: Skull cap
+  category: head
+  rulings:
+    - {rating: allowable, genders: [men], periods: all}
+- name: Hat
+  category: head
+  rulings:
+    - {rating: optional, info: Straw, genders: [men], periods: [very-late], ranks: [poor], restricted: true}
+    - {rating: optional, info: Straw; often over a linen coif, genders: [men], periods: [angevin]}
+    - {rating: allowable, info: Pointed, genders: [men], periods: [mid, late, very-late], cultures: [english], ranks: [rich]}
+    - {rating: allowable, info: Pointed, genders: [men], periods: [late, very-late], cultures: [viking, norman], ranks: [rich]}
+    - {rating: allowable, info: Straw, genders: [men], periods: [very-early, early, mid, late], ranks: [poor], restricted: true}
+    - {rating: allowable, info: Straw; over veil or wimple, genders: [women], periods: [angevin], ranks: [poor]}
+- name: Frisian cap
+  category: head
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-early, early], restricted: true}
+    - {rating: unacceptable, genders: [men], periods: [mid, late, very-late, angevin]}
+- name: Birka hat
+  category: head
+  rulings:
+    - {rating: allowable, info: With fittings, genders: [men], periods: [very-early, early], cultures: [viking], restricted: true}
+- name: Phrygian cap
+  category: head
+  rulings:
+    - {rating: unacceptable, info: Cloth, genders: [men], periods: all}
+- name: Headband
+  category: head
+  rulings:
+    - {rating: optional, info: Decorated; worn under veil or wimple, genders: [women], periods: [late, very-late, angevin], ranks: [rich]}
+    - {rating: optional, info: Decorated; worn under veil or wimple, genders: [women], periods: [angevin], ranks: [average, poor]}
+    - {rating: unacceptable, info: Tablet or inkle braid, genders: [women], periods: [angevin]}
+- name: Barbette
+  category: head
+  rulings:
+    - {rating: allowable, genders: [women], periods: [angevin], ranks: [rich], restricted: true}
+- name: Coif
+  category: head
+  rulings:
+    - {rating: encouraged, info: Plain linen, genders: [men], periods: [angevin]}
+- name: Shift
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, info: Linen; ankle length; bias edged keyhole or oval neck hole, genders: [women], periods: [mid, late, very-late, angevin]}
+    - {rating: encouraged, info: Linen; bias edged keyhole or oval neck hole, genders: [women], periods: all}
+    - {rating: optional, info: Pleated, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: Short; visible; just above the ankle, genders: [women], periods: all, ranks: [poor]}
+    - {rating: unacceptable, info: Visible; above mid-calf, genders: [women], periods: all}
+- name: Natural linen
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, genders: [women], periods: all}
+- name: Sleeves
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, info: Tight; with rucking, genders: [women], periods: [mid, late, very-late, angevin]}
+    - {rating: optional, info: Tight; with rucking, genders: [women], periods: all}
+- name: Dyed a light colour or bleached
+  category: under-shirt
+  rulings:
+    - {rating: optional, genders: [women], periods: all}
+- name: Shirt
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, info: Linen; natural or bleached; bias edged keyhole or oval neck hole, genders: [men], periods: all}
+    - {rating: optional, info: As outer garment; hem ending up to 2" above the knee, genders: [men], periods: all}
+    - {rating: optional, info: With skirt gores, genders: [men], periods: all}
+    - {rating: optional, info: Wool, genders: [men], periods: all}
+    - {rating: allowable, info: As outer garment tucked into trousers, genders: [men], periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: Short; as outer garment, genders: [men], periods: [very-early, early], cultures: [viking]}
+    - {rating: unacceptable, info: Visible below tunic, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Visible under tunic, genders: [men], periods: [angevin]}
+- name: Side split
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, genders: [men], periods: all}
+- name: Dyed a light colour
+  category: under-shirt
+  rulings:
+    - {rating: optional, genders: [men], periods: all}
+- name: Neck hole
+  category: under-shirt
+  rulings:
+    - {rating: optional, info: Square, genders: [men], periods: all}
+- name: Facing
+  category: under-shirt
+  rulings:
+    - {rating: allowable, info: Different colour; square or round, genders: all, periods: all}
+- name: Dyed a strong colour
+  category: under-shirt
+  rulings:
+    - {rating: allowable, genders: all, periods: all}
+- name: Embroidery
+  category: under-shirt
+  rulings:
+    - {rating: optional, genders: [women], periods: [mid, late, very-late, angevin], ranks: [rich]}
+    - {rating: allowable, genders: [women], periods: [very-early, early], ranks: [rich]}
+    - {rating: allowable, genders: [men], periods: all, ranks: [rich]}
+- name: Other decoration
+  category: under-shirt
+  rulings:
+    - {rating: unacceptable, genders: all, periods: all}
+- name: Front split
+  category: under-shirt
+  rulings:
+    - {rating: optional, genders: [men], periods: [late, very-late, angevin], cultures: [norman]}
+    - {rating: optional, genders: [men], periods: [very-late, angevin], cultures: [english, viking]}
+    - {rating: unacceptable, genders: [men], periods: [very-early, early, mid]}
+- name: Underdress
+  category: under-shirt
+  rulings:
+    - {rating: unacceptable, info: Pleated, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Natural
+  category: under-shirt
+  rulings:
+    - {rating: encouraged, genders: [women], periods: [very-late, angevin]}
+- name: Under-robe
+  category: under-shirt
+  rulings:
+    - {rating: allowable, info: Long, genders: [men], periods: [very-late], ranks: [rich]}
+- name: Robe
+  category: under-shirt
+  rulings:
+    - {rating: allowable, info: Long, genders: [men], periods: [angevin], ranks: [rich]}
+- name: Dress
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: Wool; ankle length; keyhole or oval neck hole, genders: [women], periods: all}
+    - {rating: encouraged, info: Wool; ankle length; keyhole or oval neck hole; loose sleeves to mid forearm, genders: [women], periods: [mid, late, very-late]}
+    - {rating: encouraged, info: Wool; ankle length; oval or keyhole style neck hole; long sleeved tight to wrist, genders: [women], periods: [angevin]}
+    - {rating: optional, info: To mid shin; must be worn with ankle length shift, genders: [women], periods: [early, mid], cultures: [english]}
+    - {rating: optional, info: To mid shin; must be worn with ankle length shift, genders: [women], periods: [mid], cultures: [viking, norman]}
+    - {rating: allowable, info: Linen, genders: [women], periods: all}
+    - {rating: allowable, info: To mid forearm and mid shin; no visible under shift, genders: [women], periods: all, ranks: [poor], restricted: true}
+    - {rating: unacceptable, info: Above mid-shin, genders: [women], periods: all}
+    - {rating: unacceptable, info: To mid shin; must be worn with ankle length shift, genders: [women], periods: [very-early]}
+- name: Sleeves
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: Tight or loose, genders: [women], periods: all}
+    - {rating: optional, info: Dress; to mid forearm, genders: [women], periods: all}
+    - {rating: optional, info: Looser fitting, genders: [women], periods: [angevin]}
+    - {rating: optional, info: Tight, genders: [women], periods: [very-late], note: '>1150AD'}
+    - {rating: allowable, info: Loose, genders: [men], periods: [angevin]}
+    - {rating: allowable, info: Rucked, genders: [women], periods: [angevin]}
+    - {rating: allowable, info: Tight, genders: [women], periods: [mid, late]}
+    - {rating: allowable, info: Tight, genders: [women], periods: [very-late], note: <1150AD}
+    - {rating: allowable, info: Tight; with no rucking, genders: [men], periods: [mid, late, very-late]}
+    - {rating: allowable, info: Tight; with rucking, genders: [men], periods: [angevin]}
+    - {rating: unacceptable, info: Different coloured, genders: all, periods: all}
+    - {rating: unacceptable, info: Loose, genders: [men], periods: all}
+- name: Tunic
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: Faced oval keyhole style neck hole, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: encouraged, info: Faced square keyhole style neck hole, genders: [men], periods: [mid]}
+    - {rating: encouraged, info: Rucked up to knee length; tight rucked sleeves, genders: [men], periods: all}
+    - {rating: encouraged, info: Rucked up to knee length; tight sleeves, genders: [men], periods: [angevin]}
+    - {rating: encouraged, info: Shorter; un-rucked to knee length; tight sleeves and no rucking, genders: [men], periods: [very-early, early], cultures: [viking]}
+    - {rating: encouraged, info: Split front, genders: [men], periods: [angevin]}
+    - {rating: encouraged, info: To just below knee, genders: [men], periods: [very-late]}
+    - {rating: encouraged, info: Wool, genders: [men], periods: all}
+    - {rating: optional, info: Faced round keyhole style neck hole, genders: [men], periods: [mid]}
+    - {rating: optional, info: Faced square keyhole style neck hole, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: optional, info: Hem ends up to 2" above the knee, genders: [men], periods: all}
+    - {rating: optional, info: Linen, genders: [men], periods: all}
+    - {rating: optional, info: Rucked; hem ends up to 2" above the knee, genders: [men], periods: all}
+    - {rating: allowable, info: Closed with authentic hook and eye, genders: [men], periods: [early, mid, late, very-late, angevin]}
+    - {rating: allowable, info: Closed with authentic hook and eye fastener, genders: [men], periods: [very-early]}
+    - {rating: allowable, info: Faced round or square keyhole style neck hole, genders: [men], periods: [very-early, early]}
+    - {rating: allowable, info: Long split, genders: [men], periods: [very-late], ranks: [rich]}
+    - {rating: allowable, info: Long split front; calf to ankle length, genders: [men], periods: [angevin], ranks: [rich]}
+    - {rating: allowable, info: Shorter; un-rucked to knee length, genders: [men], periods: [late, very-late, angevin], cultures: [norman]}
+    - {rating: allowable, info: Shorter; un-rucked to knee length, genders: [men], periods: [very-late, angevin], cultures: [english, viking]}
+    - {rating: allowable, info: Shorter; un-rucked to mid-thigh, genders: [men], periods: [very-early, early], cultures: [viking]}
+- name: Neck hole
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: Closed with ties, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: encouraged, info: Keyhole or oval; with bias edging, genders: [men], periods: all}
+    - {rating: optional, info: Closed with ties, genders: [men], periods: all}
+- name: Embroidery
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, genders: [women], periods: all, cultures: [english], ranks: [rich]}
+    - {rating: encouraged, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman], ranks: [rich]}
+    - {rating: optional, info: Simple; around the skirt, genders: [men], periods: [late]}
+    - {rating: optional, info: Simple; around the skirt but not around the hem, genders: [men], periods: [mid]}
+- name: Hangerock
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: Linen; to mid shin; must be worn with oval brooches, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: encouraged, info: Wool; to mid shin; must be worn with oval brooches, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Bead
+  category: dress-tunic
+  rulings:
+    - {rating: optional, info: Between oval brooches, genders: [women], periods: [very-early, early], cultures: [viking]}
+- name: Decorative seam
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: optional, genders: [men], periods: [very-early, early, mid, very-late, angevin]}
+    - {rating: optional, genders: [women], periods: [very-early, early, mid]}
+- name: Braid
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: optional, genders: all, periods: all}
+    - {rating: unacceptable, info: Around the hem, genders: [men], periods: [mid, angevin]}
+    - {rating: unacceptable, info: Inkle, genders: [men], periods: [angevin]}
+- name: Tablet weave
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: optional, info: 1 to 3 colours, genders: all, periods: all}
+    - {rating: optional, info: Brocaded, genders: all, periods: all, ranks: [rich]}
+- name: Embroidery
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: optional, genders: all, periods: all, cultures: [english], ranks: [rich]}
+    - {rating: optional, genders: all, periods: [mid, late, very-late, angevin], cultures: [viking, norman], ranks: [rich]}
+    - {rating: unacceptable, info: Around the hem, genders: [men], periods: [mid, angevin]}
+- name: Ribbon
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: optional, info: Silk, genders: all, periods: all, ranks: [rich]}
+- name: Hem
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, info: 'Decorated; with a facing, embroidered facing or braid', genders: [women], periods: [late, very-late]}
+    - {rating: allowable, info: Decorated; with an embroidered facing or braid, genders: [women], periods: [very-early, early, mid], ranks: [rich]}
+- name: Norman dress
+  category: dress-tunic
+  rulings:
+    - {rating: optional, info: Droopy sleeves to mid forearm, genders: [women], periods: [late, very-late], cultures: [norman], ranks: [rich]}
+    - {rating: optional, info: Droopy sleeves to mid forearm, genders: [women], periods: [very-late], cultures: [english, viking], ranks: [rich]}
+    - {rating: unacceptable, genders: [women], periods: [very-early, early, mid]}
+- name: Gore
+  category: dress-tunic
+  rulings:
+    - {rating: unacceptable, info: Different coloured, genders: all, periods: all}
+- name: Other decoration
+  category: dress-tunic
+  rulings:
+    - {rating: unacceptable, info: Including chunky wool, genders: [women], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Including inkle braid, genders: [women], periods: [angevin]}
+- name: Side split
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-early, early, mid], restricted: true}
+    - {rating: allowable, genders: [men], periods: [late]}
+    - {rating: unacceptable, genders: [men], periods: [very-late, angevin]}
+- name: Front split
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, genders: [men], periods: [late], restricted: true}
+    - {rating: unacceptable, genders: [men], periods: [very-early, early, mid]}
+- name: Shorter than 2" above knee level when unbelted
+  category: dress-tunic
+  rulings:
+    - {rating: unacceptable, genders: [men], periods: all}
+- name: Chunky wool
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: unacceptable, genders: [men], periods: [very-early, early, mid, very-late]}
+- name: Braid/facing around hem
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: unacceptable, genders: [men], periods: [very-early, early]}
+- name: Oval brooch
+  category: dress-tunic
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Facing
+  category: dress-tunic
+  group: Decorated with
+  rulings:
+    - {rating: unacceptable, info: Around the hem, genders: [men], periods: [mid, angevin]}
+- name: Cinching
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, info: At sides, genders: [women], periods: [late, very-late, angevin], cultures: [norman]}
+    - {rating: allowable, info: At sides, genders: [women], periods: [angevin], cultures: [english, viking]}
+- name: Overdress
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, info: To mid shin; must be worn with ankle length shift, genders: [women], periods: [late, very-late], ranks: [rich, average]}
+    - {rating: allowable, info: To mid shin; must be worn with ankle length shift, genders: [women], periods: [late, very-late, angevin], ranks: [poor]}
+- name: Facing
+  category: dress-tunic
+  rulings:
+    - {rating: optional, info: Around the hem, genders: [men], periods: [late, very-late]}
+- name: Decoration
+  category: dress-tunic
+  rulings:
+    - {rating: optional, info: Around the hem, genders: [men], periods: [late, very-late]}
+- name: Decorated with chunky wool
+  category: dress-tunic
+  rulings:
+    - {rating: unacceptable, genders: [men], periods: [late]}
+- name: Bliaut dress
+  category: dress-tunic
+  rulings:
+    - {rating: optional, info: Pelican style sleeve near wrist, genders: [women], periods: [very-late], ranks: [rich]}
+- name: Lacing
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, info: At sides, genders: [women], periods: [very-late, angevin], cultures: [norman]}
+    - {rating: allowable, info: At sides, genders: [women], periods: [angevin], cultures: [english, viking]}
+- name: Front and back split
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-late]}
+- name: Bliaut tunic
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-late], ranks: [rich]}
+- name: Dalmatic tunic
+  category: dress-tunic
+  rulings:
+    - {rating: allowable, info: Over long robe, genders: [men], periods: [very-late, angevin], ranks: [rich]}
+- name: Magyar sleeves
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, genders: [women], periods: [angevin]}
+    - {rating: optional, genders: [men], periods: [angevin]}
+- name: Skirt
+  category: dress-tunic
+  rulings:
+    - {rating: encouraged, info: 'Full; to dresses, with some tailoring to body', genders: [women], periods: [angevin]}
+- name: No belt or girdle
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, genders: [women], periods: all}
+- name: Belt
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, info: Leather; buckled; hidden by tunic, genders: [men], periods: all}
+    - {rating: optional, info: Leather; long; with buckle; dangling end to mid shin, genders: [women], periods: [angevin]}
+    - {rating: optional, info: Leather; split end, genders: all, periods: all}
+    - {rating: optional, info: Leather; visible, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: optional, info: Leather; visible; buckled, genders: [men], periods: [very-early, early, mid], cultures: [viking]}
+    - {rating: optional, info: Split end, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: optional, info: Textile; braided, genders: [women], periods: all}
+    - {rating: allowable, info: Leather; split end, genders: [men], periods: [very-early, early, mid]}
+    - {rating: allowable, info: Leather; tie; hidden, genders: [women], periods: [very-early, early, mid, late, very-late]}
+    - {rating: allowable, info: Leather; visible, genders: [men], periods: [mid], cultures: [english]}
+    - {rating: allowable, info: Leather; visible; buckled, genders: [men], periods: [very-early, early], cultures: [english]}
+    - {rating: allowable, info: Long hanging; possibly with plates, genders: [men], periods: [angevin], ranks: [rich]}
+    - {rating: allowable, info: With metal plates, genders: [men], periods: [very-early, early, mid], cultures: [viking]}
+    - {rating: unacceptable, info: Inkle braid, genders: [men], periods: [angevin]}
+    - {rating: unacceptable, info: Knotted around the buckle, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Leather; with buckles, genders: [women], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Long hanging end, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: With metal plates, genders: [men], periods: [late, very-late]}
+    - {rating: unacceptable, info: Wool; chunky, genders: [men], periods: [very-early, early, mid, late, very-late]}
+- name: Sash
+  category: belt-bags
+  rulings:
+    - {rating: optional, info: Cloth; same material as dress or mantle, genders: [women], periods: [very-late, angevin]}
+    - {rating: optional, info: 'Cloth; same material as garment worn with: dress or mantle', genders: [women], periods: [very-early, early, mid, late], cultures: [english]}
+    - {rating: optional, info: 'Cloth; same material as garment worn with: dress or mantle', genders: [women], periods: [mid, late], cultures: [viking, norman]}
+    - {rating: optional, info: Cloth; same material as the dress, genders: [women], periods: all}
+- name: Satchel
+  category: belt-bags
+  rulings:
+    - {rating: optional, info: Leather or cloth, genders: all, periods: all}
+- name: Sack
+  category: belt-bags
+  rulings:
+    - {rating: optional, info: Leather or cloth, genders: all, periods: all}
+- name: Pouch
+  category: belt-bags
+  rulings:
+    - {rating: optional, info: Drawstring, genders: all, periods: all}
+    - {rating: optional, info: Drawstring; small, genders: all, periods: all}
+    - {rating: allowable, info: Drawstring; small, genders: [women], periods: all}
+    - {rating: allowable, info: Drawstring; worn on belt, genders: [men], periods: all}
+    - {rating: allowable, info: Tagged; small, genders: [women], periods: all}
+    - {rating: allowable, info: Tagged; worn on belt, genders: [men], periods: all}
+    - {rating: unacceptable, info: Box, genders: all, periods: all}
+- name: Tie
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, info: Cloth; hidden by tunic, genders: [men], periods: all}
+    - {rating: optional, info: Cloth; visible, genders: [men], periods: all, cultures: [viking]}
+    - {rating: optional, info: Cloth; visible, genders: [men], periods: [late, very-late, angevin], cultures: [english, norman]}
+    - {rating: allowable, info: Cloth; visible, genders: [men], periods: [very-early, early, mid], cultures: [english]}
+- name: Knife
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, info: Small; in sheath, genders: [men], periods: all}
+    - {rating: optional, info: Small; in sheath, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: Small; in sheath, genders: [women], periods: all, cultures: [english]}
+    - {rating: allowable, info: Small; in sheath, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman]}
+- name: Girdle
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, info: Textile; short; braided or woven, genders: [women], periods: [angevin]}
+    - {rating: optional, info: Textile; long; braided or woven; dangling end to mid shin, genders: [women], periods: [angevin]}
+    - {rating: allowable, info: Textile; braided or woven; no dangling ends, genders: [women], periods: [mid, late, very-late]}
+    - {rating: allowable, info: Textile; woven, genders: [women], periods: [very-early, early]}
+    - {rating: unacceptable, info: Inkle braid, genders: [women], periods: [angevin]}
+    - {rating: unacceptable, info: Wool; chunky, genders: [women], periods: [very-early, early, mid, late, very-late]}
+- name: Snips
+  category: belt-bags
+  rulings:
+    - {rating: allowable, info: Forged; in sheath, genders: [women], periods: all}
+    - {rating: unacceptable, info: Modern, genders: [women], periods: all}
+- name: Scissors
+  category: belt-bags
+  rulings:
+    - {rating: unacceptable, info: Modern, genders: [women], periods: all}
+- name: Birka pouch
+  category: belt-bags
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-early, early], cultures: [viking], restricted: true}
+- name: Sheath
+  category: belt-bags
+  rulings:
+    - {rating: encouraged, genders: [men], periods: all}
+    - {rating: allowable, genders: [women], periods: all, cultures: [english, norman]}
+    - {rating: allowable, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking]}
+- name: Cloak
+  category: cloak
+  rulings:
+    - {rating: encouraged, info: Clasped at the chest with disc brooch, genders: [women], periods: [very-early, early, angevin]}
+    - {rating: encouraged, info: Hanging length from knee to mid shin, genders: [women], periods: all}
+    - {rating: encouraged, info: Hanging length from waist to knee, genders: [men], periods: all}
+    - {rating: encouraged, info: 'Pinned with ringed pin, penannular', genders: [women], periods: [very-early], cultures: [viking]}
+    - {rating: encouraged, info: 'Pinned with ringed pin, penannular or trefoil', genders: [women], periods: [early], cultures: [viking]}
+    - {rating: encouraged, info: Rectangular; fastened with ties, genders: [women], periods: all}
+    - {rating: encouraged, info: Rectangular; pinned at shoulder with disc brooch, genders: [men], periods: all, cultures: [english]}
+    - {rating: encouraged, info: Rectangular; pinned at shoulder with disc brooch, genders: [men], periods: [late, very-late, angevin], cultures: [viking, norman]}
+    - {rating: encouraged, info: 'Rectangular; pinned at shoulder with disc brooch, ringed pin or penannular', genders: [men], periods: all}
+    - {rating: optional, info: Circular; closed at throat, genders: [men], periods: [very-late, angevin]}
+    - {rating: optional, info: Clasped at the chest with disc brooch, genders: [women], periods: [mid, late, very-late]}
+    - {rating: optional, info: Edged with different coloured facing, genders: all, periods: all}
+    - {rating: optional, info: Pinned with metal or bone pin, genders: [men], periods: [mid, late, very-late, angevin]}
+    - {rating: optional, info: Pinned with metal or bone pin or metal penannular, genders: [men], periods: [very-early, early], cultures: [viking]}
+    - {rating: optional, info: 'Pinned with ringed pin, penannular', genders: [women], periods: all}
+    - {rating: optional, info: Pinned with trefoil, genders: [women], periods: [very-early], cultures: [viking], note: '>850AD'}
+    - {rating: optional, info: With tassels, genders: [men], periods: [very-early, early, mid]}
+    - {rating: allowable, info: Circular, genders: [men], periods: [late]}
+    - {rating: allowable, info: Hooded, genders: [women], periods: [very-early, early]}
+    - {rating: allowable, info: Pinned at chest, genders: [men], periods: [very-early, mid, late, very-late, angevin]}
+    - {rating: allowable, info: Pinned at front, genders: [men], periods: [early]}
+    - {rating: allowable, info: Pinned with penannular, genders: [men], periods: all}
+    - {rating: allowable, info: Pinned with pin or penannular, genders: [women], periods: all}
+    - {rating: allowable, info: With tassels, genders: [men], periods: [late]}
+    - {rating: unacceptable, info: Leather or fur, genders: [men], periods: all}
+    - {rating: unacceptable, info: Pinned at hip, genders: [women], periods: [very-early, early]}
+    - {rating: unacceptable, info: Pinned at hip, genders: [men], periods: [mid, late, very-late, angevin]}
+- name: Clasped at the chest
+  category: cloak
+  rulings:
+    - {rating: optional, info: With disc brooch, genders: [women], periods: all}
+- name: Backtrain
+  category: cloak
+  rulings:
+    - {rating: optional, info: Suspended from oval brooches, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Mantle
+  category: cloak
+  rulings:
+    - {rating: encouraged, genders: [women], periods: [mid, very-late]}
+    - {rating: encouraged, info: Worn with a matching cloth sash, genders: [women], periods: [late]}
+    - {rating: optional, genders: [women], periods: [early], cultures: [english]}
+    - {rating: allowable, genders: [women], periods: [very-early, angevin], cultures: [english]}
+    - {rating: allowable, genders: [women], periods: [angevin], cultures: [viking, norman]}
+    - {rating: allowable, info: Hooded, genders: [men], periods: all, ranks: [poor], restricted: true}
+    - {rating: unacceptable, genders: [men], periods: [very-early, early, mid, late, angevin]}
+- name: Jacket
+  category: cloak
+  rulings:
+    - {rating: optional, info: Wrap around, genders: [men], periods: [very-early, early], cultures: [viking], restricted: true}
+    - {rating: allowable, info: Long; buttoned, genders: [men], periods: [very-early, early], cultures: [viking], restricted: true}
+    - {rating: allowable, info: Long; with brooch, genders: [women], periods: [very-early, early], cultures: [viking]}
+- name: Lining
+  category: cloak
+  rulings:
+    - {rating: optional, info: Different coloured, genders: [men], periods: [angevin]}
+    - {rating: allowable, info: Different coloured, genders: [men], periods: [very-early, early, mid, late, very-late], ranks: [rich], restricted: true}
+    - {rating: allowable, info: Fur, genders: [men], periods: [angevin]}
+    - {rating: allowable, info: Fur or piled wool, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Different coloured, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: Different coloured, genders: [women], periods: all}
+- name: Ribbon
+  category: cloak
+  rulings:
+    - {rating: optional, info: Cloak, genders: [men], periods: [mid, late, very-late, angevin], ranks: [rich]}
+    - {rating: allowable, info: Cloak, genders: [men], periods: [very-early, early], cultures: [viking], ranks: [rich]}
+- name: Viking jacket
+  category: cloak
+  rulings:
+    - {rating: unacceptable, genders: [men], periods: [mid, late, very-late, angevin]}
+- name: Cope cloak
+  category: cloak
+  rulings:
+    - {rating: optional, info: Semi-circular; with a tie fastening across chest, genders: [women], periods: [angevin], ranks: [rich]}
+- name: Brooch
+  category: fasteners
+  rulings:
+    - {rating: optional, info: Small; at throat, genders: [women], periods: [very-early, early], cultures: [viking]}
+    - {rating: allowable, info: At throat, genders: [men], periods: [very-late], ranks: [rich]}
+    - {rating: allowable, info: Decorative, genders: [women], periods: all, ranks: [rich]}
+    - {rating: unacceptable, info: At throat, genders: [men], periods: all}
+    - {rating: unacceptable, info: At throat, genders: [women], periods: [very-early, early, mid, late], cultures: [english]}
+    - {rating: unacceptable, info: At throat, genders: [women], periods: [mid, late], cultures: [viking, norman]}
+- name: Trefoil brooch
+  category: fasteners
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Equal armed brooch
+  category: fasteners
+  rulings:
+    - {rating: unacceptable, genders: [women], periods: [mid, late, very-late, angevin]}
+- name: Annular brooch
+  category: fasteners
+  rulings:
+    - {rating: optional, info: At throat, genders: [women], periods: [angevin]}
+    - {rating: allowable, info: At throat, genders: [women], periods: [very-late]}
+- name: Wrist clasp
+  category: fasteners
+  rulings:
+    - {rating: allowable, genders: [men], periods: [very-late], ranks: [rich]}
+- name: Disc brooch
+  category: fasteners
+  rulings:
+    - {rating: encouraged, genders: [men], periods: all}
+    - {rating: optional, genders: [women], periods: [mid, late, very-late]}
+- name: Ringed pin
+  category: fasteners
+  rulings:
+    - {rating: encouraged, genders: [men], periods: all}
+    - {rating: optional, genders: [women], periods: all, cultures: [english, norman]}
+    - {rating: optional, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking]}
+- name: Pin
+  category: fasteners
+  rulings:
+    - {rating: optional, genders: [men], periods: all, cultures: [viking]}
+    - {rating: optional, genders: [men], periods: [mid, late, very-late, angevin], cultures: [english, norman]}
+    - {rating: allowable, genders: [women], periods: all}
+- name: Hook and eye
+  category: fasteners
+  rulings:
+    - {rating: allowable, genders: [men], periods: all}
+- name: Buckle
+  category: fasteners
+  rulings:
+    - {rating: optional, genders: [women], periods: [angevin]}
+- name: Bare legs
+  category: legs
+  rulings:
+    - {rating: encouraged, genders: all, periods: all}
+- name: Trousers
+  category: legs
+  rulings:
+    - {rating: encouraged, info: With integral feet, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: encouraged, info: Wool; tight to legs, genders: [men], periods: all}
+    - {rating: encouraged, info: Wool; tight to legs; with leg bindings, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: optional, info: If hidden, genders: [women], periods: all}
+    - {rating: optional, info: Loose legged or baggy to knee, genders: [men], periods: [very-early, early], cultures: [viking]}
+    - {rating: optional, info: With integral feet, genders: [men], periods: all}
+    - {rating: optional, info: Wool; tight to legs; no leg bindings, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: allowable, info: If hidden, genders: [women], periods: all}
+    - {rating: allowable, info: Linen, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: allowable, info: Wool; tight to legs; no leg bindings, genders: [men], periods: [angevin]}
+    - {rating: unacceptable, info: Baggy; tied at the ankle, genders: [men], periods: [very-early, early]}
+    - {rating: unacceptable, info: Loose legged, genders: [men], periods: all, cultures: [english]}
+    - {rating: unacceptable, info: Loose legged, genders: [men], periods: [mid, late, very-late, angevin], cultures: [viking, norman]}
+- name: Hose
+  category: legs
+  rulings:
+    - {rating: encouraged, info: With integral feet, genders: [men], periods: all}
+    - {rating: encouraged, info: Wool; tight to legs, genders: [men], periods: all}
+    - {rating: encouraged, info: Wool; tight to legs; with leg bindings, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: encouraged, info: Wool; tight to legs; without leg bindings, genders: [men], periods: [angevin]}
+    - {rating: optional, info: If hidden, genders: [women], periods: all}
+    - {rating: optional, info: With integral feet, genders: [men], periods: all}
+    - {rating: optional, info: Wool; tight to legs; no leg bindings, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: allowable, info: If hidden, genders: [women], periods: all}
+    - {rating: allowable, info: Leather; tight; worn with spurs, genders: [men], periods: all, ranks: [rich]}
+    - {rating: allowable, info: Linen, genders: [men], periods: all}
+- name: Leg bindings
+  category: legs
+  rulings:
+    - {rating: optional, genders: [women], periods: all}
+    - {rating: optional, info: Worn spirally around the lower leg, genders: [men], periods: all}
+    - {rating: allowable, genders: [women], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, genders: [men], periods: [angevin]}
+- name: Tie
+  category: legs
+  rulings:
+    - {rating: allowable, info: Elaborate; below knee, genders: [men], periods: [very-early, early, mid, late, very-late], ranks: [rich]}
+- name: Garter
+  category: legs
+  rulings:
+    - {rating: allowable, info: Leather; below knee, genders: [men], periods: [very-early, early, mid], ranks: [rich]}
+- name: Braies
+  category: legs
+  rulings:
+    - {rating: optional, info: On their own, genders: [men], periods: [very-late, angevin]}
+    - {rating: allowable, info: Non-visible; worn on their own, genders: [men], periods: [early, mid, late]}
+    - {rating: allowable, info: Worn on their own, genders: [men], periods: [very-early]}
+- name: Cross gartering
+  category: legs
+  rulings:
+    - {rating: allowable, genders: [men], periods: [late, very-late], cultures: [norman]}
+    - {rating: unacceptable, genders: [men], periods: [very-early, early, mid]}
+- name: Viking trousers
+  category: legs
+  rulings:
+    - {rating: unacceptable, info: Baggy, genders: [men], periods: [mid, late, very-late, angevin]}
+- name: Spur
+  category: legs
+  rulings:
+    - {rating: allowable, genders: [men], periods: all, ranks: [rich]}
+- name: Shoes
+  category: shoes
+  rulings:
+    - {rating: encouraged, info: Low; to bottom of ankle bone, genders: all, periods: all}
+    - {rating: allowable, info: Slipper, genders: [men], periods: [angevin], ranks: [rich]}
+    - {rating: unacceptable, info: 10th C. or earlier pattern, genders: [men], periods: [angevin]}
+    - {rating: unacceptable, info: 12th C. or later pattern, genders: all, periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: 8th C. or earlier pattern, genders: [men], periods: [very-early, early, mid, late, very-late]}
+    - {rating: unacceptable, info: 8th C. or earlier pattern, genders: [women], periods: all}
+- name: Boots
+  category: shoes
+  rulings:
+    - {rating: encouraged, info: Ankle; to bottom of ankle bone, genders: all, periods: all}
+    - {rating: optional, info: Ankle; up to top of ankle bone, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: optional, info: Mid-calf; pull on or spiral laced, genders: [men], periods: [angevin]}
+    - {rating: allowable, info: Ankle; up to top of ankle bone, genders: [women], periods: all, cultures: [viking]}
+    - {rating: allowable, info: Ankle; up to top of ankle bone, genders: [women], periods: [mid, late, very-late, angevin], cultures: [english, norman]}
+    - {rating: allowable, info: Ankle; up to top of ankle bone, genders: [men], periods: [mid]}
+    - {rating: allowable, info: Taller, genders: [women], periods: [angevin]}
+    - {rating: unacceptable, info: Other style, genders: [men], periods: [late, very-late, angevin]}
+    - {rating: unacceptable, info: Tall; higher than top of ankle bone, genders: [men], periods: [very-early, early, mid]}
+    - {rating: unacceptable, info: Tall; higher than top of ankle bone, genders: [women], periods: all}
+- name: Bare feet
+  category: shoes
+  rulings:
+    - {rating: encouraged, genders: all, periods: all}
+- name: Socks
+  category: shoes
+  rulings:
+    - {rating: optional, info: Nålebound, genders: all, periods: all}
+    - {rating: allowable, info: Nålebound, genders: all, periods: all, cultures: [english]}
+    - {rating: allowable, info: Nålebound, genders: all, periods: [mid, late, very-late, angevin], cultures: [viking, norman]}
+- name: Foot wraps
+  category: shoes
+  rulings:
+    - {rating: allowable, genders: all, periods: all}
+- name: Sock bag
+  category: shoes
+  rulings:
+    - {rating: allowable, genders: all, periods: all}
+- name: Hose
+  category: shoes
+  rulings:
+    - {rating: allowable, info: Footed, genders: [women], periods: [very-early, early, mid, late]}
+    - {rating: allowable, info: Half, genders: [women], periods: [very-early, early, mid, late]}
+- name: Carolingian tall boots
+  category: shoes
+  rulings:
+    - {rating: allowable, info: 3 toggled, genders: [men], periods: [very-early, early], cultures: [viking]}
+- name: Norman tall boots
+  category: shoes
+  rulings:
+    - {rating: allowable, info: Laced, genders: [men], periods: [late, very-late], cultures: [norman]}

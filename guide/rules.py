@@ -1,0 +1,339 @@
+"""Loads, validates and normalises the kit rulings in ``data/<section>.yaml``.
+
+A section file is a list of items, one per thing (a single "Belt"). Each item has a ``name``
+(plus optional ``group``), a ``category`` and one or more ``rulings``. A ruling gives a rating
+together with the scope (genders, periods, cultures, ranks) in which it holds and, optionally,
+an ``info`` naming the variant it is about ("Leather; buckled"), so the same item can be Optional
+for Vikings and Allowable for the English, and one variant can differ from another.
+
+Every scope is expanded to an explicit tuple of keys, so consumers match by set intersection
+with no special cases. An omitted ``cultures`` or ``ranks`` means "no restriction", and ``all``
+in ``periods`` or ``genders`` stands for every value. A section whose ``facets`` omit ``gender``
+or ``period`` has no such key and applies to all values.
+"""
+
+import json
+import re
+import tomllib
+from dataclasses import dataclass
+from pathlib import Path
+
+import yaml
+
+ITEM_KEYS = ("name", "category", "group", "rulings")
+RULING_KEYS = ("rating", "info", "genders", "periods", "cultures", "ranks", "restricted", "note")
+RESTRICTED_SPELLINGS = {"r", "restricted", "yes", "y", "true"}
+
+# Derived from the `restricted` key rather than stored, so it has no taxonomy entry.
+RESTRICTION_LABELS = {"unrestricted": "Unrestricted", "restricted": "Restricted [R]"}
+
+
+class RulesError(ValueError):
+    """Carries every problem found in the data files so an editor can fix them in one pass."""
+
+    def __init__(self, problems):
+        super().__init__("\n".join(problems))
+        self.problems = list(problems)
+
+
+@dataclass(frozen=True)
+class Ruling:
+    """A rating, the variant it is about, and the scope (gender, period, culture, rank) it holds in."""
+
+    rating: str
+    info: str
+    genders: tuple[str, ...]
+    periods: tuple[str, ...]
+    cultures: tuple[str, ...]
+    ranks: tuple[str, ...]
+    restricted: bool
+    note: str
+
+
+@dataclass(frozen=True)
+class Item:
+    section: str
+    category: str
+    name: str
+    group: str
+    rulings: tuple[Ruling, ...]
+
+
+def slugify(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def load_taxonomy(path):
+    with open(path, "rb") as handle:
+        return tomllib.load(handle)
+
+
+def _aliases(entries):
+    """Maps each spelling an editor may type (key, label or code) onto its key."""
+    aliases = {}
+    for key, entry in entries.items():
+        spellings = [key]
+        if isinstance(entry, str):
+            spellings.append(entry)
+        else:
+            spellings += [entry["label"], entry.get("code", "")]
+        aliases.update({slugify(s): key for s in spellings if s})
+    return aliases
+
+
+class _ItemParser:
+    """Resolves value spellings against the taxonomy, collecting errors rather than raising."""
+
+    def __init__(self, taxonomy, section):
+        self.taxonomy = taxonomy
+        self.section = section
+        self.facets = taxonomy["sections"][section]["facets"]
+        self.errors = []
+        self.vocab = {
+            name: _aliases(taxonomy[name]) for name in ("genders", "periods", "cultures", "ranks", "ratings")
+        }
+        self.categories = _aliases(taxonomy["sections"][section]["categories"])
+        self.seen = {}
+
+    def _error(self, where, message):
+        self.errors.append(f"{self.section}.yaml: {where}: {message}")
+
+    def _unknown(self, where, column, value, valid):
+        self._error(where, f"{column} {value!r} is not recognised; use one of: {', '.join(valid)}")
+
+    def text(self, where, column, value, *, required=False):
+        if value is None:
+            if required:
+                self._error(where, f"{column} is missing")
+            return ""
+        if not isinstance(value, str):
+            self._error(where, f"{column} must be text; put it in quotes")
+            return ""
+        value = value.strip()
+        if required and not value:
+            self._error(where, f"{column} is empty")
+        return value
+
+    def single(self, where, column, value, aliases):
+        if not isinstance(value, str):
+            self._error(where, f"{column} is missing or not text")
+            return None
+        key = aliases.get(slugify(value))
+        if key is None:
+            self._unknown(where, column, value, sorted(set(aliases.values())))
+        return key
+
+    def many(self, where, column, value, aliases, everything, *, required):
+        """Returns the keys named in ``value`` in taxonomy order; ``all`` selects every key."""
+        if value in (None, "", []):
+            if required:
+                self._error(where, f"{column} is missing; use 'all' for every value")
+            return tuple(everything)
+        found = set()
+        for piece in [value] if isinstance(value, str) else value:
+            if not isinstance(piece, str):
+                self._error(where, f"{column} entries must be text; put {piece!r} in quotes")
+                continue
+            # a whole piece is tried first so labels containing spaces ("very early") resolve
+            for word in [piece] if slugify(piece) in aliases | {"all": ""} else piece.replace(",", " ").split():
+                slug = slugify(word)
+                if slug == "all":
+                    found.update(everything)
+                elif slug in aliases:
+                    found.add(aliases[slug])
+                else:
+                    self._unknown(where, column, word, [*everything, "all"])
+        return tuple(key for key in everything if key in found)
+
+    def _scope(self, where, ruling, facet, key, vocab, everything):
+        if facet in self.facets:
+            return self.many(where, key, ruling.get(key), self.vocab[vocab], everything, required=True)
+        if key in ruling:
+            self._error(where, f"{key} is not used in the {self.section} section; remove it")
+        return tuple(everything)
+
+    def ruling(self, where, entry):
+        taxonomy = self.taxonomy
+        if not isinstance(entry, dict):
+            self._error(where, "must be a mapping such as {rating: optional, periods: all}")
+            return None
+        for key in entry:
+            if key not in RULING_KEYS:
+                self._error(where, f"unknown key {key!r}; allowed: {', '.join(RULING_KEYS)}")
+        restricted = entry.get("restricted", False)
+        if not isinstance(restricted, bool):
+            restricted = str(restricted).lower() in RESTRICTED_SPELLINGS
+            if not restricted:
+                self._error(where, f"restricted {entry['restricted']!r} must be true or false")
+        return Ruling(
+            rating=self.single(where, "rating", entry.get("rating"), self.vocab["ratings"]),
+            info=self.text(where, "info", entry.get("info")),
+            genders=self._scope(where, entry, "gender", "genders", "genders", taxonomy["genders"]),
+            periods=self._scope(where, entry, "period", "periods", "periods", taxonomy["periods"]),
+            cultures=self.many(where, "cultures", entry.get("cultures"), self.vocab["cultures"], taxonomy["cultures"], required=False),
+            ranks=self.many(where, "ranks", entry.get("ranks"), self.vocab["ranks"], taxonomy["ranks"], required=False),
+            restricted=restricted,
+            note=self.text(where, "note", entry.get("note")),
+        )
+
+    def item(self, number, entry):
+        where = f"item {number}"
+        if not isinstance(entry, dict):
+            self._error(where, "must be a mapping with name, category and rulings")
+            return None
+        name = self.text(where, "name", entry.get("name"), required=True)
+        where = f"item {number} ({name!r})"
+        for key in entry:
+            if key not in ITEM_KEYS:
+                self._error(where, f"unknown key {key!r}; allowed: {', '.join(ITEM_KEYS)}")
+        category = self.single(where, "category", entry.get("category"), self.categories)
+        group = self.text(where, "group", entry.get("group"))
+        rulings = entry.get("rulings")
+        if not isinstance(rulings, list) or not rulings:
+            self._error(where, "rulings must be a non-empty list")
+            rulings = []
+        parsed = tuple(
+            ruling
+            for index, raw in enumerate(rulings, start=1)
+            if (ruling := self.ruling(f"{where}, ruling {index}", raw)) is not None
+        )
+        identity = (category, name.lower(), group.lower())
+        if identity in self.seen:
+            self._error(where, f"duplicates item {self.seen[identity]}; merge their rulings")
+        self.seen.setdefault(identity, number)
+        return Item(self.section, category, name, group, parsed)
+
+
+def parse_items(text, taxonomy, section):
+    """Parses one section's YAML text into items ordered by category (file order within)."""
+    try:
+        entries = yaml.safe_load(text)
+    except yaml.YAMLError as exc:
+        mark = getattr(exc, "problem_mark", None)
+        place = f" at line {mark.line + 1}, column {mark.column + 1}" if mark else ""
+        problem = getattr(exc, "problem", None) or str(exc)
+        raise RulesError([f"{section}.yaml: YAML syntax error{place}: {problem}"]) from exc
+    if entries is None:
+        entries = []
+    if not isinstance(entries, list):
+        raise RulesError([f"{section}.yaml: the file must be a list of items, each starting with '- name:'"])
+    parser = _ItemParser(taxonomy, section)
+    items = [item for number, entry in enumerate(entries, start=1) if (item := parser.item(number, entry))]
+    if parser.errors:
+        raise RulesError(parser.errors)
+    categories = list(taxonomy["sections"][section]["categories"])
+    return sorted(items, key=lambda item: categories.index(item.category))
+
+
+def load_section(path, taxonomy, section):
+    path = Path(path)
+    try:
+        text = path.read_bytes().decode("utf-8-sig")
+    except UnicodeDecodeError as exc:
+        raise RulesError(
+            [f"{path.name} is not UTF-8 (bad byte at position {exc.start}); re-save it as UTF-8"]
+        ) from exc
+    except FileNotFoundError as exc:
+        raise RulesError([f"{path.name} not found in {path.parent}"]) from exc
+    return parse_items(text, taxonomy, section)
+
+
+def load_items(data_dir, taxonomy):
+    """Loads ``<section>.yaml`` for every section, reporting the problems of all files together."""
+    items, problems = [], []
+    for section in taxonomy["sections"]:
+        try:
+            items += load_section(Path(data_dir) / f"{section}.yaml", taxonomy, section)
+        except RulesError as exc:
+            problems += exc.problems
+    if problems:
+        raise RulesError(problems)
+    return items
+
+
+def _options(entries, *, hint=None):
+    options = []
+    for key, entry in entries.items():
+        label = entry if isinstance(entry, str) else entry["label"]
+        option = {"value": key, "label": label}
+        if hint and not isinstance(entry, str):
+            option["hint"] = hint(entry)
+        options.append(option)
+    return options
+
+
+def build_facets(taxonomy, section):
+    """Describes one section's filters; the client renders them without domain knowledge."""
+    definitions = {
+        "period": (
+            "Period",
+            _options(taxonomy["periods"], hint=lambda p: f"{p['start']}–{p['end']}"),
+        ),
+        "gender": ("Gender", _options(taxonomy["genders"])),
+        "category": ("Category", _options(taxonomy["sections"][section]["categories"])),
+        "rating": ("Allowability", _options(taxonomy["ratings"], hint=lambda r: r["hint"])),
+        "culture": ("Culture", _options(taxonomy["cultures"])),
+        "rank": ("Social status", _options(taxonomy["ranks"], hint=lambda r: r["hint"])),
+        "restriction": (
+            "Restriction",
+            [{"value": k, "label": v} for k, v in RESTRICTION_LABELS.items()],
+        ),
+    }
+    return [
+        {"key": key, "label": definitions[key][0], "options": definitions[key][1]}
+        for key in taxonomy["sections"][section]["facets"]
+    ]
+
+
+def _ruling_json(ruling, keys):
+    values = {
+        "period": list(ruling.periods),
+        "gender": list(ruling.genders),
+        "rating": [ruling.rating],
+        "culture": list(ruling.cultures),
+        "rank": list(ruling.ranks),
+        "restriction": ["restricted" if ruling.restricted else "unrestricted"],
+    }
+    out = {"f": {key: values[key] for key in keys if key in values}}
+    for key, value in (("info", ruling.info), ("note", ruling.note)):
+        if value:
+            out[key] = value
+    return out
+
+
+def to_payload(items, taxonomy):
+    """Builds the JSON document consumed by the explorer: one tab per section.
+
+    Items stay whole, each with its rulings, so the client can show every ruling of an item
+    together. Items are ordered by category, so the client can group consecutive items.
+    """
+    default_hints = {key: rating["hint"] for key, rating in taxonomy["ratings"].items()}
+    tabs = []
+    for key, section in taxonomy["sections"].items():
+        facets = build_facets(taxonomy, key)
+        keys = [facet["key"] for facet in facets]
+        tabs.append(
+            {
+                "key": key,
+                "label": section["label"],
+                "note": section.get("note", ""),
+                "hints": {**default_hints, **section.get("rating_hints", {})},
+                "facets": facets,
+                "items": [
+                    {
+                        "name": item.name,
+                        "category": item.category,
+                        **({"group": item.group} if item.group else {}),
+                        "rulings": [_ruling_json(ruling, keys) for ruling in item.rulings],
+                    }
+                    for item in items
+                    if item.section == key
+                ],
+            }
+        )
+    return {"tabs": tabs}
+
+
+def payload_json(payload):
+    """Serialises for inlining in a ``<script>`` element, where ``</`` would end the block."""
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

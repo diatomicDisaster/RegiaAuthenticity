@@ -1,0 +1,571 @@
+﻿period,category,rating,cultures,ranks,restricted,group,note,text
+very-early,helm,optional,E,,,,,Coppergate helms
+very-early,helm,optional,V,,,,,Spectacle helms
+very-early,helm,optional,,,,,,Domed helm – riveted
+very-early,helm,optional,,,,,,Helms with aventails
+very-early,helm,optional,,,,,,Helms without nasals
+very-early,helm,allowable,,,,,,Vendel / Valsgarde helm
+very-early,helm,allowable,,,,,,Boar crested helms
+very-early,helm,allowable,,,,,,Conical helm – riveted panels
+very-early,helm,allowable,,,,,,Hardened leather caps
+very-early,helm,unacceptable,,,,,,Great Polish helm
+very-early,helm,unacceptable,,,,,,Conical helm – ‘single piece’
+very-early,armour,optional,,RICH,,,,Mail shirt length from just below the waist to knee
+very-early,armour,optional,,,,,,Unsplit or side split
+very-early,armour,optional,,,,,,6 - 8mm alternating riveted & welded
+very-early,armour,optional,,,,,,6 - 8mm riveted
+very-early,armour,allowable,,,,,,Vandyked mail shirt
+very-early,armour,allowable,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+very-early,armour,allowable,,,,,,Leather jack or leather padded gambeson worn as armour
+very-early,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+very-early,armour,allowable,,,,,,Butted / riveted links up to 10mm
+very-early,armour,allowable,,,,,,Simple leather gloves
+very-early,armour,unacceptable,,,,,,Mail shirt with integral coif
+very-early,armour,unacceptable,,,,,,Separate coif
+very-early,armour,unacceptable,,,,,,Front split mail shirt
+very-early,armour,unacceptable,,,,,,Splinted arms or legs
+very-early,armour,unacceptable,,,,,,Lamellar / Scale
+very-early,armour,unacceptable,,,,,,Cuir Bouilli / Plate
+very-early,armour,unacceptable,,,,,,Mail covered gloves
+very-early,shield,encouraged,,,,,,"Large round shields that extend past the elbow by 2"" or more"
+very-early,shield,encouraged,V,,,,,Flat round shields
+very-early,shield,encouraged,E,,,,,Lenticular shields
+very-early,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+very-early,shield,encouraged,,,,,,Painted in a single colour
+very-early,shield,optional,,,,,,Smaller shields that don’t cover the elbow
+very-early,shield,optional,E,,,,,Flat round shields
+very-early,shield,optional,,,,,,Nailed on leather or rawhide edge
+very-early,shield,optional,E V,,,,,Painted in a cross or radiating curved lines
+very-early,shield,optional,,,,,,Painted in up to 3 colours
+very-early,shield,allowable,V,RICH,,,,Painted in Oseberg
+very-early,shield,allowable,E,RICH,,,,Painted in Trewhiddle art style
+very-early,shield,allowable,,,,,,Painted in other simple geometric design
+very-early,shield,allowable,,,R,,,Painted in 4 or more colours
+very-early,shield,unacceptable,,,,,,Kite shields
+very-early,shield,unacceptable,,,,,,Unbossed shield
+very-early,shield,unacceptable,,,,,,Rectangular or oval shields
+very-early,shield,unacceptable,,,,,,Painted in Celtic knotwork
+very-early,shield,unacceptable,,,,,,Painted in other art style or design
+very-early,spear,encouraged,,,,,,1-handed spears
+very-early,spear,encouraged,,,,,,Leaf shaped heads
+very-early,spear,optional,,,,,after 1/1/2017,"2-handed winged spears with blade of 8"" – 16"""
+very-early,spear,optional,,,,,,Angular shaped heads
+very-early,spear,allowable,,,,,after 1/1/2017,"2-handed spears with blade of 8"" – 16"""
+very-early,spear,unacceptable,,,,,,Angon
+very-early,knife,encouraged,,,,,,"Seaxes with blades from 7"" to 10"""
+very-early,knife,encouraged,,,,,,Wood Handles
+very-early,knife,encouraged,,,,,,Decorated knife sheath horizontally hung
+very-early,knife,optional,,,,,,"Seaxes with blades up to 13"""
+very-early,knife,optional,,,,,,Bone handles
+very-early,knife,allowable,,,,,,Worked antler handles
+very-early,knife,allowable,,,,,,Undecorated knife sheath
+very-early,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+very-early,knife,unacceptable,,,,,,Double edged knives
+very-early,knife,unacceptable,,,,,,Un-sheathed knives
+very-early,knife,unacceptable,,,,,,Unworked antler handles
+very-early,knife,unacceptable,,,,,,Wooden handles with bark
+very-early,sword,optional,,,,,,C8th-9th sword types
+very-early,sword,optional,V,,,,,Single Edge Sword
+very-early,sword,optional,,,,,,Swords on baldrics
+very-early,sword,optional,E,RICH,,,,Langseaxes
+very-early,sword,optional,,,,,,Composite wooden / leather plain scabbard
+very-early,sword,allowable,,,,,,Swords on sword belts
+very-early,sword,allowable,,,,,,Leather scabbard
+very-early,sword,unacceptable,,,,,,Disc pommels & C10-11th sword types
+very-early,sword,unacceptable,,,,,,Un-scabbarded swords
+very-early,sword,unacceptable,,,,,,Painted scabbards
+very-early,sword,unacceptable,,,,,,Elaborately decorated scabbards
+very-early,other,encouraged,V,,,,,All hand axe types
+very-early,other,encouraged,,,,,,Axes hafted with wooden wedges
+very-early,other,optional,E,,,,,All hand axe types
+very-early,other,allowable,,,,,,Leather axe loops
+very-early,other,allowable,,,,,,Edge protector for axe
+very-early,other,unacceptable,,,,,,Francisca
+very-early,other,unacceptable,,,,,,Broadaxe (Dane axe)
+very-early,other,unacceptable,,,,,,Metal axe rings
+very-early,other,unacceptable,,,,,,Maces
+very-early,missile,optional,,,,,,Self-bow with arrows in quiver
+very-early,missile,optional,,,,,,Javelins
+very-early,missile,allowable,,,,,,Re-curve Self-bow
+very-early,missile,allowable,,,,,,Slings
+very-early,missile,unacceptable,,,,,,Crossbows
+very-early,missile,unacceptable,,,,,,Bodkin heads
+early,helm,optional,E,,,,,Coppergate helms
+early,helm,optional,V,,,,,Spectacle helms
+early,helm,optional,,,,,,Domed helm – riveted
+early,helm,optional,,,,,,Helms with aventails
+early,helm,optional,,,,,,Helms without nasals
+early,helm,allowable,,,,,,Conical helm – riveted panels
+early,helm,allowable,,,,,,Hardened leather caps
+early,helm,unacceptable,,,,,,Vendel / Valsgarde helm
+early,helm,unacceptable,,,,,,Boar crested helms
+early,helm,unacceptable,,,,,,Great Polish helm
+early,helm,unacceptable,,,,,,Conical helm – ‘single piece’
+early,armour,optional,,RICH,,,,Mail shirt length from below groin to knee
+early,armour,optional,,,,,,Unsplit or side split
+early,armour,optional,,,,,,6 - 8mm alternating riveted & welded
+early,armour,optional,,,,,,6 - 8mm riveted
+early,armour,allowable,,,,,,Vandyked mail shirt
+early,armour,allowable,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+early,armour,allowable,,,,,,Leather jack or leather padded gambeson worn as armour
+early,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+early,armour,allowable,,,,,,Butted / riveted links up to 10mm
+early,armour,allowable,,,,,,Simple leather gloves
+early,armour,unacceptable,,,,,,Mail shirt with integral coif
+early,armour,unacceptable,,,,,,Separate coif
+early,armour,unacceptable,,,,,,Front split mail shirt
+early,armour,unacceptable,,,,,,Splinted arms or legs
+early,armour,unacceptable,,,,,,Lamellar / Scale
+early,armour,unacceptable,,,,,,Cuir Bouilli / Plate
+early,armour,unacceptable,,,,,,Mail covered gloves
+early,shield,encouraged,,,,,,"Large round shields that extend past the elbow by 2"" or more"
+early,shield,encouraged,V,,,,,Flat round shield
+early,shield,encouraged,E,,,,,Lenticular round shield
+early,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+early,shield,encouraged,,,,,,Painted in a single colour
+early,shield,optional,,,,,,Smaller shields that don’t cover the elbow
+early,shield,optional,E,,,,,Flat round shields
+early,shield,optional,,,,,,Nailed on leather or rawhide edge
+early,shield,optional,E V,,,,,Painted in a cross or radiating curved lines
+early,shield,optional,,,,,,Painted in up to 3 colours
+early,shield,allowable,V,RICH,,,,"Painted in Oseberg, Borre, Jellinge"
+early,shield,allowable,E,RICH,,,,Painted in Trewhiddle or Winchester art style
+early,shield,allowable,,,,,,Painted in other simple geometric design
+early,shield,allowable,,,R,,,Painted in 4 or more colours
+early,shield,unacceptable,,,,,,Kite shields
+early,shield,unacceptable,,,,,,Unbossed shield
+early,shield,unacceptable,,,,,,Rectangular or oval shields
+early,shield,unacceptable,,,,,,Painted in Celtic knotwork
+early,shield,unacceptable,,,,,,Painted in other art style or design
+early,spear,encouraged,,,,,,1-handed spears
+early,spear,encouraged,,,,,,Angular shaped heads
+early,spear,optional,,,,,after 1/1/2017,"2-handed winged spears with blade of 8"" – 16"""
+early,spear,optional,,,,,,Leaf shaped heads
+early,spear,allowable,,,,,after 1/1/2017,"2-handed spears with blade of 8"" – 16"""
+early,spear,unacceptable,,,,,,Angon
+early,knife,encouraged,,,,,,"Seaxes with blades from 7"" to 10"""
+early,knife,encouraged,,,,,,Wood Handles
+early,knife,encouraged,,,,,,Decorated knife sheath horizontally hung
+early,knife,optional,,,,,,Bone handles
+early,knife,allowable,,,,,until 1/1/2017,"Seaxes with blades up to 12"""
+early,knife,allowable,,,,,,Worked antler handles
+early,knife,allowable,,,,,,Undecorated knife sheath
+early,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+early,knife,unacceptable,,,,,,Double edged knives
+early,knife,unacceptable,,,,,,Un-sheathed knives
+early,knife,unacceptable,,,,,,Unworked antler handles
+early,knife,unacceptable,,,,,,Wooden handles with bark
+early,sword,optional,,,,,,C9th-10th sword types
+early,sword,optional,V,,,,,Single edge sword
+early,sword,optional,,,,,,Swords on baldrics
+early,sword,optional,E,RICH,,,,Langseaxes
+early,sword,optional,,,,,,Composite wooden / leather plain scabbard
+early,sword,allowable,,,,,,Swords on sword belts
+early,sword,allowable,,,,,,Leather scabbard
+early,sword,unacceptable,,,,,,Disc pommels & C11th sword types
+early,sword,unacceptable,,,,,,Un-scabbarded swords
+early,sword,unacceptable,,,,,,Painted scabbards
+early,sword,unacceptable,,,,,,Elaborately decorated scabbards
+early,other,encouraged,V,,,,,All hand axe types
+early,other,encouraged,,,,,,Axes hafted with wooden wedges
+early,other,optional,E,,,,,All hand axe types
+early,other,allowable,,,,,,Leather axe loops
+early,other,allowable,,,,,,Edge protector for axe
+early,other,unacceptable,,,,,,Francisca
+early,other,unacceptable,,,,,,Broadaxe (Dane axe)
+early,other,unacceptable,,,,,,Metal axe rings
+early,other,unacceptable,,,,,,Maces
+early,missile,optional,,,,,,Self-bow with arrows in quiver
+early,missile,optional,,,,,,Javelins
+early,missile,allowable,,,,,,Re-curve Self-bow
+early,missile,allowable,,,,,,Slings
+early,missile,unacceptable,,,,,,Crossbows
+early,missile,unacceptable,,,,,,Bodkin heads
+mid,helm,encouraged,,,,,,Conical helm – riveted panels / welded panels or ‘single piece’
+mid,helm,encouraged,,,,,,Helms with aventails
+mid,helm,optional,,,,,,Domed helm – riveted
+mid,helm,optional,,,,,,Helms without nasals
+mid,helm,allowable,V,,R,,,Great Polish helm
+mid,helm,allowable,,,,,,Hardened leather cap
+mid,helm,unacceptable,,,,,,Boar crested helm
+mid,helm,unacceptable,,,,,,Coppergate helm
+mid,helm,unacceptable,,,,,,Spectacle helm
+mid,armour,encouraged,,,,,,Mail shirt length from below groin to knee
+mid,armour,encouraged,,,,,,Unsplit or side split
+mid,armour,encouraged,,,,,,6 - 8mm alternating riveted & welded
+mid,armour,optional,,,,,,6 - 8mm riveted
+mid,armour,optional,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+mid,armour,allowable,,,,,,Leather jack or leather padded gambeson worn as armour
+mid,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+mid,armour,allowable,,,,,,Butted / riveted links up to 10mm
+mid,armour,allowable,,,,,,Simple leather gloves
+mid,armour,unacceptable,,,,,,Mail shirt with integral coif
+mid,armour,unacceptable,,,,,,Separate coif
+mid,armour,unacceptable,,,,,,Front split mail shirt
+mid,armour,unacceptable,,,,,,Vandyked mail shirt
+mid,armour,unacceptable,,,,,,Splinted arms or legs
+mid,armour,unacceptable,,,,,,Lamellar / Scale
+mid,armour,unacceptable,,,,,,Cuir Boilli / Plate
+mid,armour,unacceptable,,,,,,Full length mailed sleeves
+mid,armour,unacceptable,,,,,,Mail covered gloves
+mid,shield,encouraged,,,,,,"Large round shields that extend past the elbow by 2"" or more"
+mid,shield,encouraged,V,,,,,Flat round shield
+mid,shield,encouraged,E,,,,,Lenticular round shield
+mid,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+mid,shield,encouraged,,,,,,Painted in a single colour
+mid,shield,optional,,,,,,Smaller shields that don't cover the elbow
+mid,shield,optional,E,,,,,Flat round shields
+mid,shield,optional,,,,,,Nailed on leather or rawhide edge
+mid,shield,optional,E V,,,,,Painted in a cross or radiating curved lines
+mid,shield,optional,,,,,,Painted in up to 3 colours
+mid,shield,allowable,,RICH,,,,"Painted in Ringerike, Mammen or Winchester art styles"
+mid,shield,allowable,,,,,,Painted in other simple geometric design
+mid,shield,allowable,,,R,,,Painted in 4 or more colours
+mid,shield,unacceptable,,,,,,Kite shield
+mid,shield,unacceptable,,,,,,Unbossed shield
+mid,shield,unacceptable,,,,,,Rectangular or oval shields
+mid,shield,unacceptable,,,,,,Painted in Celtic knotwork
+mid,shield,unacceptable,,,,,,Painted in other art style or design
+mid,spear,encouraged,,,,,,1-handed spear
+mid,spear,encouraged,,,,,,Angular shaped heads
+mid,spear,optional,,,,,after 1/1/2017,"2-handed winged spears with blade of 8"" – 16"""
+mid,spear,allowable,,,,,after 1/1/2017,"2-handed spears with blade of 8"" – 16"""
+mid,spear,allowable,,,,,,Leaf shaped heads
+mid,spear,unacceptable,,,,,,Angon
+mid,knife,encouraged,,,,,,"Seaxes with blades from 7"" to 10"""
+mid,knife,encouraged,,,,,,Wood handles
+mid,knife,encouraged,,,,,,Decorated knife sheath horizontally hung
+mid,knife,optional,,,,,,Bone Handles
+mid,knife,allowable,,,,,until 1/1/2017,"Seaxes with blades up to 12"""
+mid,knife,allowable,,,,,,Worked antler handles
+mid,knife,allowable,,,,,,Undecorated sheath
+mid,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+mid,knife,unacceptable,,,,,,Double edged knives
+mid,knife,unacceptable,,,,,,Un-sheathed knives
+mid,knife,unacceptable,,,,,,Unworked antler handles
+mid,knife,unacceptable,,,,,,Wooden handles with bark
+mid,sword,encouraged,,,,,,Late 10th or early C11th sword types
+mid,sword,encouraged,,,,,,Swords on baldrics
+mid,sword,encouraged,,,,,,Composite wooden / leather plain scabbard
+mid,sword,optional,,,,,,Early C10th sword types
+mid,sword,optional,,,,,,Swords on sword belts
+mid,sword,allowable,E,RICH,,,,Langseax
+mid,sword,allowable,,,,,,Leather scabbard
+mid,sword,unacceptable,,,,,,Disc pommels
+mid,sword,unacceptable,,,,,,C9th sword types
+mid,sword,unacceptable,,,,,,Unscabbarded swords
+mid,sword,unacceptable,,,,,,Single edge swords
+mid,sword,unacceptable,,,,,,Painted scabbards
+mid,sword,unacceptable,,,,,,Elaborately decorated scabbards
+mid,other,encouraged,V E,,,,post 1016AD,Broadaxe (Dane axe)
+mid,other,encouraged,,,,,,Axes hafted with wooden wedges
+mid,other,optional,,,,,,Hand axes without beards
+mid,other,allowable,,,,,,Hand axes with beards
+mid,other,allowable,,,,,,Leather axe loops
+mid,other,allowable,,,,,,Edge protector for axe
+mid,other,unacceptable,,,,,,Francisca
+mid,other,unacceptable,,,,,,Metal axe rings
+mid,other,unacceptable,,,,,,Maces
+mid,missile,optional,,,,,,Self-bow with arrows in quiver
+mid,missile,optional,,,,,,Bodkin heads
+mid,missile,optional,,,,,,Javelins
+mid,missile,allowable,,,,,,Re-curve Self-bow
+mid,missile,allowable,,,,,,Slings
+mid,missile,unacceptable,,,,,,Crossbows
+late,helm,encouraged,,,,,,Conical helm – riveted panels / welded panels or ‘single piece’
+late,helm,optional,,,,,,Helms with aventails
+late,helm,optional,,,,,,Helms without nasals
+late,helm,allowable,,,,,,Domed helm – riveted
+late,helm,allowable,V,,R,,,Great Polish helm
+late,helm,allowable,,,,,,Hardened leather cap
+late,helm,unacceptable,,,,,,Spectacle helms
+late,helm,unacceptable,,,,,,Boar crested helms
+late,helm,unacceptable,,,,,,Coppergate helms
+late,helm,unacceptable,,,,,,Faceplated / kettle helms
+late,armour,encouraged,,,,,,Mail shirt length from below groin to knee
+late,armour,encouraged,,,,,,Mail shirt with integral coif and chest square ventail
+late,armour,encouraged,,,,,,Front/back split mail shirt
+late,armour,encouraged,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+late,armour,encouraged,,,,,,6 - 8mm alternating riveted & welded
+late,armour,optional,,,,,,Unsplit mail shirt
+late,armour,optional,,,,,,Leather jack or leather padded gambeson worn as armour
+late,armour,optional,,,,,,6 – 8mm riveted
+late,armour,allowable,,,,,,Separate coifs (should be disguised)
+late,armour,allowable,,,,,,Side split mail shirt
+late,armour,allowable,,RICH,,,post 1066AD,Mailed arm/leg protection -or- long sleeves & hood
+late,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+late,armour,allowable,,,,,,Butted / riveted links up to 10mm
+late,armour,allowable,,,,,,Simple leather gloves
+late,armour,unacceptable,,,,,,Vandyked mail shirt
+late,armour,unacceptable,,,,,,Splinted arms or legs
+late,armour,unacceptable,,,,,,Lamellar / Scale
+late,armour,unacceptable,,,,,,Cuir Boilli / Plate armour
+late,armour,unacceptable,,,,,,Integral mail covered mittens
+late,armour,unacceptable,,,,,,Separate mail covered gloves
+late,shield,encouraged,,,,,,Kite shield with boss
+late,shield,encouraged,,,,,,"Large round shields that extend past the elbow by 2"" or more"
+late,shield,encouraged,,,,,,Lenticular round shield
+late,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+late,shield,encouraged,,,,,,Painted in a single colour
+late,shield,optional,,,,,,Smaller shields that don’t cover the elbow
+late,shield,optional,,,,,,Flat round shield
+late,shield,optional,,,,,,Nailed on leather or rawhide edge
+late,shield,optional,N,RICH,,,,Kite shield painted with zoomorphic design
+late,shield,optional,,,,,,Painted in a cross or simple design
+late,shield,optional,,,,,,Painted in up to 3 colours
+late,shield,allowable,E V,RICH,,,,"Round or lenticular shields painted in Ringerike, Urnes"
+late,shield,allowable,,,,,,Painted in other simple geometric design
+late,shield,allowable,,,R,,,Painted in 4 or more colours
+late,shield,unacceptable,,,,,,Flat topped kite
+late,shield,unacceptable,,,,,,Unbossed shield
+late,shield,unacceptable,,,,,,Rectangular or oval shields
+late,shield,unacceptable,,,,,,Painted in other art style or design
+late,spear,encouraged,,,,,,1-handed spear
+late,spear,encouraged,,,,,,Angular shaped heads
+late,spear,allowable,,,,,after 1/1/2017,"2-handed spears or winged spears with blade of 8"" – 16"""
+late,spear,allowable,,,,,,Leaf shaped heads
+late,spear,unacceptable,,,,,,Angon
+late,knife,encouraged,,,,,,"Seaxes with blades from 7"" to 10"""
+late,knife,encouraged,,,,,,Wood handles
+late,knife,optional,,,,,,Bone handles
+late,knife,optional,,,,,,Decorated knife sheath horizontally hung
+late,knife,allowable,,,,,until 1/1/2017,"Seaxes with blades up to 12"""
+late,knife,allowable,,,,,,Worked antler handles
+late,knife,allowable,,,,,,Undecorated sheath
+late,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+late,knife,unacceptable,,,,,,Double edged knives
+late,knife,unacceptable,,,,,,Un-sheathed knives
+late,knife,unacceptable,,,,,,Norse style blades
+late,knife,unacceptable,,,,,,Unworked antler handles
+late,knife,unacceptable,,,,,,Wooden handles with bark
+late,sword,encouraged,,,,,,"Brazil, disc & tea cosy pommels on swords"
+late,sword,encouraged,,,,,,Swords on sword belts
+late,sword,encouraged,,,,,,Composite wooden / leather plain scabbard
+late,sword,optional,,,,,,Swords on baldrics
+late,sword,optional,,,,,,Other C11th sword types
+late,sword,allowable,,,,,,C10th sword types
+late,sword,unacceptable,,,,,,Unscabbarded weapons
+late,sword,unacceptable,,,,,,C8th & C9th sword types
+late,sword,unacceptable,,,,,,Single edged swords
+late,sword,unacceptable,,,,,,Langseax
+late,sword,unacceptable,,,,,,Decorated scabbards
+late,other,encouraged,,,,,,Broadaxes (Dane axe)
+late,other,encouraged,,,,,,Axes hafted with wooden wedges
+late,other,optional,,,,,,Hand axes without beards
+late,other,allowable,,,,,,Hand axes with beards
+late,other,allowable,,,,,,Leather axe loops
+late,other,allowable,,,,,,Edge protector for axe
+late,other,allowable,,RICH,R,,,Mace
+late,other,unacceptable,,,,,,Francisca
+late,other,unacceptable,,,,,,Metal axe rings
+late,other,unacceptable,,,,,,Flanged mace
+late,missile,encouraged,,,,,,Self-bow with arrows in quivers
+late,missile,encouraged,,,,,,Bodkin heads
+late,missile,encouraged,,,,,,Javelins
+late,missile,allowable,,,,,,Re-curve Self-bow
+late,missile,allowable,N,,,,,Crossbows (locking nut)
+late,missile,allowable,,,,,,Slings
+very-late,helm,encouraged,,,,,,Conical or domed helm ‘single piece’ with or without nasal
+very-late,helm,optional,,,,,,Conical helm – riveted panels / welded panels
+very-late,helm,optional,,,,,after 1150AD,Full face helm
+very-late,helm,allowable,,,,,,Domed helm - riveted
+very-late,helm,allowable,,,,,,Domed helm - small rim
+very-late,helm,allowable,,,,,,Hardened leather cap
+very-late,helm,allowable,,,,,,Helms with aventails
+very-late,helm,unacceptable,,,,,,Spectacle helms
+very-late,helm,unacceptable,,,,,,Boar crested helms
+very-late,helm,unacceptable,,,,,,Coppergate helms
+very-late,helm,unacceptable,,,,,,Bucket / kettle helms
+very-late,helm,unacceptable,,,,,,Great Polish helm
+very-late,armour,encouraged,,,,,,"Mail shirt with integral coif, side closing ventail and long sleeves (no mittens)"
+very-late,armour,encouraged,,,,,,Front split mail shirt with long sleeves
+very-late,armour,encouraged,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+very-late,armour,encouraged,,,,,,6 - 8mm alternating riveted & welded
+very-late,armour,optional,,,,,,Mail leg protection (tube or front face with or without feet)
+very-late,armour,optional,,,,,,Unsplit long mail shirt
+very-late,armour,optional,,,,,,Leather jack or leather padded gambeson worn as armour
+very-late,armour,optional,,,,,,6 – 8mm riveted
+very-late,armour,allowable,,,,,,Separate coifs (should be disguised)
+very-late,armour,allowable,,,,,,Side split mail shirt
+very-late,armour,allowable,,,,,,Butted / riveted links up to 10mm
+very-late,armour,allowable,,,,,,Short sleeve mail
+very-late,armour,allowable,,,,,,Unsplit short mail
+very-late,armour,allowable,,,,,,Chest square ventail
+very-late,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+very-late,armour,allowable,,,,,,Simple leather gloves
+very-late,armour,allowable,,,,,,Integral mail mittens
+very-late,armour,unacceptable,,,,,,Vandyked mail shirt
+very-late,armour,unacceptable,,,,,,Splinted arms or legs
+very-late,armour,unacceptable,,,,,,Lamellar / Scale
+very-late,armour,unacceptable,,,,,,Cuir Boilli / Plate armour
+very-late,armour,unacceptable,,,,,,Separate mail covered gloves
+very-late,shield,encouraged,,,,,,Kite shield with boss
+very-late,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+very-late,shield,encouraged,,,,,,Painted in a single colour
+very-late,shield,optional,,,,,after 1150AD,Flat top kite
+very-late,shield,optional,,,,,,Kite shield without boss
+very-late,shield,optional,,,,,,Nailed on leather or rawhide edge
+very-late,shield,optional,,,,,,Painted in a cross or simple stripes
+very-late,shield,optional,,RICH,,,,Painted in other authentic design
+very-late,shield,optional,,,,,,Painted in up to 3 colours
+very-late,shield,allowable,,,,,,Flat or lenticular round shield
+very-late,shield,allowable,,,,,,Painted in other simple geometric designs
+very-late,shield,allowable,,,R,,,Painted in 4 or more colours
+very-late,shield,allowable,,,,,,Painted with a Bayeux animal
+very-late,shield,unacceptable,,,,,,Flat top kite
+very-late,shield,unacceptable,,,,,,Unbossed round shield
+very-late,shield,unacceptable,,,,,,Rectangular or oval shields
+very-late,shield,unacceptable,,,,,,Painted in other art style or design
+very-late,spear,encouraged,,,,,,1-handed spear
+very-late,spear,encouraged,,,,,,Angular shaped heads
+very-late,spear,allowable,,,,,after 1/1/2017,"2-handed spear or winged spears with blade of 8"" – 16"""
+very-late,spear,allowable,,,,,,Leaf shaped heads
+very-late,spear,unacceptable,,,,,,Angon
+very-late,knife,encouraged,,,,,,Double or single edged fighting knives (not seaxes) in vertical sheath
+very-late,knife,encouraged,,,,,,Wood handles
+very-late,knife,optional,,,,,,Bone handles
+very-late,knife,optional,,,,,,Decorated knife sheath
+very-late,knife,optional,,,,,,"Seaxes with blades from 7"" to 10"""
+very-late,knife,allowable,,,,,until 1/1/2017,"with blades up to 12"""
+very-late,knife,allowable,,,,,,Worked antler handles
+very-late,knife,allowable,,,,,,Sheath horizontally hung
+very-late,knife,allowable,,,,,,Undecorated sheath
+very-late,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+very-late,knife,unacceptable,,,,,,Un-sheathed knives
+very-late,knife,unacceptable,,,,,,Rondel & bollock daggers
+very-late,knife,unacceptable,,,,,,Unworked antler handles
+very-late,knife,unacceptable,,,,,,Wooden handles with bark
+very-late,sword,encouraged,,,,,,"Disc, tea cosy and brazil nut pommels on swords"
+very-late,sword,encouraged,,,,,,Swords on sword belts
+very-late,sword,encouraged,,,,,,Composite wooden / leather plain scabbard
+very-late,sword,allowable,,,,,,C11th sword types
+very-late,sword,allowable,,,,,,Swords on baldrics
+very-late,sword,unacceptable,,,,,,Unscabbarded weapons
+very-late,sword,unacceptable,,,,,,C10th sword types
+very-late,sword,unacceptable,,,,,,Single edged swords
+very-late,sword,unacceptable,,,,,,Langseax
+very-late,sword,unacceptable,,,,,,Decorated scabbards
+very-late,other,encouraged,,,,,,Broadaxes (Dane axe)
+very-late,other,encouraged,,,,,,Crescent bladed axe
+very-late,other,encouraged,,,,,,Axes hafted with wooden wedges
+very-late,other,optional,,RICH,,,,Mace as a weapon
+very-late,other,optional,,,,,,Hand axes without beards
+very-late,other,allowable,,,,,,Hand axes with beards
+very-late,other,allowable,,,,,,Leather axe loops
+very-late,other,allowable,,,,,,Edge protector for axe
+very-late,other,unacceptable,,,,,,Francisca
+very-late,other,unacceptable,,,,,,Metal axe rings
+very-late,other,unacceptable,,,,,,Flanged mace
+very-late,missile,encouraged,,,,,,Self-bow with arrows in quivers
+very-late,missile,encouraged,,,,,,Bodkin heads
+very-late,missile,encouraged,,,,,,Javelins
+very-late,missile,optional,,,,,,Crossbows (locking nut)
+very-late,missile,allowable,,,,,,Re-curve Self-bow
+very-late,missile,allowable,,,,,,Slings
+angevin,helm,encouraged,,,,,K,Flat top faceplate or enclosed helm
+angevin,helm,encouraged,,,,,,Conical or Domed helm – ‘single piece’ with or without nasal
+angevin,helm,optional,,,,,,Iron ‘hats’ with narrow brim worn over mail hood / linen coif
+angevin,helm,optional,,,,,,Secret cervelliere
+angevin,helm,optional,,,,,,Conical or domed helm – riveted or welded panels
+angevin,helm,allowable,,,,,,Helms with aventails
+angevin,helm,allowable,,,,,,Hardened leather cap
+angevin,helm,allowable,,,,,,Helms without nasals
+angevin,helm,allowable,,RICH,,,,Domed face plate helms
+angevin,helm,unacceptable,,,,,,Spectacle helms
+angevin,helm,unacceptable,,,,,,Boar crested helms
+angevin,helm,unacceptable,,,,,,Coppergate helms
+angevin,helm,unacceptable,,,,,,Sugar loaf helms
+angevin,helm,unacceptable,,,,,,Broad brimmed iron ‘hats’
+angevin,armour,encouraged,,RICH,,,K,"Mail shirt with integral coif, side closing ventail and long sleeves (with integral mitts)"
+angevin,armour,encouraged,,,,,,Long sleeve front split or unsplit mail shirt to knees
+angevin,armour,encouraged,,,,,,"Leather jack, leather or cloth padded gambeson worn under mail"
+angevin,armour,encouraged,,,,,,6 - 8mm alternating riveted & welded
+angevin,armour,encouraged,,,,,K,Loose surcoats over long sleeved & hooded mail (1 colour)
+angevin,armour,optional,,RICH,,,K,Footed mailed leg protection
+angevin,armour,optional,,,,,K,Unfooted mailed leg protection
+angevin,armour,optional,,,,,,Leather jack or leather padded gambeson worn as armour
+angevin,armour,optional,,,,,,6 – 8mm riveted
+angevin,armour,optional,,,,,,Loose surcoats over long sleeved mail with hood / coif (1 or 2 colours); striped designs (possibly with emblem)
+angevin,armour,allowable,,,,,,Mail byrnies
+angevin,armour,allowable,,,,,,Short sleeved mail
+angevin,armour,allowable,,,,,,Chest square ventail
+angevin,armour,allowable,,,,,,Separate coifs (should be disguised)
+angevin,armour,allowable,,,,,,Side split mail shirt
+angevin,armour,allowable,,,,,,Butted / riveted links up to 10mm
+angevin,armour,allowable,,,,,,Tighter surcoat styles over long sleeved mail with hood / coif (1 or 2 colours)
+angevin,armour,allowable,,,,,,Surcoats with halved or quartered designs
+angevin,armour,allowable,,,R,,,Cloth padded gambeson worn as armour
+angevin,armour,allowable,,,,,,Simple leather gloves
+angevin,armour,unacceptable,,,,,,Vandyked mail shirt
+angevin,armour,unacceptable,,,,,,Splinted arms or legs
+angevin,armour,unacceptable,,,,,,Lamellar / Scale
+angevin,armour,unacceptable,,,,,,Cuir Boilli / Plate armour
+angevin,armour,unacceptable,,,,,,Separate mail covered gloves
+angevin,shield,encouraged,,RICH,,,K,Flat top kite
+angevin,shield,encouraged,,,R,,K,Heraldry
+angevin,shield,encouraged,,,,,,Kite shield without boss
+angevin,shield,encouraged,,,,,,Sewn on leather or rawhide edge
+angevin,shield,encouraged,,,,,,Painted in a single colour
+angevin,shield,optional,,,,,,Kite / flat top kite shield with boss
+angevin,shield,optional,,,,,,Nailed on leather or rawhide edge
+angevin,shield,optional,,,,,,Painted in stripes or other repeated geometric design
+angevin,shield,optional,,,,,,Painted in up to 3 colours
+angevin,shield,allowable,,RICH,,,K,Heater shield
+angevin,shield,allowable,,POOR,,,,Round shield
+angevin,shield,allowable,,,,,,Painted in quartering or other geometric divisions
+angevin,shield,allowable,,,R,,,Painted in 4 or more colours
+angevin,shield,allowable,,RICH,,,,Kite shield painted with zoomorphic design
+angevin,shield,unacceptable,,,,,,Parallel sided/tower shield
+angevin,shield,unacceptable,,,,,,Rectangular or oval shields
+angevin,shield,unacceptable,,,,,,Painted in other art style or design
+angevin,shield,unacceptable,,,,,,Lenticular shields
+angevin,shield,unacceptable,,,,,,Target shields
+angevin,spear,encouraged,,,,,,1-handed spear
+angevin,spear,encouraged,,,,,,Angular shaped heads
+angevin,spear,allowable,,,,,after 1/1/2017,"2-handed spear or winged spears with blade of 8"" – 16"""
+angevin,spear,allowable,,,,,,Leaf shaped heads
+angevin,spear,unacceptable,,,,,,Angon
+angevin,knife,encouraged,,,,,,Double or single edged fighting knives (not seaxes) in vertical sheath
+angevin,knife,encouraged,,,,,,Wood handles
+angevin,knife,optional,,,,,,Bone handles
+angevin,knife,allowable,,,,,,Worked antler handles
+angevin,knife,allowable,,,,,,Undecorated sheath
+angevin,knife,allowable,,RICH,,,,Composite wood / bone / stone handles
+angevin,knife,allowable,,,,,,Seax in vertical sheath
+angevin,knife,unacceptable,,,,,,Un-sheathed knives
+angevin,knife,unacceptable,,,,,,Rondel & bollock daggers
+angevin,knife,unacceptable,,,,,,Unworked antler handles
+angevin,knife,unacceptable,,,,,,Wooden handles with bark
+angevin,sword,encouraged,,,,,,Disc pommels
+angevin,sword,encouraged,,,,,,Long straight crossguards
+angevin,sword,encouraged,,,,,,Swords on sword belts
+angevin,sword,encouraged,,,,,,Composite wooden / leather plain scabbard
+angevin,sword,optional,,,,,,Tea cosy / Brazil nut pommels
+angevin,sword,optional,,,,,,"Long, curved crossguards"
+angevin,sword,allowable,,,,,,Boat pommels
+angevin,sword,allowable,,,,,,Swords on baldrics
+angevin,sword,unacceptable,,,,,,Unscabbarded weapons
+angevin,sword,unacceptable,,,,,,C8th & C9th sword types
+angevin,sword,unacceptable,,,,,,Single edged swords
+angevin,sword,unacceptable,,,,,,Langseax
+angevin,sword,unacceptable,,,,,,Decorated scabbards
+angevin,other,encouraged,,,,,,Broadaxes (Dane axe)
+angevin,other,encouraged,,,,,,Lochaber axe
+angevin,other,encouraged,,,,,,Hand axes without beards
+angevin,other,encouraged,,,,,,Axes hafted with wooden wedges
+angevin,other,optional,,RICH,,,K,Mace as a weapon
+angevin,other,optional,,,,,,Glaives
+angevin,other,optional,,,,,,Crescent bladed axes
+angevin,other,allowable,,POOR,,,,Axes with beards
+angevin,other,allowable,,,,,,Leather axe loops
+angevin,other,allowable,,,,,,Edge protector for axe
+angevin,other,allowable,,,,,,War pick on long shaft
+angevin,other,allowable,,,,,,Flanged Mace
+angevin,other,unacceptable,,,,,,Francisca
+angevin,other,unacceptable,,,,,,Metal axe rings
+angevin,missile,encouraged,,,,,,Self-bow with arrows in quivers. Bodkin heads
+angevin,missile,encouraged,,,,,,Javelins
+angevin,missile,optional,,,,,,Crossbows (locking nut)
+angevin,missile,allowable,,,,,,Re-curve Self-bow
+angevin,missile,allowable,,,,,,Slings
+angevin,missile,allowable,,,,,,Crossbows (rising pin)

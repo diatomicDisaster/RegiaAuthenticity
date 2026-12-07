@@ -1,0 +1,24 @@
+<section class="explorer" aria-label="Kit explorer">
+  <noscript><p class="notice">The kit explorer needs JavaScript to filter the tables. Please enable it and reload.</p></noscript>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Kit tables"></div>
+  <div class="explorer-layout" id="panel" role="tabpanel">
+    <form class="filters" id="filters" role="search" autocomplete="off">
+      <label class="search">
+        <span>Search</span>
+        <input type="search" name="q" placeholder="e.g. cloak, spear, mead">
+      </label>
+      <div id="facets"></div>
+      <label class="option specific">
+        <input type="checkbox" name="specific">
+        <span>Hide rulings overridden by a more specific one</span>
+      </label>
+      <button type="button" id="reset">Clear all filters</button>
+    </form>
+    <div class="results-pane">
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <div id="results"></div>
+    </div>
+  </div>
+</section>
+<script type="application/json" id="kit-data">$data</script>
+<script src="assets/explorer.js" defer></script>

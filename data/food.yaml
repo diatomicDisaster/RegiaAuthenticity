@@ -1,0 +1,843 @@
+- name: Water
+  category: drinks
+  rulings:
+    - {rating: encouraged}
+- name: Small beer
+  category: drinks
+  rulings:
+    - {rating: encouraged, info: Very low alcohol beer}
+- name: Cider
+  category: drinks
+  rulings:
+    - {rating: encouraged, info: Not during public opening times}
+- name: Whey
+  category: drinks
+  rulings:
+    - {rating: encouraged}
+- name: Buttermilk
+  category: drinks
+  rulings:
+    - {rating: encouraged}
+- name: Herbal tea
+  category: drinks
+  rulings:
+    - {rating: encouraged, info: 'Rosehip, mint'}
+- name: Meat tea
+  category: drinks
+  rulings:
+    - {rating: encouraged, info: Bovril}
+- name: Wine
+  category: drinks
+  rulings:
+    - {rating: optional}
+    - {rating: optional, info: Spiced, ranks: [rich]}
+- name: Mead
+  category: drinks
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Milk
+  category: drinks
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Drink
+  category: drinks
+  rulings:
+    - {rating: allowable, info: Inauthentic; hidden discreetly in authentic vessels}
+    - {rating: unacceptable, info: Obvious modern}
+- name: Can
+  category: drinks
+  rulings:
+    - {rating: unacceptable, info: Visible}
+- name: Bottle
+  category: drinks
+  rulings:
+    - {rating: unacceptable, info: Modern; in poorly made bags to 'hide' them}
+    - {rating: unacceptable, info: Visible}
+- name: Kettle
+  category: drinks
+  rulings:
+    - {rating: unacceptable, info: Camping}
+- name: Porridge
+  category: cooking
+  rulings:
+    - {rating: encouraged}
+- name: Stew
+  category: cooking
+  rulings:
+    - {rating: encouraged}
+- name: Spit roast
+  category: cooking
+  rulings:
+    - {rating: optional}
+- name: Kebab
+  category: cooking
+  rulings:
+    - {rating: optional}
+- name: Baking
+  category: cooking
+  rulings:
+    - {rating: optional}
+- name: Frying
+  category: cooking
+  rulings:
+    - {rating: optional}
+- name: Salt
+  category: oils-salt
+  rulings:
+    - {rating: encouraged, info: Rock}
+    - {rating: encouraged, info: Sea}
+- name: Dripping
+  category: oils-salt
+  rulings:
+    - {rating: encouraged}
+- name: Lard
+  category: oils-salt
+  rulings:
+    - {rating: encouraged}
+- name: Suet
+  category: oils-salt
+  rulings:
+    - {rating: encouraged}
+- name: Oil
+  category: oils-salt
+  rulings:
+    - {rating: optional, info: Nut}
+    - {rating: optional, info: Olive, ranks: [rich], note: Mediterranean}
+    - {rating: allowable, info: Sunflower, note: modern}
+    - {rating: allowable, info: Vegetable}
+- name: Honey
+  category: sweet
+  rulings:
+    - {rating: optional}
+- name: Sugar
+  category: sweet
+  rulings:
+    - {rating: unacceptable}
+- name: Chocolate
+  category: sweet
+  rulings:
+    - {rating: unacceptable}
+- name: Fudge
+  category: sweet
+  rulings:
+    - {rating: unacceptable}
+- name: Golden syrup
+  category: sweet
+  rulings:
+    - {rating: unacceptable}
+- name: Vinegar
+  category: preserving
+  rulings:
+    - {rating: encouraged}
+- name: Pickling
+  category: preserving
+  rulings:
+    - {rating: encouraged}
+- name: Salting
+  category: preserving
+  rulings:
+    - {rating: encouraged}
+- name: Brine
+  category: preserving
+  rulings:
+    - {rating: encouraged}
+- name: Drying
+  category: preserving
+  rulings:
+    - {rating: encouraged, info: 'Meats, fish, fruit'}
+- name: Clingfilm
+  category: preserving
+  rulings:
+    - {rating: unacceptable}
+- name: Aluminium foil
+  category: preserving
+  rulings:
+    - {rating: unacceptable}
+- name: Tupperware
+  category: preserving
+  rulings:
+    - {rating: unacceptable}
+- name: Bread
+  category: bread
+  rulings:
+    - {rating: encouraged, info: Flat; unleavened}
+    - {rating: encouraged, info: Mixed grain}
+    - {rating: optional, info: White; small amounts, ranks: [rich]}
+    - {rating: unacceptable, info: Sliced}
+    - {rating: unacceptable, info: Tin shaped}
+- name: Flour
+  category: bread
+  rulings:
+    - {rating: encouraged, info: Rye; wholemeal}
+    - {rating: encouraged, info: Wheat; wholemeal}
+    - {rating: optional, info: Barley; wholemeal}
+    - {rating: optional, info: Oat; wholemeal}
+    - {rating: optional, info: Spelt; wholemeal}
+    - {rating: allowable, info: White, note: modern}
+- name: Biscuit
+  category: bread
+  rulings:
+    - {rating: encouraged, info: Like rock cakes}
+- name: Birch sap
+  category: bread
+  rulings:
+    - {rating: encouraged}
+- name: Drop scone
+  category: bread
+  rulings:
+    - {rating: encouraged}
+- name: Scotch pancake
+  category: bread
+  rulings:
+    - {rating: encouraged}
+- name: Loaf
+  category: bread
+  rulings:
+    - {rating: optional, info: 'Granary; small, round'}
+    - {rating: allowable, info: Large, note: modern}
+    - {rating: unacceptable, info: Giraffe}
+    - {rating: unacceptable, info: Tiger}
+- name: Roll
+  category: bread
+  rulings:
+    - {rating: optional, info: 'Granary; small, round'}
+- name: Bap
+  category: bread
+  rulings:
+    - {rating: unacceptable, info: Soft}
+- name: Wheat
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Rye
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Barley
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Oat
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Spelt
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Pea
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Broad bean
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Kidney bean
+  category: grains
+  rulings:
+    - {rating: encouraged}
+- name: Lentil
+  category: grains
+  rulings:
+    - {rating: optional, note: Mediterranean}
+- name: Chick pea
+  category: grains
+  rulings:
+    - {rating: optional, ranks: [rich], note: France}
+- name: Buckwheat
+  category: grains
+  rulings:
+    - {rating: allowable}
+- name: Rice
+  category: grains
+  rulings:
+    - {rating: unacceptable}
+- name: Pasta
+  category: grains
+  rulings:
+    - {rating: unacceptable}
+- name: Beet
+  category: vegetables
+  rulings:
+    - {rating: encouraged, info: Leaf}
+    - {rating: encouraged, info: Root}
+- name: Cabbage
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Carrot
+  category: vegetables
+  rulings:
+    - {rating: encouraged, info: 'Red, black or purple'}
+    - {rating: allowable, info: Orange, note: modern}
+- name: Celery
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Cress
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Fennel
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Kale
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Leek
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Lettuce
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Marrow
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Nettle
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Onion
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Parsnip
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Radish
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Rocket
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Spinach
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Seaweed
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Turnip
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Watercress
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Mushroom
+  category: vegetables
+  rulings:
+    - {rating: encouraged}
+- name: Cucumber
+  category: vegetables
+  rulings:
+    - {rating: optional, ranks: [rich], note: France}
+- name: Artichoke
+  category: vegetables
+  rulings:
+    - {rating: optional, ranks: [rich], note: Naples}
+- name: Asparagus
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Swede
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Potato
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Crisp
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Chip
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Tomato
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Squash
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Courgette
+  category: vegetables
+  rulings:
+    - {rating: unacceptable}
+- name: Garlic
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Mint
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Dill
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Parsley
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Horseradish
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Mustard
+  category: herbs
+  rulings:
+    - {rating: encouraged, info: Black}
+    - {rating: optional}
+- name: Sage
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Chamomile
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Tansy
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Sweet cicely
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Sorrel
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Alexanders
+  category: herbs
+  rulings:
+    - {rating: encouraged}
+- name: Chervil
+  category: herbs
+  rulings:
+    - {rating: optional}
+- name: Rosemary
+  category: herbs
+  rulings:
+    - {rating: optional}
+- name: Thyme
+  category: herbs
+  rulings:
+    - {rating: optional}
+- name: Yarrow
+  category: herbs
+  rulings:
+    - {rating: optional}
+- name: Basil
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Lavender
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Aniseed
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Coriander
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Cypress root
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Liquorice
+  category: herbs
+  rulings:
+    - {rating: optional, ranks: [rich], note: Med.}
+- name: Stock cube
+  category: herbs
+  rulings:
+    - {rating: unacceptable, info: Visible}
+- name: Black cumin
+  category: spices
+  rulings:
+    - {rating: optional}
+- name: Cardamom
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Caraway
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Cassia
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Cinnamon
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Clove
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Cumin
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Fenugreek
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Ginger
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Pepper
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Saffron
+  category: spices
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: None
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Bone marrow
+  category: meat
+  rulings:
+    - {rating: encouraged, info: Beef}
+- name: Offal
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Tongue
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Mutton
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Beef
+  category: meat
+  rulings:
+    - {rating: encouraged, info: Cheap cuts}
+    - {rating: optional, info: Prime cuts, ranks: [rich]}
+- name: Chicken
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Duck
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Goose
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Pigeon
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Pork
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Goat
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Hare
+  category: meat
+  rulings:
+    - {rating: encouraged}
+- name: Meat
+  category: meat
+  rulings:
+    - {rating: encouraged, info: Salted or cured}
+    - {rating: allowable, info: 'Sliced; ham, chicken or beef'}
+    - {rating: unacceptable, info: 'Processed; in unnatural shapes, e.g. square'}
+- name: Lamb
+  category: meat
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Venison
+  category: meat
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Game
+  category: meat
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Wild boar
+  category: meat
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Peacock
+  category: meat
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Sausage
+  category: meat
+  rulings:
+    - {rating: optional}
+    - {rating: optional, info: Blood}
+- name: Horse
+  category: meat
+  rulings:
+    - {rating: optional, cultures: [viking], note: heathen}
+- name: Rabbit
+  category: meat
+  rulings:
+    - {rating: allowable, info: As a baby hare}
+- name: Burger
+  category: meat
+  rulings:
+    - {rating: allowable}
+- name: Turkey
+  category: meat
+  rulings:
+    - {rating: unacceptable}
+- name: Scotch egg
+  category: meat
+  rulings:
+    - {rating: unacceptable}
+- name: Chocolate egg
+  category: meat
+  rulings:
+    - {rating: unacceptable, info: Damn…}
+- name: Eel
+  category: fish
+  rulings:
+    - {rating: encouraged}
+- name: Fish
+  category: fish
+  rulings:
+    - {rating: encouraged, info: Fresh water}
+    - {rating: encouraged, info: Salted or cured}
+    - {rating: optional, info: Salt water}
+- name: Oyster
+  category: fish
+  rulings:
+    - {rating: encouraged}
+- name: Cockle
+  category: fish
+  rulings:
+    - {rating: encouraged}
+- name: Mussel
+  category: fish
+  rulings:
+    - {rating: encouraged}
+- name: Whale
+  category: fish
+  rulings:
+    - {rating: optional, info: On your head be it}
+- name: Clam
+  category: fish
+  rulings:
+    - {rating: optional}
+- name: Lobster
+  category: fish
+  rulings:
+    - {rating: allowable}
+- name: Crayfish
+  category: fish
+  rulings:
+    - {rating: allowable}
+- name: Crab
+  category: fish
+  rulings:
+    - {rating: allowable}
+- name: Sea food stick
+  category: fish
+  rulings:
+    - {rating: unacceptable}
+- name: Butter
+  category: dairy
+  rulings:
+    - {rating: encouraged}
+- name: Buttermilk
+  category: dairy
+  rulings:
+    - {rating: encouraged}
+- name: Whey
+  category: dairy
+  rulings:
+    - {rating: encouraged}
+- name: Cheese
+  category: dairy
+  rulings:
+    - {rating: encouraged, info: Cottage}
+    - {rating: encouraged, info: Goat's}
+    - {rating: encouraged, info: Sheep's}
+    - {rating: encouraged, info: Soft}
+    - {rating: optional, info: Blue, ranks: [rich]}
+    - {rating: optional, info: Hard; please reshape so that it's not square, ranks: [rich]}
+    - {rating: optional, info: Salted}
+    - {rating: allowable, info: Smoked}
+    - {rating: allowable, info: With fruit and nuts in it}
+    - {rating: unacceptable, info: Coloured; Red Leicester}
+    - {rating: unacceptable, info: 'Wax coated; with a rind; Brie, Mozzarella, Parmesan'}
+- name: Milk
+  category: dairy
+  rulings:
+    - {rating: encouraged, info: Goat's}
+    - {rating: encouraged, info: Sheep's}
+    - {rating: optional, info: Cow's}
+- name: Egg
+  category: dairy
+  rulings:
+    - {rating: encouraged, info: Chicken}
+    - {rating: encouraged, info: Duck}
+    - {rating: encouraged, info: Goose}
+    - {rating: encouraged, info: Wild bird; now illegal}
+- name: Cream
+  category: dairy
+  rulings:
+    - {rating: optional}
+- name: Ice cream
+  category: dairy
+  rulings:
+    - {rating: unacceptable}
+- name: Apple
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Pear
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Blackberry
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Strawberry
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Mulberry
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Plum
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Peach
+  category: fruits
+  rulings:
+    - {rating: encouraged}
+- name: Grape
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Raspberry
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Cherry
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Sloe
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Bilberry
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Myrtle
+  category: fruits
+  rulings:
+    - {rating: optional}
+- name: Date
+  category: fruits
+  rulings:
+    - {rating: optional, info: Dried, ranks: [rich]}
+- name: Fig
+  category: fruits
+  rulings:
+    - {rating: optional, info: Dried, ranks: [rich]}
+- name: Raisin
+  category: fruits
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Prune
+  category: fruits
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Quince
+  category: fruits
+  rulings:
+    - {rating: allowable, ranks: [rich]}
+- name: Citrus fruit
+  category: fruits
+  rulings:
+    - {rating: unacceptable}
+- name: Exotic fruit
+  category: fruits
+  rulings:
+    - {rating: unacceptable}
+- name: Hazelnut
+  category: nuts-seeds
+  rulings:
+    - {rating: encouraged}
+- name: Sweet chestnut
+  category: nuts-seeds
+  rulings:
+    - {rating: encouraged}
+- name: Beech mast
+  category: nuts-seeds
+  rulings:
+    - {rating: encouraged}
+- name: Beech nut
+  category: nuts-seeds
+  rulings:
+    - {rating: encouraged}
+- name: Walnut
+  category: nuts-seeds
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Almond
+  category: nuts-seeds
+  rulings:
+    - {rating: optional, ranks: [rich]}
+- name: Poppy seed
+  category: nuts-seeds
+  rulings:
+    - {rating: optional}
+- name: Peanut
+  category: nuts-seeds
+  rulings:
+    - {rating: unacceptable}
+- name: Cashew
+  category: nuts-seeds
+  rulings:
+    - {rating: unacceptable}
+- name: Pistachio
+  category: nuts-seeds
+  rulings:
+    - {rating: unacceptable}
+- name: Nut
+  category: nuts-seeds
+  rulings:
+    - {rating: unacceptable, info: Salted}
