@@ -218,38 +218,81 @@
 
   // --- rendering ---
 
-  const initials = (text) =>
-    text
-      .split(" ")
-      .map((word) => word[0].toUpperCase())
-      .join("");
+  // years are placed on a shared scale, so segment widths are proportional to period length
+  function timeline(facet) {
+    const first = facet.options[0].start;
+    const span = facet.options[facet.options.length - 1].end - first + 1;
+    return { first, span, at: (year) => `${(((year - first) / span) * 100).toFixed(3)}%` };
+  }
 
+  // adjacent year ranges are joined for the screen-reader label only
+  function joinRanges(ranges) {
+    const joined = [];
+    for (const [start, end] of [...ranges].sort((x, y) => x[0] - y[0])) {
+      const last = joined[joined.length - 1];
+      if (last && start <= last[1] + 1) last[1] = Math.max(last[1], end);
+      else joined.push([start, end]);
+    }
+    return joined;
+  }
+
+  // Filled blocks are the exact years a ruling covers; the faint ticks mark period boundaries.
   function periodStrip(ruling) {
     const facet = active.facets.find((f) => f.key === "period");
     if (!facet) return null;
-    const covered = new Set(ruling.f.period);
+    const scale = timeline(facet);
+    const width = (start, end) => scale.at(scale.first + end - start + 1);
     const chosen = state().selected.period;
-    const cells = facet.options.map((option) => {
-      const cell = el("span", {
-        className: ["cell", covered.has(option.value) && "on", chosen.has(option.value) && "chosen"].filter(Boolean).join(" "),
-        textContent: initials(option.label),
+    const marks = facet.options.map((option) => {
+      const mark = el("span", {
+        className: chosen.has(option.value) ? "seg chosen" : "seg",
         title: `${option.label} ${option.hint}`,
       });
-      cell.setAttribute("aria-hidden", "true");
-      return cell;
+      mark.style.left = scale.at(option.start);
+      mark.style.width = width(option.start, option.end);
+      return mark;
     });
-    const strip = el("span", { className: "strip" }, ...cells);
-    const names = facet.options.filter((o) => covered.has(o.value)).map((o) => o.label);
+    const fills = ruling.r.map(([start, end]) => {
+      const fill = el("span", { className: "seg on", title: start === end ? `${start}` : `${start}–${end}` });
+      fill.style.left = scale.at(start);
+      fill.style.width = width(start, end);
+      return fill;
+    });
+    const strip = el("span", { className: "strip" }, ...marks, ...fills);
+    const years = joinRanges(ruling.r).map(([start, end]) => (start === end ? `${start}` : `${start}–${end}`));
     strip.setAttribute("role", "img");
-    strip.setAttribute("aria-label", `Periods: ${names.join(", ")}`);
+    strip.setAttribute("aria-label", `Years: ${years.join(", ")}`);
     return strip;
   }
 
-  // a facet that lists every value is unrestricted, so only narrower scopes get a chip
+  // One axis above the results labels the boundary years for every strip below it.
+  function renderAxis() {
+    const facet = active.facets.find((f) => f.key === "period");
+    if (!facet) return null;
+    const scale = timeline(facet);
+    const last = facet.options[facet.options.length - 1];
+    const marks = [...facet.options.map((o) => ({ year: o.start, at: scale.at(o.start) })), { year: last.end, at: "100%" }];
+    const track = el("div", { className: "axis-track" }, el("div", { className: "axis-line" }));
+    marks.forEach((mark, index) => {
+      const side = index % 2 === 0 ? "above" : "below";
+      const edge = index === 0 ? " first" : index === marks.length - 1 ? " last" : "";
+      const tick = el("span", { className: "tick" });
+      const text = el("span", { className: `tick-label ${side}${edge}`, textContent: String(mark.year) });
+      tick.style.left = text.style.left = mark.at;
+      track.append(tick, text);
+    });
+    const axis = el("div", { className: "axis" }, track);
+    axis.setAttribute("aria-hidden", "true");
+    return axis;
+  }
+
+  // a facet that lists every value is unrestricted, so only narrower scopes get a chip; a facet
+  // filtered to one value is already known to the reader, so its chips would only repeat it
   function scopeChips(ruling) {
     const chips = [];
     for (const facet of active.facets) {
       if (!["gender", "culture", "rank"].includes(facet.key)) continue;
+      if (state().selected[facet.key].size === 1) continue;
       const values = ruling.f[facet.key];
       if (values.length === facet.options.length) continue;
       for (const value of values) {
@@ -284,7 +327,7 @@
     const [first] = rulings;
     const [rating] = first.f.rating;
     const allOverridden = rulings.every((ruling) => ruling.overridden);
-    const restricted = first.f.restriction?.[0] === "restricted";
+    const restricted = first.f.restriction?.[0] === "restricted" && state().selected.restriction?.size !== 1;
     return el(
       "li",
       { className: `ruling rating-${rating}${allOverridden ? " overridden" : ""}` },
@@ -324,8 +367,8 @@
   function renderLegend() {
     const facet = active.facets.find((f) => f.key === "period");
     if (!facet) return null;
-    const entries = facet.options.map((o) => `${initials(o.label)} ${o.label} ${o.hint}`);
-    return el("p", { className: "strip-legend", textContent: `Period strip: ${entries.join(" · ")}` });
+    const entries = facet.options.map((o) => `${o.label} ${o.hint}`);
+    return el("p", { className: "strip-legend", textContent: `Periods: ${entries.join(" · ")}` });
   }
 
   function render() {
@@ -348,13 +391,13 @@
         categories.indexOf(a.item.category) - categories.indexOf(b.item.category) || a.best - b.best,
     );
 
-    summary.textContent = `Showing ${cards.length} of ${active.itemCount} items (${rulingCount} rulings)`;
+    summary.textContent = `Showing ${cards.length} of ${active.itemCount} items (${rulingCount} ${rulingCount === 1 ? "ruling" : "rulings"})`;
     const nodes = [];
     if (active.note) nodes.push(el("p", { className: "section-note", textContent: active.note }));
     if (!cards.length) {
       nodes.push(el("p", { className: "empty", textContent: "No items match these filters. Try removing one." }));
     } else {
-      nodes.push(renderLegend());
+      nodes.push(renderLegend(), renderAxis());
       let category = null;
       for (const card of cards) {
         if (card.item.category !== category) {

@@ -79,10 +79,13 @@ Ruling keys (all inside `{ }`, separated by commas):
 | `info` | optional: the variant this ruling is about (material, style, size, how it is worn), such as `Leather; buckled` |
 | `genders` | clothing only: `all`, or a list such as `[women]` |
 | `periods` | clothing, wargear and wic only: `all`, or a list of `very early`, `early`, `mid`, `late`, `very late`, `angevin` |
+| `dates` | optional exact years that narrow `periods`: a range such as `1150-1215`, a single year such as `1066`, or a list `[793-850, 950-1000]`. Years are inclusive and must be between 793 and 1215. Without `periods`, the whole span is the starting point |
 | `cultures` | list of `english`, `viking`, `norman` (`E`, `V`, `N` also work). Leave out if open to everyone |
 | `ranks` | list of `rich`, `poor` (`average` too). Leave out if open to everyone |
 | `restricted` | `true` for the PDF's [R]; leave out otherwise |
 | `note` | extra comment shown beneath the item, such as `after 1/1/2017` |
+
+Use `dates` when a ruling starts or stops part-way through a period, such as "after 1150" (`dates: 1150-1215`). The timeline draws the exact years, and the period filter matches any ruling whose years overlap the period you tick.
 
 When the same item has different ratings in different periods, for different cultures or for different variants, add a ruling for each. Give each distinct rating and variant once and list every period it covers, rather than repeating it.
 

@@ -10,7 +10,7 @@
   rulings:
     - {rating: encouraged, info: Open faced, genders: [women], periods: [angevin]}
     - {rating: encouraged, info: 'Over a cap, headscarf or wide headband; shows the throat', genders: [women], periods: all}
-    - {rating: optional, info: Open faced, genders: [women], periods: [very-late], note: '>1150AD'}
+    - {rating: optional, info: Open faced, genders: [women], periods: [very-late], dates: 1150-1215}
     - {rating: optional, info: Worn over decorative headband, genders: [women], periods: [mid], ranks: [rich]}
     - {rating: allowable, info: With long tails, genders: [women], periods: [early, mid, late, very-late, angevin], cultures: [english], ranks: [rich]}
     - {rating: allowable, info: With long tails, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman], ranks: [rich]}
@@ -235,11 +235,11 @@
     - {rating: encouraged, info: Tight or loose, genders: [women], periods: all}
     - {rating: optional, info: Dress; to mid forearm, genders: [women], periods: all}
     - {rating: optional, info: Looser fitting, genders: [women], periods: [angevin]}
-    - {rating: optional, info: Tight, genders: [women], periods: [very-late], note: '>1150AD'}
+    - {rating: optional, info: Tight, genders: [women], periods: [very-late], dates: 1150-1215}
     - {rating: allowable, info: Loose, genders: [men], periods: [angevin]}
     - {rating: allowable, info: Rucked, genders: [women], periods: [angevin]}
     - {rating: allowable, info: Tight, genders: [women], periods: [mid, late]}
-    - {rating: allowable, info: Tight, genders: [women], periods: [very-late], note: <1150AD}
+    - {rating: allowable, info: Tight, genders: [women], periods: [very-late], dates: 793-1150}
     - {rating: allowable, info: Tight; with no rucking, genders: [men], periods: [mid, late, very-late]}
     - {rating: allowable, info: Tight; with rucking, genders: [men], periods: [angevin]}
     - {rating: unacceptable, info: Different coloured, genders: all, periods: all}
@@ -539,7 +539,7 @@
     - {rating: optional, info: Pinned with metal or bone pin, genders: [men], periods: [mid, late, very-late, angevin]}
     - {rating: optional, info: Pinned with metal or bone pin or metal penannular, genders: [men], periods: [very-early, early], cultures: [viking]}
     - {rating: optional, info: 'Pinned with ringed pin, penannular', genders: [women], periods: all}
-    - {rating: optional, info: Pinned with trefoil, genders: [women], periods: [very-early], cultures: [viking], note: '>850AD'}
+    - {rating: optional, info: Pinned with trefoil, genders: [women], periods: [very-early], cultures: [viking], dates: 850-1215}
     - {rating: optional, info: With tassels, genders: [men], periods: [very-early, early, mid]}
     - {rating: allowable, info: Circular, genders: [men], periods: [late]}
     - {rating: allowable, info: Hooded, genders: [women], periods: [very-early, early]}

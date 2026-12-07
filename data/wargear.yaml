@@ -62,7 +62,7 @@
 - name: Full face helm
   category: helm
   rulings:
-    - {rating: optional, periods: [very-late], note: after 1150AD}
+    - {rating: optional, periods: [very-late], dates: 1150-1215}
 - name: Bucket helm
   category: helm
   rulings:
@@ -176,7 +176,7 @@
 - name: Mailed arm/leg protection or long sleeves & hood
   category: armour
   rulings:
-    - {rating: allowable, periods: [late], ranks: [rich], note: post 1066AD}
+    - {rating: allowable, periods: [late], ranks: [rich], dates: 1066-1215}
 - name: Mittens
   category: armour
   rulings:
@@ -278,7 +278,7 @@
     - {rating: encouraged, info: Flat top, periods: [angevin], ranks: [rich], note: K}
     - {rating: encouraged, info: With boss, periods: [late, very-late]}
     - {rating: encouraged, info: Without boss, periods: [angevin]}
-    - {rating: optional, info: Flat top, periods: [very-late], note: after 1150AD}
+    - {rating: optional, info: Flat top, periods: [very-late], dates: 1150-1215}
     - {rating: optional, info: Flat top; with boss, periods: [angevin]}
     - {rating: optional, info: Painted with zoomorphic design, periods: [late], cultures: [norman], ranks: [rich]}
     - {rating: optional, info: With boss, periods: [angevin]}
@@ -509,7 +509,7 @@
 - name: Broadaxe
   category: other
   rulings:
-    - {rating: encouraged, info: Dane axe, periods: [mid], cultures: [english, viking], note: post 1016AD}
+    - {rating: encouraged, info: Dane axe, periods: [mid], cultures: [english, viking], dates: 1016-1215}
     - {rating: encouraged, info: Dane axe, periods: [late, very-late, angevin]}
     - {rating: unacceptable, info: Dane axe, periods: [very-early, early]}
 - name: Axe ring

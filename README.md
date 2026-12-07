@@ -35,6 +35,7 @@ Tests: `.venv/bin/python -m pytest`.
 - **Normalised once, at build time.** An omitted `cultures` or `ranks`, or `all` in `periods`/`genders`, expands to the full value set in `guide/rules.py`. The client then filters by plain set intersection (OR within a facet, AND across facets) with no special cases.
 - **Tabs and facets are data-driven.** Each section is a tab with its own filters, rendered from definitions embedded in the page, so taxonomy changes need no JavaScript change. A section's `facets` also decide whether its rulings may have `genders` and `periods`.
 - **Item cards.** The explorer shows one card per item with all matching rulings beneath it, each with a six-cell period strip. Rulings with the same rating, variant, note and restriction share one row, with one stacked strip per scope (e.g. Norman on one line, English and Viking on the next). A ruling counts as overridden when, for every scope point it covers inside the current filters, a narrower ruling of the same variant gives a different rating.
+- **Exact dates.** A ruling may carry `dates` (inclusive year ranges) that narrow its `periods`. The build keeps the trimmed ranges for the timeline and the periods they overlap for the filter, so period filtering uses overlap.
 - **Filter state lives in the query string**, so prose pages can link to pre-filtered views.
 - **Data is inlined** in the explorer page as JSON, avoiding a fetch that would break on `file://` or under a sub-path.
 

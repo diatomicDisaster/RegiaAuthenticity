@@ -13,6 +13,7 @@
   --unacceptable: #a11d2e;
 
   --measure: 44rem;
+  --strip-w: 16rem;
   --radius: 0.5rem;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-display: ui-serif, "Iowan Old Style", Georgia, serif;
@@ -232,28 +233,36 @@ main { padding-block: 2rem 4rem; }
 .ruling.overridden .badge, .ruling.overridden .ruling-info, .ruling.overridden .line { opacity: 0.45; }
 .ruling.overridden .ruling-info { text-decoration: line-through; }
 
-/* period strip: one cell per period, filled where the ruling applies */
-.strip { display: inline-flex; gap: 2px; }
-.cell {
-  display: inline-grid;
-  place-items: center;
-  width: 1.7rem;
-  height: 1.35rem;
-  border: 1px solid var(--border);
-  border-radius: 0.25rem;
-  color: var(--muted);
-  font-size: 0.65rem;
-  font-weight: 600;
-  opacity: 0.55;
+/* period strip: a proportional timeline, filled where the ruling applies */
+.strip { position: relative; display: block; flex: none; width: var(--strip-w); height: 1.1rem; border-bottom: 2px solid var(--border); }
+.seg { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--border); }
+.seg.on { background: var(--c); border-left-color: var(--surface); }
+.seg.chosen { outline: 2px solid var(--text); outline-offset: -2px; }
+
+/* shared axis: boundary years above and below the line, aligned with the strips */
+.axis {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.25rem;
+  padding: 0.1rem calc(0.9rem + 1px) 0.1rem 0;
+  background: var(--bg);
 }
-.cell.on { background: var(--c); border-color: var(--c); color: var(--bg); opacity: 1; }
-.cell.chosen { outline: 2px solid var(--text); outline-offset: 1px; opacity: 1; }
+.axis-track { position: relative; flex: none; width: var(--strip-w); height: 2.6rem; }
+.axis-line { position: absolute; left: 0; right: 0; top: 1.3rem; border-top: 2px solid var(--muted); }
+.tick { position: absolute; top: 1.05rem; height: 0.55rem; border-left: 1px solid var(--muted); }
+.tick-label { position: absolute; font-size: 0.72rem; line-height: 1; color: var(--muted); white-space: nowrap; transform: translateX(-50%); }
+.tick-label.above { top: 0.2rem; }
+.tick-label.below { top: 1.75rem; }
+.tick-label.first { transform: none; }
+.tick-label.last { transform: translateX(-100%); }
 .strip-legend { margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--muted); }
 .specific { margin-top: 1rem; }
 
 @media (max-width: 40rem) {
   .ruling { grid-template-columns: 1fr; }
+  :root { --strip-w: 11rem; }
   .lines, .ruling-note, .overridden-label { grid-column: 1; }
-  .lines { justify-items: start; }
-  .line { justify-content: flex-start; }
 }

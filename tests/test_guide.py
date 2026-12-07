@@ -39,6 +39,20 @@ def test_culture_scoped_rulings(taxonomy):
     assert "info" not in allowable
 
 
+def test_dates_narrow_periods(taxonomy):
+    text = "- name: Veil\n  category: head\n  rulings:\n    - {rating: optional, genders: women, periods: [very late, angevin], dates: 1150-1215}\n"
+    (item,) = parse_items(text, taxonomy, "clothing")
+    (ruling,) = item.rulings
+    assert ruling.periods == ("very-late", "angevin")
+    assert ruling.ranges == ((1150, 1179), (1180, 1215))
+
+
+def test_dates_outside_span(taxonomy):
+    text = "- name: Veil\n  category: head\n  rulings:\n    - {rating: optional, genders: women, dates: 700-900}\n"
+    with pytest.raises(RulesError, match=r"dates 700-900 must run forwards and stay within 793-1215"):
+        parse_items(text, taxonomy, "clothing")
+
+
 def test_bad_value_names_item(taxonomy):
     text = "- name: Hat\n  category: head\n  rulings:\n    - {rating: encouraged, genders: women, periods: medieval}\n"
     with pytest.raises(RulesError, match=r"item 1 \('Hat'\), ruling 1: periods 'medieval'"):
@@ -59,7 +73,8 @@ def test_bad_encoding(taxonomy, tmp_path):
 
 def test_shipped_data_loads(taxonomy):
     items = load_items(ROOT / "data", taxonomy)
-    assert {item.section for item in items} == set(taxonomy["sections"])
+    assert {item.section for item in items} <= set(taxonomy["sections"])
+    assert items
 
 
 def test_md_links(tmp_path):

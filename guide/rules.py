@@ -4,7 +4,9 @@ A section file is a list of items, one per thing (a single "Belt"). Each item ha
 (plus optional ``group``), a ``category`` and one or more ``rulings``. A ruling gives a rating
 together with the scope (genders, periods, cultures, ranks) in which it holds and, optionally,
 an ``info`` naming the variant it is about ("Leather; buckled"), so the same item can be Optional
-for Vikings and Allowable for the English, and one variant can differ from another.
+for Vikings and Allowable for the English, and one variant can differ from another. Optional
+``dates`` (inclusive year ranges such as ``1150-1215``) narrow the ruling's ``periods`` to an exact
+window; ``periods`` that the window does not touch are dropped.
 
 Every scope is expanded to an explicit tuple of keys, so consumers match by set intersection
 with no special cases. An omitted ``cultures`` or ``ranks`` means "no restriction", and ``all``
@@ -21,7 +23,7 @@ from pathlib import Path
 import yaml
 
 ITEM_KEYS = ("name", "category", "group", "rulings")
-RULING_KEYS = ("rating", "info", "genders", "periods", "cultures", "ranks", "restricted", "note")
+RULING_KEYS = ("rating", "info", "genders", "periods", "dates", "cultures", "ranks", "restricted", "note")
 RESTRICTED_SPELLINGS = {"r", "restricted", "yes", "y", "true"}
 
 # Derived from the `restricted` key rather than stored, so it has no taxonomy entry.
@@ -48,6 +50,7 @@ class Ruling:
     ranks: tuple[str, ...]
     restricted: bool
     note: str
+    ranges: tuple[tuple[int, int], ...] = ()
 
 
 @dataclass(frozen=True)
@@ -152,6 +155,46 @@ class _ItemParser:
             self._error(where, f"{key} is not used in the {self.section} section; remove it")
         return tuple(everything)
 
+    def _dates(self, where, value):
+        """Parses ``dates`` into inclusive (start, end) years inside the guide's span."""
+        periods = self.taxonomy["periods"].values()
+        span = (min(p["start"] for p in periods), max(p["end"] for p in periods))
+        found = []
+        for piece in value if isinstance(value, list) else [value]:
+            if isinstance(piece, int) and not isinstance(piece, bool):
+                low = high = piece
+            elif isinstance(piece, str) and (match := re.fullmatch(r"\s*(\d{3,4})\s*(?:[-–]\s*(\d{3,4})\s*)?", piece)):
+                low, high = int(match[1]), int(match[2] or match[1])
+            else:
+                self._error(where, f"dates {piece!r} must look like 1150-1215 or a single year")
+                continue
+            if low > high or low < span[0] or high > span[1]:
+                self._error(where, f"dates {low}-{high} must run forwards and stay within {span[0]}-{span[1]}")
+                continue
+            found.append((low, high))
+        return found
+
+    def _windows(self, where, periods, dates):
+        """Returns the periods a ruling touches and the year ranges it covers, one per period piece."""
+        if "period" not in self.facets:
+            return periods, ()
+        touched, ranges = [], []
+        for key, period in self.taxonomy["periods"].items():
+            if key not in periods:
+                continue
+            start, end = period["start"], period["end"]
+            pieces = (
+                [(start, end)]
+                if dates is None
+                else [(max(start, low), min(end, high)) for low, high in dates if max(start, low) <= min(end, high)]
+            )
+            if pieces:
+                touched.append(key)
+                ranges += pieces
+        if dates and not ranges:
+            self._error(where, "dates do not overlap any of the listed periods")
+        return tuple(touched), tuple(ranges)
+
     def ruling(self, where, entry):
         taxonomy = self.taxonomy
         if not isinstance(entry, dict):
@@ -165,15 +208,27 @@ class _ItemParser:
             restricted = str(restricted).lower() in RESTRICTED_SPELLINGS
             if not restricted:
                 self._error(where, f"restricted {entry['restricted']!r} must be true or false")
+        dates = None
+        if "dates" in entry:
+            if "period" not in self.facets:
+                self._error(where, f"dates is not used in the {self.section} section; remove it")
+            else:
+                dates = self._dates(where, entry["dates"])
+        if dates is not None and "periods" not in entry:
+            periods = tuple(taxonomy["periods"])
+        else:
+            periods = self._scope(where, entry, "period", "periods", "periods", taxonomy["periods"])
+        periods, ranges = self._windows(where, periods, dates)
         return Ruling(
             rating=self.single(where, "rating", entry.get("rating"), self.vocab["ratings"]),
             info=self.text(where, "info", entry.get("info")),
             genders=self._scope(where, entry, "gender", "genders", "genders", taxonomy["genders"]),
-            periods=self._scope(where, entry, "period", "periods", "periods", taxonomy["periods"]),
+            periods=periods,
             cultures=self.many(where, "cultures", entry.get("cultures"), self.vocab["cultures"], taxonomy["cultures"], required=False),
             ranks=self.many(where, "ranks", entry.get("ranks"), self.vocab["ranks"], taxonomy["ranks"], required=False),
             restricted=restricted,
             note=self.text(where, "note", entry.get("note")),
+            ranges=ranges,
         )
 
     def item(self, number, entry):
@@ -239,11 +294,17 @@ def load_section(path, taxonomy, section):
 
 
 def load_items(data_dir, taxonomy):
-    """Loads ``<section>.yaml`` for every section, reporting the problems of all files together."""
+    """Loads ``<section>.yaml`` for every section that has a file, reporting all problems together.
+
+    A section without a file has no tab.
+    """
     items, problems = [], []
     for section in taxonomy["sections"]:
+        path = Path(data_dir) / f"{section}.yaml"
+        if not path.exists():
+            continue
         try:
-            items += load_section(Path(data_dir) / f"{section}.yaml", taxonomy, section)
+            items += load_section(path, taxonomy, section)
         except RulesError as exc:
             problems += exc.problems
     if problems:
@@ -251,13 +312,15 @@ def load_items(data_dir, taxonomy):
     return items
 
 
-def _options(entries, *, hint=None):
+def _options(entries, *, hint=None, extra=None):
     options = []
     for key, entry in entries.items():
         label = entry if isinstance(entry, str) else entry["label"]
         option = {"value": key, "label": label}
         if hint and not isinstance(entry, str):
             option["hint"] = hint(entry)
+        if extra and not isinstance(entry, str):
+            option.update(extra(entry))
         options.append(option)
     return options
 
@@ -267,7 +330,11 @@ def build_facets(taxonomy, section):
     definitions = {
         "period": (
             "Period",
-            _options(taxonomy["periods"], hint=lambda p: f"{p['start']}–{p['end']}"),
+            _options(
+                taxonomy["periods"],
+                hint=lambda p: f"{p['start']}–{p['end']}",
+                extra=lambda p: {"start": p["start"], "end": p["end"]},
+            ),
         ),
         "gender": ("Gender", _options(taxonomy["genders"])),
         "category": ("Category", _options(taxonomy["sections"][section]["categories"])),
@@ -295,6 +362,8 @@ def _ruling_json(ruling, keys):
         "restriction": ["restricted" if ruling.restricted else "unrestricted"],
     }
     out = {"f": {key: values[key] for key in keys if key in values}}
+    if "period" in keys:
+        out["r"] = [list(span) for span in ruling.ranges]
     for key, value in (("info", ruling.info), ("note", ruling.note)):
         if value:
             out[key] = value
@@ -310,6 +379,8 @@ def to_payload(items, taxonomy):
     default_hints = {key: rating["hint"] for key, rating in taxonomy["ratings"].items()}
     tabs = []
     for key, section in taxonomy["sections"].items():
+        if not any(item.section == key for item in items):
+            continue
         facets = build_facets(taxonomy, key)
         keys = [facet["key"] for facet in facets]
         tabs.append(
