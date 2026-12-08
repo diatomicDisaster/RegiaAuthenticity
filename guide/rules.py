@@ -12,15 +12,21 @@ Rulings about one variant can be nested under it: an entry with a ``rulings`` li
 shared scope once, and each nested ruling adds its ``rating`` and its own scope. Nesting is flattened on load, so
 the rest of the pipeline sees only plain rulings.
 
+An ``info`` can link to other items of the same section: ``[cap]`` links to the item named "Cap" and
+``[wide headband](Headband)`` links to "Headband" under another label. Where a name is shared by
+several items, the target is qualified as ``category: name`` or ``category: group: name``. Every link must
+resolve to exactly one item, so renaming an item breaks the build instead of leaving a dead link.
+
 Every scope is expanded to an explicit tuple of keys, so consumers match by set intersection
 with no special cases. An omitted ``cultures`` or ``ranks`` means "no restriction", and ``all``
-in ``periods`` or ``genders`` stands for every value. A section whose ``facets`` omit ``gender``
+stands for every value. A section whose ``facets`` omit ``gender``
 or ``period`` has no such key and applies to all values.
 """
 
 import json
 import re
 import tomllib
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -28,6 +34,8 @@ import yaml
 
 ITEM_KEYS = ("name", "category", "group", "rulings")
 RULING_KEYS = ("rating", "info", "genders", "periods", "dates", "cultures", "ranks", "restricted", "note")
+# [label] links to the item of that name; [label](target) links to another item (see resolve_link)
+LINK_PATTERN = re.compile(r"\[([^\[\]]+)\](?:\(([^()]*)\))?")
 RESTRICTED_SPELLINGS = {"r", "restricted", "yes", "y", "true"}
 
 # Derived from the `restricted` key rather than stored, so it has no taxonomy entry.
@@ -55,6 +63,8 @@ class Ruling:
     restricted: bool
     note: str
     ranges: tuple[tuple[int, int], ...] = ()
+    # ``info`` split into plain text and (label, target) links; empty when ``info`` has no links
+    parts: tuple = ()
 
 
 @dataclass(frozen=True)
@@ -68,6 +78,54 @@ class Item:
 
 def slugify(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def qualified(item):
+    """The unambiguous spelling of an item as a link target."""
+    return ": ".join(filter(None, [item.category, item.group, item.name]))
+
+
+def resolve_link(target, items, categories):
+    """Returns ``(item, None)`` for the one item ``target`` names, else ``(None, problem)``.
+
+    A bare name matches by name alone; ``category: name`` matches an item with no group and
+    ``category: group: name`` one with that group. ``categories`` maps spellings to category keys.
+    """
+    *qualifiers, name = (piece.strip().lower() for piece in target.split(":"))
+    if len(qualifiers) > 2 or not name:
+        return None, f"link target {target!r} must look like 'name', 'category: name' or 'category: group: name'"
+
+    def fits(item):
+        if item.name.lower() != name:
+            return False
+        if not qualifiers:
+            return True
+        group = qualifiers[1] if len(qualifiers) == 2 else ""
+        return categories.get(slugify(qualifiers[0])) == item.category and item.group.lower() == group
+
+    found = [item for item in items if fits(item)]
+    if len(found) == 1:
+        return found[0], None
+    if not found:
+        return None, f"link target {target!r} matches no item in this file; check the spelling"
+    return None, f"link target {target!r} matches several items; use one of: {'; '.join(map(qualified, found))}"
+
+
+def item_key(item):
+    return (item.category, item.name.lower(), item.group.lower())
+
+
+def item_ids(items):
+    """Maps each item's key to a URL-safe id: its name, qualified by category and group only when names clash."""
+    clashes = Counter(slugify(item.name) for item in items)
+
+    def make(item):
+        name = slugify(item.name)
+        if clashes[name] == 1:
+            return name
+        return "-".join(filter(None, [slugify(item.category), slugify(item.group), name]))
+
+    return {item_key(item): make(item) for item in items}
 
 
 def load_taxonomy(path):
@@ -101,6 +159,7 @@ class _ItemParser:
         }
         self.categories = _aliases(taxonomy["sections"][section]["categories"])
         self.seen = {}
+        self.links = []
 
     def _error(self, where, message):
         self.errors.append(f"{self.section}.yaml: {where}: {message}")
@@ -199,6 +258,31 @@ class _ItemParser:
             self._error(where, "dates do not overlap any of the listed periods")
         return tuple(touched), tuple(ranges)
 
+    def _info(self, where, text):
+        """Splits ``info`` into plain text and links, recording each link target for later checking."""
+        if not LINK_PATTERN.search(text):
+            return text, ()
+        parts, position = [], 0
+        for match in LINK_PATTERN.finditer(text):
+            if match.start() > position:
+                parts.append(text[position : match.start()])
+            label = match[1].strip()
+            target = (match[2] if match[2] is not None else label).strip()
+            self.links.append((where, target))
+            parts.append((label, target))
+            position = match.end()
+        if position < len(text):
+            parts.append(text[position:])
+        plain = "".join(part if isinstance(part, str) else part[0] for part in parts)
+        return plain, tuple(parts)
+
+    def check_links(self, items):
+        """Reports every link whose target does not name exactly one item."""
+        for where, target in self.links:
+            _, problem = resolve_link(target, items, self.categories)
+            if problem:
+                self._error(where, problem)
+
     def ruling(self, where, entry):
         taxonomy = self.taxonomy
         if not isinstance(entry, dict):
@@ -223,9 +307,10 @@ class _ItemParser:
         else:
             periods = self._scope(where, entry, "period", "periods", "periods", taxonomy["periods"])
         periods, ranges = self._windows(where, periods, dates)
+        info, parts = self._info(where, self.text(where, "info", entry.get("info")))
         return Ruling(
             rating=self.single(where, "rating", entry.get("rating"), self.vocab["ratings"]),
-            info=self.text(where, "info", entry.get("info")),
+            info=info,
             genders=self._scope(where, entry, "gender", "genders", "genders", taxonomy["genders"]),
             periods=periods,
             cultures=self.many(where, "cultures", entry.get("cultures"), self.vocab["cultures"], taxonomy["cultures"], required=False),
@@ -233,6 +318,7 @@ class _ItemParser:
             restricted=restricted,
             note=self.text(where, "note", entry.get("note")),
             ranges=ranges,
+            parts=parts,
         )
 
     def _expand(self, where, rulings):
@@ -302,6 +388,7 @@ def parse_items(text, taxonomy, section):
         raise RulesError([f"{section}.yaml: the file must be a list of items, each starting with '- name:'"])
     parser = _ItemParser(taxonomy, section)
     items = [item for number, entry in enumerate(entries, start=1) if (item := parser.item(number, entry))]
+    parser.check_links(items)
     if parser.errors:
         raise RulesError(parser.errors)
     categories = list(taxonomy["sections"][section]["categories"])
@@ -380,7 +467,7 @@ def build_facets(taxonomy, section):
     ]
 
 
-def _ruling_json(ruling, keys):
+def _ruling_json(ruling, keys, link_id=None):
     values = {
         "period": list(ruling.periods),
         "gender": list(ruling.genders),
@@ -395,6 +482,8 @@ def _ruling_json(ruling, keys):
     for key, value in (("info", ruling.info), ("note", ruling.note)):
         if value:
             out[key] = value
+    if ruling.parts:
+        out["parts"] = [part if isinstance(part, str) else [part[0], link_id(part[1])] for part in ruling.parts]
     return out
 
 
@@ -411,6 +500,14 @@ def to_payload(items, taxonomy):
             continue
         facets = build_facets(taxonomy, key)
         keys = [facet["key"] for facet in facets]
+        members = [item for item in items if item.section == key]
+        ids = item_ids(members)
+        categories = _aliases(section["categories"])
+
+        def link_id(target, members=members, ids=ids, categories=categories):
+            found, _ = resolve_link(target, members, categories)
+            return ids[item_key(found)]
+
         tabs.append(
             {
                 "key": key,
@@ -420,13 +517,13 @@ def to_payload(items, taxonomy):
                 "facets": facets,
                 "items": [
                     {
+                        "id": ids[item_key(item)],
                         "name": item.name,
                         "category": item.category,
                         **({"group": item.group} if item.group else {}),
-                        "rulings": [_ruling_json(ruling, keys) for ruling in item.rulings],
+                        "rulings": [_ruling_json(ruling, keys, link_id) for ruling in item.rulings],
                     }
-                    for item in items
-                    if item.section == key
+                    for item in members
                 ],
             }
         )

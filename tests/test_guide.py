@@ -73,6 +73,37 @@ def test_nested_errors(taxonomy, old, new, fragment):
         parse_items(NESTED.replace(old, new, 1), taxonomy, "clothing")
 
 
+LINKED = (
+    "- name: Wimple\n"
+    "  category: head\n"
+    "  rulings:\n"
+    "    - {rating: optional, info: 'Over a [cap] or [wide headband](Headband)', genders: [women], periods: all}\n"
+    "- {name: Cap, category: head, rulings: [{rating: optional, genders: all, periods: all}]}\n"
+    "- {name: Headband, category: head, rulings: [{rating: optional, genders: all, periods: all}]}\n"
+)
+
+
+def test_links_resolve(taxonomy):
+    payload = to_payload(parse_items(LINKED, taxonomy, "clothing"), taxonomy)
+    (ruling,) = payload["tabs"][0]["items"][0]["rulings"]
+    assert ruling["info"] == "Over a cap or wide headband"
+    assert ruling["parts"] == ["Over a ", ["cap", "cap"], " or ", ["wide headband", "headband"]]
+
+
+def test_link_ids_qualified(taxonomy):
+    text = LINKED + "- {name: Cap, category: legs, rulings: [{rating: optional, genders: all, periods: all}]}\n"
+    with pytest.raises(RulesError, match="head: Cap; legs: Cap"):
+        parse_items(text, taxonomy, "clothing")
+    qualified = text.replace("[cap]", "[cap](legs: Cap)")
+    ids = [item["id"] for item in to_payload(parse_items(qualified, taxonomy, "clothing"), taxonomy)["tabs"][0]["items"]]
+    assert ids == ["wimple", "head-cap", "headband", "legs-cap"]
+
+
+def test_link_unknown_target(taxonomy):
+    with pytest.raises(RulesError, match="item 1 .*'Wimple'.*matches no item"):
+        parse_items(LINKED.replace("(Headband)", "(Nowhere)"), taxonomy, "clothing")
+
+
 def test_dates_narrow_periods(taxonomy):
     text = "- name: Veil\n  category: head\n  rulings:\n    - {rating: optional, genders: women, periods: [very late, angevin], dates: 1150-1215}\n"
     (item,) = parse_items(text, taxonomy, "clothing")

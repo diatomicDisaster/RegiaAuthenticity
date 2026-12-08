@@ -1,7 +1,7 @@
 - name: Wimple
   category: head
   rulings:
-    - info: Over a cap, headscarf or wide headband
+    - info: Over a [cap], [headscarf] or wide [headband]
       genders: [women]
       rulings:
         - {rating: allowable, periods: [very-early], cultures: [english]}
@@ -12,7 +12,7 @@
 - name: Veil
   category: head
   rulings:
-    - {rating: encouraged, info: 'Over a cap, headscarf or wide headband', genders: [women], periods: all}
+    - {rating: encouraged, info: 'Over a [cap], [headscarf] or wide [headband]', genders: [women], periods: all}
     - {rating: encouraged, info: Shows the throat, genders: [women], periods: all}
     - info: Open faced
       genders: [women]

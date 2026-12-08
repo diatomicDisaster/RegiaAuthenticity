@@ -43,7 +43,7 @@ Name the tab, then add filters, separating several values with commas:
 [Early-period helms](kit-tables.md?tab=wargear&period=early&category=helm)
 ```
 
-`tab` is `clothing`, `wargear`, `food` or `wic` (clothing if omitted). The other names are `period`, `gender`, `category`, `rating`, `culture`, `rank`, `restriction` and `q` (free-text search); each tab accepts only the filters it shows. Values are the ones listed below.
+`tab` is `clothing`, `wargear`, `food` or `wic` (clothing if omitted). The other names are `period`, `gender`, `category`, `rating`, `culture`, `rank`, `restriction`, `item` (the id of an item to pin and scroll to) and `q` (free-text search); each tab accepts only the filters it shows. Values are the ones listed below.
 
 ## The kit tables (`data/*.yaml`)
 
@@ -105,6 +105,14 @@ When the same item has different ratings in different periods, for different cul
 ```
 
 `rating` goes only on nested rulings and `info` only on the variant; nesting is one level deep. Plain and nested rulings can be mixed in one item. Nesting only saves repetition: the explorer shows every ruling with the same `info`, `note` and restriction in one row, with one timeline per who-it-applies-to, coloured by rating.
+
+**Links.** Words in an `info` can link to another item in the same file. Write `[cap]` for the item named `Cap`, or `[wide headband](Headband)` to show different words:
+
+```yaml
+- {rating: optional, info: 'Over a [cap], [headscarf] or wide [headband]', genders: [women], periods: all}
+```
+
+Names match case-insensitively and must match a whole item name (write `[caps](Cap)` for plurals). When several items share a name, qualify it as `category: name` or, for an item with a `group`, `category: group: name`: `[tie](head: Tie)`. A link that matches no item, or several, stops the build with the item and ruling to fix. Links stay within one tab, and `[` `]` are reserved in `info` for this. Clicking a link scrolls to the item; if the current filters hide it, it is pinned above the results until you click *Unpin*.
 
 Categories by file:
 

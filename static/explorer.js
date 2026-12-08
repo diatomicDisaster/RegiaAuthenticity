@@ -9,7 +9,7 @@
   const states = Object.fromEntries(
     tabs.map((tab) => [
       tab.key,
-      { q: "", specific: false, selected: Object.fromEntries(tab.facets.map((f) => [f.key, new Set()])) },
+      { q: "", specific: false, item: null, selected: Object.fromEntries(tab.facets.map((f) => [f.key, new Set()])) },
     ]),
   );
   let active = tabs[0];
@@ -31,6 +31,7 @@
     );
     tab.ratingOrder = tab.facets.find((f) => f.key === "rating").options.map((o) => o.value);
     tab.itemCount = tab.items.length;
+    tab.itemsById = new Map(tab.items.map((item) => [item.id, item]));
     for (const item of tab.items) {
       item.haystack = fold([item.name, item.group].join(" "));
       for (const ruling of item.rulings) ruling.haystack = fold([ruling.info, ruling.note].join(" "));
@@ -95,6 +96,7 @@
     active = byKey[params.get("tab")] ?? tabs[0];
     state().q = params.get("q") ?? "";
     state().specific = params.get("specific") === "1";
+    state().item = active.itemsById.has(params.get("item")) ? params.get("item") : null;
     for (const { key } of active.facets) {
       const wanted = (params.get(key) ?? "").split(",").filter((value) => active.options[key].has(value));
       state().selected[key] = new Set(wanted);
@@ -106,6 +108,7 @@
     if (active !== tabs[0]) params.set("tab", active.key);
     if (state().q) params.set("q", state().q);
     if (state().specific) params.set("specific", "1");
+    if (state().item) params.set("item", state().item);
     for (const { key } of active.facets) {
       if (state().selected[key].size) params.set(key, [...state().selected[key]].join(","));
     }
@@ -412,6 +415,17 @@
 
   const bestRating = (rulings) => Math.min(...rulings.map(ratingIndex));
 
+  // an info with links is rendered from its parts; the link targets are items of the same tab
+  function infoNodes(ruling) {
+    return (ruling.parts ?? [ruling.info ?? ""]).map((part) => {
+      if (typeof part === "string") return part;
+      const [text, id] = part;
+      const link = el("a", { className: "xref", href: `?tab=${active.key}&item=${id}`, textContent: text });
+      link.dataset.item = id;
+      return link;
+    });
+  }
+
   function renderRow(rulings) {
     const [first] = rulings;
     const ratings = ratingsOf(rulings);
@@ -424,7 +438,8 @@
       { className: classes.filter(Boolean).join(" ") },
       el(
         "span",
-        { className: "ruling-info", textContent: first.info ?? "" },
+        { className: "ruling-info" },
+        ...infoNodes(first),
         restricted && el("span", { className: "chip chip-restricted", textContent: "Restricted" }),
         !hasPeriods() && badge(ratings[0]),
       ),
@@ -434,19 +449,23 @@
     );
   }
 
-  function renderCard({ item, rulings }) {
+  // The linked item is highlighted; when the filters hide it, it is pinned above the results.
+  function renderCard({ item, rulings }, hidden = false) {
+    const linked = state().item === item.id;
     const rows = groupRulings(rulings).sort(
       (a, b) => bestRating(a) - bestRating(b) || (a[0].info ?? "").localeCompare(b[0].info ?? ""),
     );
     return el(
       "article",
-      { className: "card" },
+      { className: linked ? "card linked" : "card", id: `item-${item.id}` },
       el(
         "header",
         { className: "card-head" },
         item.group && el("span", { className: "item-group", textContent: `${item.group}:` }),
         el("h4", { className: "card-name", textContent: item.name }),
+        linked && el("button", { type: "button", className: "unpin", textContent: "Unpin" }),
       ),
+      hidden && el("p", { className: "pin-note", textContent: "Shown because you followed a link. It does not match the current filters." }),
       el("ul", { className: "rulings" }, ...rows.map(renderRow)),
     );
   }
@@ -487,23 +506,33 @@
     );
 
     summary.textContent = `Showing ${cards.length} of ${active.itemCount} items (${rulingCount} ${rulingCount === 1 ? "ruling" : "rulings"})`;
+    const pinned = state().item && !cards.some((card) => card.item.id === state().item) ? active.itemsById.get(state().item) : null;
     const nodes = [];
     if (active.note) nodes.push(el("p", { className: "section-note", textContent: active.note }));
-    if (!cards.length) {
-      nodes.push(el("p", { className: "empty", textContent: "No items match these filters. Try removing one." }));
-    } else {
-      nodes.push(renderLegend(), renderAxis());
-      let category = null;
-      for (const card of cards) {
-        if (card.item.category !== category) {
-          category = card.item.category;
-          nodes.push(el("h3", { className: "category", textContent: label("category", category) }));
-        }
-        nodes.push(renderCard(card));
+    if (!cards.length) nodes.push(el("p", { className: "empty", textContent: "No items match these filters. Try removing one." }));
+    if (cards.length || pinned) nodes.push(renderLegend(), renderAxis());
+    if (pinned) {
+      markOverridden(pinned.rulings);
+      nodes.push(el("h3", { className: "category", textContent: "Linked item" }), renderCard({ item: pinned, rulings: pinned.rulings }, true));
+    }
+    let category = null;
+    for (const card of cards) {
+      if (card.item.category !== category) {
+        category = card.item.category;
+        nodes.push(el("h3", { className: "category", textContent: label("category", category) }));
       }
+      nodes.push(renderCard(card));
     }
     hideTip();
     results.replaceChildren(...nodes.filter(Boolean));
+  }
+
+  // Scrolls to the linked card; used when a link is followed and when a page opens with ?item=.
+  function reveal() {
+    const card = state().item && document.getElementById(`item-${state().item}`);
+    if (!card) return;
+    const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    card.scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
   }
 
   function update() {
@@ -523,10 +552,23 @@
     state().q = form.q.value;
     update();
   });
+  results.addEventListener("click", (event) => {
+    const link = event.target.closest("a.xref");
+    if (link && !event.button && !event.metaKey && !event.ctrlKey && !event.shiftKey) {
+      event.preventDefault();
+      state().item = link.dataset.item;
+      update();
+      reveal();
+    } else if (event.target.closest(".unpin")) {
+      state().item = null;
+      update();
+    }
+  });
   form.addEventListener("submit", (event) => event.preventDefault());
   document.getElementById("reset").addEventListener("click", () => {
     state().q = "";
     state().specific = false;
+    state().item = null;
     form.q.value = "";
     for (const { key } of active.facets) state().selected[key].clear();
     update();
@@ -538,4 +580,5 @@
   form.q.value = state().q;
   collapseOnNarrow();
   update();
+  reveal();
 })();
