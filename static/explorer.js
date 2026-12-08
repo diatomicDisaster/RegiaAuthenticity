@@ -37,14 +37,56 @@
     }
   }
 
-  const el = (tag, props = {}, ...children) => {
+  // `tip` sets the hover hint shown by the shared tooltip below, in place of a native title
+  const el = (tag, { tip, ...props } = {}, ...children) => {
     const node = Object.assign(document.createElement(tag), props);
+    if (tip) node.dataset.tip = tip;
     node.append(...children.filter(Boolean));
     return node;
   };
 
   const state = () => states[active.key];
   const label = (facet, value) => active.options[facet].get(value).label;
+
+  // --- hover hints ---
+
+  // Native title tooltips have a browser-fixed delay, so hints use one shared popup that appears
+  // after TIP_DELAY_MS. It lives on <body> because the cards clip anything that overflows them.
+  const TIP_DELAY_MS = 150;
+  const tip = el("div", { className: "tip", role: "tooltip", hidden: true });
+  document.body.append(tip);
+  let tipTarget = null;
+  let tipTimer = 0;
+
+  function hideTip() {
+    clearTimeout(tipTimer);
+    tipTarget = null;
+    tip.hidden = true;
+  }
+
+  function showTip(target) {
+    tip.textContent = target.dataset.tip;
+    tip.hidden = false;
+    const box = target.getBoundingClientRect();
+    const left = box.left + box.width / 2 - tip.offsetWidth / 2;
+    const room = document.documentElement.clientWidth - tip.offsetWidth - 4;
+    // above the target, or below it when there is no room above
+    const above = box.top - tip.offsetHeight - 6;
+    tip.style.left = `${Math.max(4, Math.min(left, room))}px`;
+    tip.style.top = `${above >= 4 ? above : box.bottom + 6}px`;
+  }
+
+  results.addEventListener("mouseover", (event) => {
+    const target = event.target.closest("[data-tip]");
+    if (target === tipTarget) return;
+    hideTip();
+    if (!target) return;
+    tipTarget = target;
+    tipTimer = setTimeout(() => showTip(target), TIP_DELAY_MS);
+  });
+  results.addEventListener("mouseleave", hideTip);
+  // fixed positioning would leave the popup behind when the page moves
+  addEventListener("scroll", hideTip, { passive: true });
 
   // --- URL state, so filtered views can be linked from the prose pages ---
 
@@ -251,7 +293,7 @@
     const marks = facet.options.map((option) => {
       const mark = el("span", {
         className: chosen.has(option.value) ? "seg chosen" : "seg",
-        title: `${option.label} ${option.hint}`,
+        tip: `${option.label} ${option.hint}`,
       });
       mark.style.left = scale.at(option.start);
       mark.style.width = width(option.start, option.end);
@@ -263,7 +305,7 @@
         ruling.r.map((span) => {
           const rating = ratingOf(ruling);
           const dim = dimFills && ruling.overridden ? " overridden" : "";
-          const fill = el("span", { className: `seg on rating-${rating}${dim}`, title: `${label("rating", rating)} ${yearsText(span)}` });
+          const fill = el("span", { className: `seg on rating-${rating}${dim}`, tip: `${label("rating", rating)} ${yearsText(span)}` });
           fill.style.left = scale.at(span[0]);
           fill.style.width = width(span[0], span[1]);
           return fill;
@@ -315,7 +357,7 @@
       if (values.length === facet.options.length) continue;
       for (const value of values) {
         chips.push(
-          el("span", { className: `chip chip-${facet.key}`, textContent: label(facet.key, value), title: active.options[facet.key].get(value).hint ?? "" }),
+          el("span", { className: `chip chip-${facet.key}`, textContent: label(facet.key, value), tip: active.options[facet.key].get(value).hint }),
         );
       }
     }
@@ -326,7 +368,7 @@
   const hasPeriods = () => active.facets.some((f) => f.key === "period");
 
   function badge(rating) {
-    return el("span", { className: `badge rating-${rating}`, textContent: label("rating", rating), title: active.hints[rating] });
+    return el("span", { className: `badge rating-${rating}`, textContent: label("rating", rating), tip: active.hints[rating] });
   }
 
   // distinct ratings of some rulings, in the order they occur along the timeline
@@ -352,7 +394,7 @@
       el("span", { className: "chips" }, ...scopeChips(rulings[0])),
       periodStrip(rulings, !overridden),
     );
-    if (overridden) line.title = "Overridden here by a more specific ruling";
+    if (overridden) line.dataset.tip = "Overridden here by a more specific ruling";
     return line;
   }
 
@@ -383,7 +425,7 @@
       el(
         "span",
         { className: "ruling-info", textContent: first.info ?? "" },
-        restricted && el("span", { className: "chip chip-restricted", textContent: "Restricted", title: "Extra prerequisites apply; see the definitions" }),
+        restricted && el("span", { className: "chip chip-restricted", textContent: "Restricted" }),
         !hasPeriods() && badge(ratings[0]),
       ),
       el("div", { className: "lines" }, ...groupLines(rulings).map(renderLine)),
@@ -414,7 +456,7 @@
     if (!facet) return null;
     const entries = facet.options.map((o) => `${o.label} ${o.hint}`);
     const ratings = active.facets.find((f) => f.key === "rating").options.map((o) =>
-      el("span", { className: `key rating-${o.value}`, title: o.hint }, el("span", { className: "swatch" }), o.label),
+      el("span", { className: `key rating-${o.value}`, tip: o.hint }, el("span", { className: "swatch" }), o.label),
     );
     return el(
       "div",
@@ -460,6 +502,7 @@
         nodes.push(renderCard(card));
       }
     }
+    hideTip();
     results.replaceChildren(...nodes.filter(Boolean));
   }
 

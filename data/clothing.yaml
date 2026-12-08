@@ -12,13 +12,19 @@
 - name: Veil
   category: head
   rulings:
-    - {rating: encouraged, info: Open faced, genders: [women], periods: [angevin]}
-    - {rating: encouraged, info: 'Over a cap, headscarf or wide headband; shows the throat', genders: [women], periods: all}
-    - {rating: optional, info: Open faced, genders: [women], periods: [very-late], dates: 1150-1215}
-    - {rating: optional, info: Worn over decorative headband, genders: [women], periods: [mid], ranks: [rich]}
-    - {rating: allowable, info: With long tails, genders: [women], periods: [early, mid, late, very-late, angevin], cultures: [english], ranks: [rich]}
-    - {rating: allowable, info: With long tails, genders: [women], periods: [mid, late, very-late, angevin], cultures: [viking, norman], ranks: [rich]}
-    - {rating: unacceptable, info: With long tails, genders: [women], periods: [very-early]}
+    - {rating: encouraged, info: 'Over a cap, headscarf or wide headband', genders: [women], periods: all}
+    - {rating: encouraged, info: Shows the throat, genders: [women], periods: all}
+    - info: Open faced
+      genders: [women]
+      rulings:
+        - {rating: optional, periods: [very-late], dates: 1150-1215}
+        - {rating: encouraged, periods: [angevin]}
+    - info: With long tails
+      genders: [women]
+      rulings:
+        - {rating: unacceptable, periods: [very-early]}
+        - {rating: allowable, periods: [early], cultures: [english], ranks: [rich]}
+        - {rating: allowable, periods: [mid, late, very-late, angevin], cultures: all, ranks: [rich]}
 - name: Headscarf
   category: head
   rulings:
@@ -126,8 +132,11 @@
 - name: Headband
   category: head
   rulings:
-    - {rating: optional, info: Decorated; worn under veil or wimple, genders: [women], periods: [late, very-late, angevin], ranks: [rich]}
-    - {rating: optional, info: Decorated; worn under veil or wimple, genders: [women], periods: [angevin], ranks: [average, poor]}
+    - info: Decorated; worn under veil or wimple
+      genders: [women]
+      rulings:
+        - {rating: optional, periods: [mid, late, very-late], ranks: [rich]}
+        - {rating: optional, periods: [angevin], ranks: [poor, average, rich]}
     - {rating: unacceptable, info: Tablet or inkle braid, genders: [women], periods: [angevin]}
 - name: Barbette
   category: head
