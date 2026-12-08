@@ -236,8 +236,13 @@
     return joined;
   }
 
-  // Filled blocks are the exact years a ruling covers; the faint ticks mark period boundaries.
-  function periodStrip(ruling) {
+  const ratingOf = (ruling) => ruling.f.rating[0];
+  const yearsText = ([start, end]) => (start === end ? `${start}` : `${start}–${end}`);
+  const startYear = (ruling) => Math.min(...(ruling.r ?? []).map(([start]) => start));
+
+  // Filled blocks are the exact years each ruling covers, coloured by its rating; the faint ticks
+  // mark period boundaries. Broader rulings are drawn first so a narrower override paints over them.
+  function periodStrip(rulings, dimFills) {
     const facet = active.facets.find((f) => f.key === "period");
     if (!facet) return null;
     const scale = timeline(facet);
@@ -252,16 +257,29 @@
       mark.style.width = width(option.start, option.end);
       return mark;
     });
-    const fills = ruling.r.map(([start, end]) => {
-      const fill = el("span", { className: "seg on", title: start === end ? `${start}` : `${start}–${end}` });
-      fill.style.left = scale.at(start);
-      fill.style.width = width(start, end);
-      return fill;
-    });
+    const fills = [...rulings]
+      .sort((a, b) => b.size - a.size)
+      .flatMap((ruling) =>
+        ruling.r.map((span) => {
+          const rating = ratingOf(ruling);
+          const dim = dimFills && ruling.overridden ? " overridden" : "";
+          const fill = el("span", { className: `seg on rating-${rating}${dim}`, title: `${label("rating", rating)} ${yearsText(span)}` });
+          fill.style.left = scale.at(span[0]);
+          fill.style.width = width(span[0], span[1]);
+          return fill;
+        }),
+      );
     const strip = el("span", { className: "strip" }, ...marks, ...fills);
-    const years = joinRanges(ruling.r).map(([start, end]) => (start === end ? `${start}` : `${start}–${end}`));
+    // one phrase per rating, in the order the ratings first appear along the timeline
+    const spoken = new Map();
+    for (const ruling of [...rulings].sort((a, b) => startYear(a) - startYear(b))) {
+      spoken.set(ratingOf(ruling), [...(spoken.get(ratingOf(ruling)) ?? []), ...ruling.r]);
+    }
+    const phrases = [...spoken].map(
+      ([rating, ranges]) => `${label("rating", rating)} ${joinRanges(ranges).map(yearsText).join(", ")}`,
+    );
     strip.setAttribute("role", "img");
-    strip.setAttribute("aria-label", `Years: ${years.join(", ")}`);
+    strip.setAttribute("aria-label", phrases.join("; "));
     return strip;
   }
 
@@ -304,53 +322,80 @@
     return chips;
   }
 
-  // one line per ruling: who it applies to, then the periods it covers
-  function renderLine(ruling) {
-    const line = el("div", { className: `line${ruling.overridden ? " overridden" : ""}` }, el("span", { className: "chips" }, ...scopeChips(ruling)), periodStrip(ruling));
-    if (ruling.overridden) line.title = "Overridden here by a more specific ruling";
+  const ratingIndex = (ruling) => active.ratingOrder.indexOf(ratingOf(ruling));
+  const hasPeriods = () => active.facets.some((f) => f.key === "period");
+
+  function badge(rating) {
+    return el("span", { className: `badge rating-${rating}`, textContent: label("rating", rating), title: active.hints[rating] });
+  }
+
+  // distinct ratings of some rulings, in the order they occur along the timeline
+  const ratingsOf = (rulings) => [...new Set([...rulings].sort((a, b) => startYear(a) - startYear(b)).map(ratingOf))];
+
+  // One line per scope: who it applies to, then the years it covers. Rulings that differ only in
+  // period share the line, so a change of rating over time reads along a single strip.
+  function groupLines(rulings) {
+    const lines = new Map();
+    for (const ruling of rulings) {
+      const key = JSON.stringify(SCOPE_FACETS.filter((k) => k !== "period").map((k) => ruling.f[k] ?? []));
+      if (!lines.has(key)) lines.set(key, []);
+      lines.get(key).push(ruling);
+    }
+    return [...lines.values()].sort((a, b) => Math.min(...a.map(startYear)) - Math.min(...b.map(startYear)));
+  }
+
+  function renderLine(rulings) {
+    const overridden = rulings.every((ruling) => ruling.overridden);
+    const line = el(
+      "div",
+      { className: `line${overridden ? " overridden" : ""}` },
+      el("span", { className: "chips" }, ...scopeChips(rulings[0])),
+      periodStrip(rulings, !overridden),
+    );
+    if (overridden) line.title = "Overridden here by a more specific ruling";
     return line;
   }
 
-  // Rulings with the same rating, variant, note and restriction share one row; their lines are
-  // stacked, so differences in who they apply to and when are read down the strips.
+  // Rulings about the same variant (info, note, restriction) share one row, whatever their rating.
+  // Without a period timeline a rating change would be invisible, so there it also splits rows.
   function groupRulings(rulings) {
     const groups = new Map();
     for (const ruling of rulings) {
-      const key = JSON.stringify([ruling.f.rating[0], ruling.info ?? "", ruling.note ?? "", ruling.f.restriction?.[0]]);
+      const key = JSON.stringify([ruling.info ?? "", ruling.note ?? "", ruling.f.restriction?.[0], hasPeriods() ? "" : ratingOf(ruling)]);
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(ruling);
     }
     return [...groups.values()];
   }
 
+  const bestRating = (rulings) => Math.min(...rulings.map(ratingIndex));
+
   function renderRow(rulings) {
     const [first] = rulings;
-    const [rating] = first.f.rating;
+    const ratings = ratingsOf(rulings);
     const allOverridden = rulings.every((ruling) => ruling.overridden);
     const restricted = first.f.restriction?.[0] === "restricted" && state().selected.restriction?.size !== 1;
+    // the strip colours carry the rating; a row without a timeline keeps a badge instead
+    const classes = ["ruling", ratings.length > 1 ? "mixed" : `rating-${ratings[0]}`, allOverridden && "overridden"];
     return el(
       "li",
-      { className: `ruling rating-${rating}${allOverridden ? " overridden" : ""}` },
-      el("span", { className: "badge", textContent: label("rating", rating), title: active.hints[rating] }),
+      { className: classes.filter(Boolean).join(" ") },
       el(
         "span",
         { className: "ruling-info", textContent: first.info ?? "" },
         restricted && el("span", { className: "chip chip-restricted", textContent: "Restricted", title: "Extra prerequisites apply; see the definitions" }),
+        !hasPeriods() && badge(ratings[0]),
       ),
-      el("div", { className: "lines" }, ...rulings.map(renderLine)),
+      el("div", { className: "lines" }, ...groupLines(rulings).map(renderLine)),
       first.note && el("span", { className: "ruling-note", textContent: first.note }),
       allOverridden && el("span", { className: "overridden-label", textContent: "Overridden here by a more specific ruling" }),
     );
   }
 
-  const ratingIndex = (ruling) => active.ratingOrder.indexOf(ruling.f.rating[0]);
-  const firstPeriod = (ruling) => Math.min(...ruling.f.period?.map((p) => active.options.period.get(p).index ?? 0) ?? [0]);
-
   function renderCard({ item, rulings }) {
     const rows = groupRulings(rulings).sort(
-      (a, b) => ratingIndex(a[0]) - ratingIndex(b[0]) || (a[0].info ?? "").localeCompare(b[0].info ?? ""),
+      (a, b) => bestRating(a) - bestRating(b) || (a[0].info ?? "").localeCompare(b[0].info ?? ""),
     );
-    for (const row of rows) row.sort((a, b) => firstPeriod(a) - firstPeriod(b));
     return el(
       "article",
       { className: "card" },
@@ -368,7 +413,15 @@
     const facet = active.facets.find((f) => f.key === "period");
     if (!facet) return null;
     const entries = facet.options.map((o) => `${o.label} ${o.hint}`);
-    return el("p", { className: "strip-legend", textContent: `Periods: ${entries.join(" · ")}` });
+    const ratings = active.facets.find((f) => f.key === "rating").options.map((o) =>
+      el("span", { className: `key rating-${o.value}`, title: o.hint }, el("span", { className: "swatch" }), o.label),
+    );
+    return el(
+      "div",
+      { className: "strip-legend" },
+      el("p", { textContent: `Periods: ${entries.join(" · ")}` }),
+      el("p", { className: "keys" }, ...ratings),
+    );
   }
 
   function render() {

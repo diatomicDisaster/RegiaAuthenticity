@@ -39,6 +39,40 @@ def test_culture_scoped_rulings(taxonomy):
     assert "info" not in allowable
 
 
+NESTED = (
+    "- name: Wimple\n"
+    "  category: head\n"
+    "  rulings:\n"
+    "    - info: Over a cap\n"
+    "      genders: [women]\n"
+    "      rulings:\n"
+    "        - {rating: allowable, periods: [very-early], cultures: [english]}\n"
+    "        - {rating: encouraged, periods: [mid, late]}\n"
+    "    - {rating: unacceptable, info: Enclosed, genders: [women], periods: [angevin]}\n"
+)
+
+
+def test_nested_inherits(taxonomy):
+    (item,) = parse_items(NESTED, taxonomy, "clothing")
+    allowable, encouraged, enclosed = item.rulings
+    assert (allowable.info, allowable.genders, allowable.cultures) == ("Over a cap", ("women",), ("english",))
+    assert (encouraged.info, encouraged.periods, encouraged.cultures) == ("Over a cap", ("mid", "late"), tuple(taxonomy["cultures"]))
+    assert enclosed.info == "Enclosed"
+
+
+@pytest.mark.parametrize(
+    "old, new, fragment",
+    [
+        ("      genders: [women]\n", "      genders: [women]\n      rating: optional\n", "not on the variant"),
+        ("{rating: allowable,", "{rating: allowable, info: X,", "info belongs on the variant"),
+        ("      rulings:\n", "      rulings: []\n      xrulings:\n", "non-empty list"),
+    ],
+)
+def test_nested_errors(taxonomy, old, new, fragment):
+    with pytest.raises(RulesError, match=fragment):
+        parse_items(NESTED.replace(old, new, 1), taxonomy, "clothing")
+
+
 def test_dates_narrow_periods(taxonomy):
     text = "- name: Veil\n  category: head\n  rulings:\n    - {rating: optional, genders: women, periods: [very late, angevin], dates: 1150-1215}\n"
     (item,) = parse_items(text, taxonomy, "clothing")

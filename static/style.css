@@ -200,17 +200,18 @@ main { padding-block: 2rem 4rem; }
 .ruling {
   --c: var(--border);
   display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.25rem 0.75rem;
   padding: 0.45rem 0.9rem;
   border-left: 4px solid var(--c);
 }
 .ruling + .ruling { border-top: 1px solid var(--border); }
-.ruling.rating-encouraged { --c: var(--encouraged); }
-.ruling.rating-optional { --c: var(--optional); }
-.ruling.rating-allowable { --c: var(--allowable); }
-.ruling.rating-unacceptable { --c: var(--unacceptable); }
+/* on any element, so badges and strip fills in a mixed-rating row take their own colour */
+.rating-encouraged { --c: var(--encouraged); }
+.rating-optional { --c: var(--optional); }
+.rating-allowable { --c: var(--allowable); }
+.rating-unacceptable { --c: var(--unacceptable); }
 .badge {
   justify-self: start;
   padding: 0 0.6rem;
@@ -222,21 +223,22 @@ main { padding-block: 2rem 4rem; }
   font-weight: 700;
 }
 .ruling-info { min-width: 0; }
-.lines { grid-column: 3; display: grid; gap: 0.3rem; justify-items: end; }
+.lines { grid-column: 2; display: grid; gap: 0.3rem; justify-items: end; }
 .line { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.25rem 0.5rem; }
 .line.overridden { opacity: 0.45; }
 .chips { display: inline-flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; }
 .chips:empty { display: none; }
 .ruling-info .chip { margin-left: 0.5rem; vertical-align: middle; }
-.ruling-note, .overridden-label { grid-column: 2 / -1; font-size: 0.85rem; color: var(--muted); }
+.ruling-note, .overridden-label { grid-column: 1 / -1; font-size: 0.85rem; color: var(--muted); }
 .overridden-label { font-style: italic; }
-.ruling.overridden .badge, .ruling.overridden .ruling-info, .ruling.overridden .line { opacity: 0.45; }
+.ruling.overridden .ruling-info, .ruling.overridden .line { opacity: 0.45; }
 .ruling.overridden .ruling-info { text-decoration: line-through; }
 
 /* period strip: a proportional timeline, filled where the ruling applies */
 .strip { position: relative; display: block; flex: none; width: var(--strip-w); height: 1.1rem; border-bottom: 2px solid var(--border); }
 .seg { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--border); }
 .seg.on { background: var(--c); border-left-color: var(--surface); }
+.seg.on.overridden { opacity: 0.45; }
 .seg.chosen { outline: 2px solid var(--text); outline-offset: -2px; }
 
 /* shared axis: boundary years above and below the line, aligned with the strips */
@@ -259,6 +261,10 @@ main { padding-block: 2rem 4rem; }
 .tick-label.first { transform: none; }
 .tick-label.last { transform: translateX(-100%); }
 .strip-legend { margin: 0 0 0.5rem; font-size: 0.8rem; color: var(--muted); }
+.strip-legend p { margin: 0; }
+.keys { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.25rem; }
+.key { display: inline-flex; align-items: center; gap: 0.3rem; }
+.swatch { width: 0.9rem; height: 0.7rem; background: var(--c); }
 .specific { margin-top: 1rem; }
 
 @media (max-width: 40rem) {

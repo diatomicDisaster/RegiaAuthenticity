@@ -8,6 +8,10 @@ for Vikings and Allowable for the English, and one variant can differ from anoth
 ``dates`` (inclusive year ranges such as ``1150-1215``) narrow the ruling's ``periods`` to an exact
 window; ``periods`` that the window does not touch are dropped.
 
+Rulings about one variant can be nested under it: an entry with a ``rulings`` list gives the ``info`` and any
+shared scope once, and each nested ruling adds its ``rating`` and its own scope. Nesting is flattened on load, so
+the rest of the pipeline sees only plain rulings.
+
 Every scope is expanded to an explicit tuple of keys, so consumers match by set intersection
 with no special cases. An omitted ``cultures`` or ``ranks`` means "no restriction", and ``all``
 in ``periods`` or ``genders`` stands for every value. A section whose ``facets`` omit ``gender``
@@ -231,6 +235,32 @@ class _ItemParser:
             ranges=ranges,
         )
 
+    def _expand(self, where, rulings):
+        """Yields a (location, mapping) pair per ruling, merging a variant's shared keys into each child.
+
+        An entry with a nested ``rulings`` list is a variant: its keys are defaults for the children, which win on
+        conflict. ``info`` belongs to the variant alone, so a child cannot move to another variant.
+        """
+        for index, raw in enumerate(rulings, start=1):
+            here = f"{where}, ruling {index}"
+            if not (isinstance(raw, dict) and "rulings" in raw):
+                yield here, raw
+                continue
+            shared = {key: value for key, value in raw.items() if key != "rulings"}
+            if "rating" in shared:
+                self._error(here, "rating belongs on the nested rulings, not on the variant")
+            children = raw["rulings"]
+            if not isinstance(children, list) or not children:
+                self._error(here, "nested rulings must be a non-empty list")
+                continue
+            for number, child in enumerate(children, start=1):
+                place = f"{here}, nested ruling {number}"
+                if isinstance(child, dict) and ("rulings" in child or "info" in child):
+                    key = "rulings" if "rulings" in child else "info"
+                    self._error(place, f"{key} is not allowed here; nesting is one level and info belongs on the variant")
+                    continue
+                yield place, {**shared, **child} if isinstance(child, dict) else child
+
     def item(self, number, entry):
         where = f"item {number}"
         if not isinstance(entry, dict):
@@ -248,9 +278,7 @@ class _ItemParser:
             self._error(where, "rulings must be a non-empty list")
             rulings = []
         parsed = tuple(
-            ruling
-            for index, raw in enumerate(rulings, start=1)
-            if (ruling := self.ruling(f"{where}, ruling {index}", raw)) is not None
+            ruling for location, raw in self._expand(where, rulings) if (ruling := self.ruling(location, raw)) is not None
         )
         identity = (category, name.lower(), group.lower())
         if identity in self.seen:
